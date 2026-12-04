@@ -1,0 +1,413 @@
+{
+  "_readme": "Every outbound commercial link. Articles use /go/<id>. When a program approves you, replace url with the tracked deep link (or fill programs.<p>.tag for Amazon) and rebuild. Status per program below.",
+  "programs": {
+    "amazon": {
+      "name": "Amazon Associates",
+      "network": "Amazon",
+      "param": "tag",
+      "tag": {
+        "berrytime": "",
+        "wunderbark": ""
+      },
+      "status": "apply at launch"
+    },
+    "chewy": {
+      "name": "Chewy",
+      "network": "Partnerize",
+      "status": "apply after 15-20 posts; deep links come from Partnerize"
+    },
+    "barkbox": {
+      "name": "BarkBox",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "bearaby": {
+      "name": "Bearaby",
+      "network": "verify (Impact likely)",
+      "status": "not applied"
+    },
+    "branch-basics": {
+      "name": "Branch Basics",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "etsy": {
+      "name": "Etsy",
+      "network": "Awin",
+      "status": "not applied"
+    },
+    "farmers-dog": {
+      "name": "The Farmer's Dog",
+      "network": "verify; program may be closed to new publishers",
+      "status": "not applied"
+    },
+    "fi": {
+      "name": "Fi",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "just-food-for-dogs": {
+      "name": "JustFoodForDogs",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "luxome": {
+      "name": "Luxome",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "nom-nom": {
+      "name": "Nom Nom",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "ollie": {
+      "name": "Ollie",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "roots": {
+      "name": "Roots Pet",
+      "network": "none (own brand): UTM only",
+      "status": "live"
+    },
+    "ruggable": {
+      "name": "Ruggable",
+      "network": "CJ",
+      "status": "not applied"
+    },
+    "silk-and-snow": {
+      "name": "Silk & Snow",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "spot-and-tango": {
+      "name": "Spot & Tango",
+      "network": "verify",
+      "status": "not applied"
+    }
+  },
+  "links": {
+    "amazon-blueair-signature-large": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Blueair+Blue+Signature+Large+air+purifier"
+    },
+    "amazon-bona-hardwood": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Bona+Hardwood+Floor+Cleaner"
+    },
+    "amazon-boot-tray": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=boot+tray"
+    },
+    "amazon-chomchom": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=ChomChom+roller+pet+hair+remover"
+    },
+    "amazon-collapsible-bowl": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=collapsible+dog+water+bowl"
+    },
+    "amazon-collar-light": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=rechargeable+dog+collar+light"
+    },
+    "amazon-cordless-vacuum": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=cordless+stick+vacuum+pet+hair"
+    },
+    "amazon-dog-first-aid-kit": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+first+aid+kit"
+    },
+    "amazon-dog-ramp": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+ramp+for+car+and+couch"
+    },
+    "amazon-dreo-539s": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Dreo+539S+air+purifier"
+    },
+    "amazon-flatweave-rug": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=flatweave+cotton+rug"
+    },
+    "amazon-gravity-blanket": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Gravity+weighted+blanket"
+    },
+    "amazon-hands-free-leash": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=hands+free+dog+leash"
+    },
+    "amazon-indoor-outdoor-rug": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=indoor+outdoor+rug+polypropylene"
+    },
+    "amazon-inside-of-a-dog": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Inside+of+a+Dog+Alexandra+Horowitz"
+    },
+    "amazon-insulated-mug": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=insulated+travel+mug"
+    },
+    "amazon-kong-puppy": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=KONG+Puppy+toy"
+    },
+    "amazon-levoit-core-600s": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Levoit+Core+600S"
+    },
+    "amazon-levoit-vital-200s": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Levoit+Vital+200S"
+    },
+    "amazon-lick-mat": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+lick+mat"
+    },
+    "amazon-lifespan-tr1200": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=LifeSpan+TR1200+Glow+Up+treadmill"
+    },
+    "amazon-merach-w60": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=MERACH+UltraWalk+W60+Plus"
+    },
+    "amazon-mova-p10": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=MOVA+P10+Pro+Ultra"
+    },
+    "amazon-mova-p50": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=MOVA+P50+Pro+Ultra"
+    },
+    "amazon-mushers-secret": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Musher%27s+Secret+paw+wax"
+    },
+    "amazon-na-aperitif": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=non+alcoholic+aperitif"
+    },
+    "amazon-na-bitters": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=non+alcoholic+bitters"
+    },
+    "amazon-natures-miracle": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Nature%27s+Miracle+stain+and+odor+remover+dog"
+    },
+    "amazon-nordic-naturals-pet": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Nordic+Naturals+Omega-3+Pet"
+    },
+    "amazon-orthopedic-dog-bed": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=orthopedic+memory+foam+dog+bed+washable+cover"
+    },
+    "amazon-outward-hound-puzzle": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Outward+Hound+puzzle+toy"
+    },
+    "amazon-paw-print-kit": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=clay+paw+print+kit"
+    },
+    "amazon-pet-camera": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=pet+camera+treat"
+    },
+    "amazon-pet-hair-stone": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=pet+hair+removal+stone"
+    },
+    "amazon-poop-bag-holder": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=poop+bag+holder"
+    },
+    "amazon-puppy-crate": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+crate+with+divider"
+    },
+    "amazon-puppy-playpen": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=puppy+playpen"
+    },
+    "amazon-puppy-teething-toys": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=puppy+teething+toys"
+    },
+    "amazon-raised-feeder": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=raised+dog+feeder"
+    },
+    "amazon-roborock-q7-m5": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Roborock+Q7+M5"
+    },
+    "amazon-roborock-saros-z70": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Roborock+Saros+Z70"
+    },
+    "amazon-rocco-roxie": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Rocco+%26+Roxie+stain+odor+eliminator"
+    },
+    "amazon-ruffwear-coat": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Ruffwear+dog+coat"
+    },
+    "amazon-ruffwear-harness": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Ruffwear+Front+Range+harness"
+    },
+    "amazon-seventh-generation-free-clear": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Seventh+Generation+Free+%26+Clear+all+purpose+cleaner"
+    },
+    "amazon-thundershirt": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=ThunderShirt"
+    },
+    "amazon-toe-grips": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+toe+grips"
+    },
+    "amazon-touchscreen-gloves": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=touchscreen+gloves"
+    },
+    "amazon-treat-pouch": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+treat+pouch+magnetic"
+    },
+    "amazon-urevo-strol": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=UREVO+Strol+2E+walking+pad"
+    },
+    "amazon-walkingpad-p1": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=WalkingPad+P1"
+    },
+    "amazon-washable-rug": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=washable+rug"
+    },
+    "amazon-washable-throw": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=washable+throw+blanket"
+    },
+    "amazon-waterproof-boots": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=waterproof+winter+boots"
+    },
+    "amazon-winix-5530": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Winix+5530"
+    },
+    "amazon-wool-rug": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=low+pile+wool+rug"
+    },
+    "amazon-ynm-weighted": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=YnM+weighted+blanket"
+    },
+    "amazon-zesty-paws-salmon-oil": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Zesty+Paws+Wild+Alaskan+Salmon+Oil"
+    },
+    "barkbox": {
+      "program": "barkbox",
+      "url": "https://www.barkbox.com/"
+    },
+    "bearaby-napper": {
+      "program": "bearaby",
+      "url": "https://bearaby.com/"
+    },
+    "branch-basics": {
+      "program": "branch-basics",
+      "url": "https://branchbasics.com/"
+    },
+    "chewy-adaptil": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Adaptil+diffuser"
+    },
+    "chewy-cosequin": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Cosequin"
+    },
+    "chewy-dasuquin": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Dasuquin"
+    },
+    "chewy-fortiflora": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=FortiFlora"
+    },
+    "chewy-grizzly-salmon": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Grizzly+Salmon+Plus"
+    },
+    "chewy-puppy-pads": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=puppy+pads"
+    },
+    "chewy-training-treats": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=puppy+training+treats"
+    },
+    "chewy-welactin": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Welactin"
+    },
+    "etsy-pet-portrait": {
+      "program": "etsy",
+      "url": "https://www.etsy.com/search?q=custom+pet+portrait"
+    },
+    "farmers-dog": {
+      "program": "farmers-dog",
+      "url": "https://www.thefarmersdog.com/"
+    },
+    "fi": {
+      "program": "fi",
+      "url": "https://tryfi.com/"
+    },
+    "just-food-for-dogs": {
+      "program": "just-food-for-dogs",
+      "url": "https://www.justfoodfordogs.com/"
+    },
+    "luxome-weighted": {
+      "program": "luxome",
+      "url": "https://luxome.com/"
+    },
+    "nom-nom": {
+      "program": "nom-nom",
+      "url": "https://www.trynom.com/"
+    },
+    "ollie": {
+      "program": "ollie",
+      "url": "https://www.myollie.com/"
+    },
+    "roots-lv": {
+      "program": "roots",
+      "url": "https://rootspet.com/products/daily-chew-for-dogs",
+      "utm": true
+    },
+    "ruggable": {
+      "program": "ruggable",
+      "url": "https://ruggable.com/"
+    },
+    "silk-and-snow-weighted": {
+      "program": "silk-and-snow",
+      "url": "https://www.silkandsnow.com/"
+    },
+    "spot-and-tango": {
+      "program": "spot-and-tango",
+      "url": "https://www.spotandtango.com/"
+    }
+  }
+}

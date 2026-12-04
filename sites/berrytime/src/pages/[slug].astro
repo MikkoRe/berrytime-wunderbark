@@ -1,0 +1,75 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { SITE, CATEGORIES } from '../site.config';
+import { allPosts, fmtDate, readingTime, hasAffiliate, type Post } from '../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, posts } }));
+}
+const { post, posts } = Astro.props as { post: Post; posts: Post[] };
+const { Content, headings } = await render(post);
+const d = post.data;
+const cat = CATEGORIES[d.category];
+const toc = headings.filter((h) => h.depth === 2);
+const url = new URL(`/${post.id}/`, SITE.url).toString();
+const related = posts.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
+const jsonld: object[] = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description,
+    datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
+    author: { '@type': 'Organization', name: SITE.author, url: `${SITE.url}/about/` },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    mainEntityOfPage: url,
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+      { '@type': 'ListItem', position: 2, name: cat.label, item: `${SITE.url}/category/${d.category}/` },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
+if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+---
+<Base title={d.title} description={d.description} type="article" jsonld={jsonld}>
+  <header class="article-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="/">Home</a> / <a href={`/category/${d.category}/`}>{cat.label}</a></p>
+      <h1>{d.title}</h1>
+      <p class="dek">{d.dek}</p>
+      <ul class="meta">
+        <li>By <a href="/about/">{SITE.author}</a></li>
+        <li><time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time></li>
+        <li>{readingTime(post.body)} min read</li>
+      </ul>
+      {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine}</p>}
+      {d.roots && SITE.rootsLine && <p class="disclose">{SITE.rootsLine}</p>}
+    </div>
+  </header>
+  <div class="wrap article-layout">
+    {toc.length > 2 && (
+      <nav class="toc" aria-label="Jump to">
+        <h2>Jump to</h2>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </nav>
+    )}
+    <article class="prose">
+      <Content />
+      {d.faqs.length > 0 && (
+        <section class="faq" aria-labelledby="faq-h">
+          <h2 id="faq-h">Questions people ask</h2>
+          {d.faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+        </section>
+      )}
+    </article>
+  </div>
+  <section class="section related">
+    <div class="wrap">
+      <h2 class="section-title">More like this</h2>
+      <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+    </div>
+  </section>
+</Base>

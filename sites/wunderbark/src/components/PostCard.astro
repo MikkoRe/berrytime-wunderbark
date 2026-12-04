@@ -1,0 +1,14 @@
+---
+import Cover from './Cover.astro';
+import { CATEGORIES } from '../site.config';
+import type { Post } from '../lib/posts';
+interface Props { post: Post }
+const { post } = Astro.props;
+---
+<a class="card" href={`/${post.id}/`}>
+  <Cover id={post.id} word={post.data.kicker} />
+  <div class="card-body">
+    <p class="kicker">{CATEGORIES[post.data.category].label}</p>
+    <h3>{post.data.title}</h3>
+  </div>
+</a>

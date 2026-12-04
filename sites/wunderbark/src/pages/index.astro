@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import Cover from '../components/Cover.astro';
+import { SITE, CATEGORIES } from '../site.config';
+import { allPosts } from '../lib/posts';
+const posts = await allPosts();
+const lead = posts.find((p) => p.data.category === 'health') ?? posts[0];
+const rest = posts.filter((p) => p.id !== lead.id);
+const questions = posts.slice(0, 6);
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
+---
+<Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
+  <h1 class="skip">{SITE.name}: {SITE.tagline}</h1>
+  <section class="hero">
+    <div class="wrap">
+      <a class="hero-card" href={`/${lead.id}/`}>
+        <div class="hero-text">
+          <span class="pill" style="align-self:flex-start">{CATEGORIES[lead.data.category].label}</span>
+          <h2 class="h1">{lead.data.title}</h2>
+          <p>{lead.data.dek}</p>
+          <span class="btn" style="align-self:flex-start">Read the guide</span>
+        </div>
+        <Cover id={lead.id} word={lead.data.kicker} />
+      </a>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">What's on your mind?</h2>
+      <div class="chips">
+        {questions.map((p, i) => <a class={i === questions.length - 1 ? 'hot' : ''} href={`/${p.id}/`}>{p.data.keyword.charAt(0).toUpperCase() + p.data.keyword.slice(1)}</a>)}
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">New on Wunderbark</h2>
+      <div class="grid">{rest.map((p) => <PostCard post={p} />)}</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="panel">
+        <p class="kicker">How we work</p>
+        <h2 class="section-title" style="margin-bottom:10px">Answers first, then the detail</h2>
+        <p style="margin:0;max-width:760px">Every guide opens with a short answer you can act on today. Below it: the reasons, the research we read, and when to call your vet. <a href="/how-we-research/" style="color:var(--link);text-decoration:underline">How we research</a>.</p>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Good walks, delivered weekly.</h2>
+      <p>Our Sunday letter starts in January: one tip, one treat idea, one gear find. For the home side of dog life, visit our sister site <a href="https://berrytime.com">Berrytime</a>.</p>
+    </div>
+  </section>
+</Base>

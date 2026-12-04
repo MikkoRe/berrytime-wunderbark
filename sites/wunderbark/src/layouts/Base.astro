@@ -1,0 +1,64 @@
+---
+import '../styles/theme.css';
+import { SITE, CATEGORIES } from '../site.config';
+import { allPosts } from '../lib/posts';
+interface Props { title: string; description: string; type?: 'website' | 'article'; jsonld?: object[]; noindex?: boolean }
+const { title, description, type = 'website', jsonld = [], noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).toString();
+const fullTitle = title === SITE.name ? `${SITE.name}: ${SITE.tagline}` : `${title} | ${SITE.name}`;
+const posts = await allPosts();
+const used = new Set(posts.map((p) => p.data.category));
+const nav = Object.entries(CATEGORIES).filter(([k]) => used.has(k as any));
+const path = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <meta property="og:site_name" content={SITE.name} />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Young+Serif&display=swap" />
+  {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="4"/><circle cx="6" cy="9" r="2"/><circle cx="10" cy="5" r="2"/><circle cx="14" cy="5" r="2"/><circle cx="18" cy="9" r="2"/></svg>
+        wunderbark</a>
+      <nav class="nav" aria-label="Sections">
+        {nav.map(([k, c]) => <a href={`/category/${k}/`} aria-current={path.startsWith(`/category/${k}/`) ? 'page' : undefined}>{c.label}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="logo" href="/">wunderbark</a>
+      <nav aria-label="Footer">
+        <a href="/about/">About</a>
+        <a href="/how-we-research/">How we research</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/disclosure/">Affiliate disclosure</a>
+      </nav>
+      <p class="fine">{SITE.affiliateLine} <a href="/disclosure/">Learn more</a>. Wunderbark offers general information, not veterinary advice. © {new Date().getUTCFullYear()} Wunderbark.</p>
+    </div>
+  </footer>
+</body>
+</html>

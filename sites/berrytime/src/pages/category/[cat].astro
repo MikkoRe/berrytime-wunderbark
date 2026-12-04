@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { CATEGORIES, type CategoryKey } from '../../site.config';
+import { allPosts, type Post } from '../../lib/posts';
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return (Object.keys(CATEGORIES) as CategoryKey[])
+    .map((cat) => ({ params: { cat }, props: { cat, list: posts.filter((p) => p.data.category === cat) } }))
+    .filter((x) => x.props.list.length > 0);
+}
+const { cat, list } = Astro.props as { cat: CategoryKey; list: Post[] };
+const c = CATEGORIES[cat];
+---
+<Base title={c.label} description={c.blurb}>
+  <div class="wrap page-head"><p class="kicker">Section</p><h1>{c.label}</h1><p>{c.blurb}</p></div>
+  <section class="section"><div class="wrap grid">{list.map((p) => <PostCard post={p} />)}</div></section>
+</Base>

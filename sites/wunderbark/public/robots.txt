@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wunderbark.com/sitemap-index.xml

@@ -1,0 +1,11 @@
+{
+  "name": "berrytime-wunderbark",
+  "private": true,
+  "workspaces": ["packages/*", "sites/*"],
+  "scripts": {
+    "dev:berrytime": "npm run dev -w sites/berrytime",
+    "dev:wunderbark": "npm run dev -w sites/wunderbark",
+    "build": "npm run build -w sites/berrytime && npm run build -w sites/wunderbark",
+    "check:copy": "node scripts/check-copy.mjs"
+  }
+}

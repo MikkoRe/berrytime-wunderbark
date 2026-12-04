@@ -1,0 +1,9 @@
+---
+import Base from './Base.astro';
+interface Props { title: string; description: string; kicker?: string; noindex?: boolean }
+const { title, description, kicker = 'Berrytime', noindex } = Astro.props;
+---
+<Base title={title} description={description} noindex={noindex}>
+  <div class="wrap page-head"><p class="kicker">{kicker}</p><h1>{title}</h1></div>
+  <div class="wrap article-layout"><article class="prose"><slot /></article></div>
+</Base>

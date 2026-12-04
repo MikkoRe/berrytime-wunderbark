@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import Cover from '../components/Cover.astro';
+import { SITE, CATEGORIES } from '../site.config';
+import { allPosts } from '../lib/posts';
+const posts = await allPosts();
+const [lead, ...rest] = posts;
+const tiles = [
+  { href: '/category/home/', small: 'For the fur on everything', big: 'Home, with a dog', cls: 'cobalt' },
+  { href: '/category/feel-good/', small: 'For a better week', big: 'Small rituals', cls: 'butter' },
+  { href: '/category/gifts/', small: 'For everyone on the list', big: 'Gifts that get used', cls: 'ink' },
+  { href: '/how-we-pick/', small: 'For your wallet', big: 'Buy it once', cls: '' },
+];
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
+---
+<Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
+  {lead && (
+    <section class="hero">
+      <div class="wrap">
+        <p class="chip">Cover story · {CATEGORIES[lead.data.category].label}</p>
+        <a href={`/${lead.id}/`} style="display:block">
+          <h2 class="h1">{lead.data.title}</h2>
+          <p class="dek">{lead.data.dek}</p>
+          <Cover id={lead.id} word={lead.data.kicker} />
+        </a>
+      </div>
+    </section>
+  )}
+  <h1 class="skip">{SITE.name}: {SITE.tagline}</h1>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Start here</h2>
+      <div class="tiles">
+        {tiles.map((t) => <a class={`tile ${t.cls}`} href={t.href}><span>{t.small}</span><span>{t.big}</span></a>)}
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="wrap split">
+      <div class="main">
+        <h2 class="section-title">Fresh this week</h2>
+        <div class="grid">{rest.map((p) => <PostCard post={p} />)}</div>
+      </div>
+      <aside class="almanac" aria-labelledby="almanac-h">
+        <p class="kicker">The almanac</p>
+        <h2 id="almanac-h">This week in December</h2>
+        <ol>
+          <li><b>1</b><span>Swap to flannel sheets before the first hard frost.</span></li>
+          <li><b>2</b><span>Wipe paws after salted sidewalks; salt dries the pads.</span></li>
+          <li><b>3</b><span>Batch cook a soup for the freezer.</span></li>
+          <li><b>4</b><span>Check shipping cutoffs before you order gifts.</span></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <h2>Good ideas, every Thursday.</h2>
+      <p>Our weekly letter starts in January: three things to try, one thing worth buying. Until then, the dog-health questions live at our sister site, <a href="https://wunderbark.com">Wunderbark</a>.</p>
+    </div>
+  </section>
+</Base>

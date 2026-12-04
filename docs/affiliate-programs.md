@@ -1,0 +1,25 @@
+# Affiliate programs to sign up for
+
+Mikko applies (needs the payout entity, tax form and bank details). Apply once each site has 15 to 20 posts live, except Amazon, which approves on 3 qualifying sales in 180 days.
+
+| Program | Network | Used on | Priority | Note |
+|---|---|---|---|---|
+| Amazon Associates | Amazon | both | 1 | One account, two tracking ids (berrytime-20, wunderbark-20 style). Add ids to `packages/shared/links.json`. |
+| Chewy | Partnerize | Wunderbark | 1 | Replace search URLs with Partnerize deep links. |
+| Ruggable | CJ | Berrytime | 2 | |
+| Etsy | Awin | both (gifts) | 2 | |
+| Bearaby | verify (Impact likely) | Berrytime | 2 | |
+| Silk & Snow | verify | Berrytime | 3 | |
+| Luxome | verify | Berrytime | 3 | |
+| Branch Basics | verify | Berrytime | 3 | |
+| BarkBox | verify | both (gifts) | 2 | |
+| Fi | verify | Wunderbark | 2 | |
+| The Farmer's Dog | verify; may be closed | Wunderbark | 2 | |
+| Ollie | verify | Wunderbark | 2 | |
+| Nom Nom | verify | Wunderbark | 3 | |
+| Spot & Tango | verify | Wunderbark | 3 | |
+| JustFoodForDogs | verify | Wunderbark | 3 | |
+
+"verify" = network not confirmed; check the brand's site footer for "Affiliates".
+
+Open decision: which entity receives affiliate income (CEM Group Oy, Roots Pet Inc., or a separate company). If Roots Pet Inc., the ownership link is easier to trace.

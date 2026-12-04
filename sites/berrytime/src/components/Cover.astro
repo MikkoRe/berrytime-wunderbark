@@ -1,0 +1,9 @@
+---
+import { cover } from '../lib/posts';
+interface Props { id: string; word: string; class?: string }
+const { id, word, class: cls = '' } = Astro.props;
+const c = cover(id);
+---
+<div class={`cover ${cls}`} style={`background:${c.bg};color:${c.fg}`} aria-hidden="true">
+  <span class="cover-word">{word}</span>
+</div>
