@@ -22,7 +22,7 @@ roots.forEach((r) => { try { walk(r); } catch {} });
 
 let bad = 0;
 for (const f of files) {
-  if (f.endsWith('check-copy.mjs')) continue;
+  if (f.endsWith('check-copy.mjs') || f.includes('skills/impeccable/')) continue; // vendored, upstream text
   readFileSync(f, 'utf8').split('\n').forEach((line, i) => {
     for (const { re, msg, all } of rules) {
       if (!all && !f.startsWith('sites/')) continue;
