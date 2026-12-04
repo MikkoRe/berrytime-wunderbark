@@ -14,6 +14,7 @@ Load the site voice skill too: `berrytime-voice` or `wunderbark-voice`. Then `si
 - No fake testing. Do not write "we tested", "hands-on", "in our lab" unless a person on the team actually did. Say "picks based on [source] testing" and link the source.
 - No real or invented vet, reviewer or expert names or credentials. Bylines are the site's editors.
 - Health topics (Wunderbark `health: true`): say when to see a vet. Never diagnose, never dose drugs.
+- Berrytime and Wunderbark never link to or mention each other (Mikko, 2026-12-04). `check:copy` fails on it.
 - Affiliate links go through `/go/<id>` only. Add new ids to `packages/shared/links.json`. Never paste raw affiliate URLs into Markdown.
 
 ## Roots Pet placement

@@ -60,7 +60,7 @@ Two or three shorter, gentler walks beat one long one. Soft surfaces like grass 
 
 ### Make the house easier
 
-- Rugs or runners on slippery floors. See Berrytime's guide to [pet-friendly rugs](https://berrytime.com/pet-friendly-rugs/).
+- Rugs or runners on slippery floors, so stiff legs get grip.
 - A [ramp or steps](/go/amazon-dog-ramp) for the car and sofa.
 - An [orthopedic bed](/go/amazon-orthopedic-dog-bed) away from drafts.
 - Raised bowls for large dogs that struggle to bend.

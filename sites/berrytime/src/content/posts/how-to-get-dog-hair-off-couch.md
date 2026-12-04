@@ -65,4 +65,4 @@ Fine for clothes. On a whole couch it costs too much in sheets and time.
 - **Run a HEPA air purifier.** It catches loose hair and dander floating in the room. See [our air purifier guide](/best-air-purifiers-for-pets/).
 - **Choose the next couch carefully.** Tight weaves, performance fabrics and leather release fur; loose weaves and bouclé grab it.
 
-Heavy seasonal shedding can also reflect diet and coat health. Our sister site Wunderbark covers [what helps a dog's coat](https://wunderbark.com/fish-oil-for-dogs/).
+Heavy shedding outside the usual seasons can reflect diet or coat health, so it is worth raising with your vet.

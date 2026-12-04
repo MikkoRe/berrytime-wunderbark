@@ -19,7 +19,7 @@ npm run build              # both sites, outputs sites/<site>/dist
 - Cloudflare Pages projects: `berrytime` and `wunderbark` (production branch `main`).
 - Git integration (one Pages project per site, same repo). Build command `npm run build -w sites/<site>`, output `sites/<site>/dist`, root directory = repo root, `NODE_VERSION=22`.
 - Direct Upload from a cloud session is blocked by its network policy; use Git integration. Settings in `docs/deploy-status.md`.
-- Custom domains: berrytime.com and wunderbark.com plus www, on Cloudflare zones. DNS steps in `docs/dns-hostinger.md`.
+- Custom domains: berrytime.com and wunderbark.com plus www, on Cloudflare zones. DNS steps in `docs/dns-nameservers.md`.
 
 ## Notion Content Calendar
 

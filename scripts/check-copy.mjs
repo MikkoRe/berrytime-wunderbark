@@ -10,6 +10,7 @@ const rules = [
   { re: /\bfur ?baby\b|\bpawfect\b/i, msg: 'banned pun' },
   { re: /\b(cures?|heals?|prevents?)\b[^.\n]{0,60}\b(cancer|arthritis|disease|infection)/i, msg: 'disease claim' },
   { re: /\bactive ingredient/i, msg: '"active" for Roots ingredients' },
+  { re: /sister site/i, msg: 'cross-site mention' },
 ];
 
 const files = [];
@@ -24,6 +25,8 @@ let bad = 0;
 for (const f of files) {
   if (f.endsWith('check-copy.mjs') || f.includes('skills/impeccable/')) continue; // vendored, upstream text
   readFileSync(f, 'utf8').split('\n').forEach((line, i) => {
+    const other = f.startsWith('sites/berrytime/') ? /wunderbark/i : f.startsWith('sites/wunderbark/') ? /berrytime/i : null;
+    if (other && other.test(line)) { bad++; console.log(`${f}:${i + 1}  mentions the other site: ${line.trim().slice(0, 120)}`); }
     for (const { re, msg, all } of rules) {
       if (!all && !f.startsWith('sites/')) continue;
       if (re.test(line) && !/check-copy: ignore/.test(line)) {

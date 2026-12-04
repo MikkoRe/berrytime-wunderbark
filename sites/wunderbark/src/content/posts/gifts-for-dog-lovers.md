@@ -59,4 +59,3 @@ Dog people do not need another paw-print mug. They want things that make the wal
 - Choose washable over pretty.
 - Consumables (treats, chews, poop bags) always get used. Check for ingredient allergies first.
 
-Want more ideas for the human? Our sister site Berrytime has a longer list of [gifts for dog lovers](https://berrytime.com/gifts-for-dog-lovers/) for home and everyday life.

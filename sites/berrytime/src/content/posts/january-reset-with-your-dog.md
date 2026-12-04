@@ -50,7 +50,7 @@ January is a good month for small admin that keeps the year calm:
 - **Book the dog's annual vet visit** if it is due. Ask about weight and dental health; both creep up over winter.
 - **Weigh your dog.** Many dogs gain a little over the holidays. Cut treats by a quarter if needed.
 - **Check supplies.** Flea and tick prevention, food, the first-aid kit.
-- **Look at your dog's age.** Large breeds count as senior earlier than you might think. Wunderbark explains [when a dog is considered a senior](https://wunderbark.com/when-is-a-dog-a-senior/).
+- **Look at your dog's age.** Large breeds count as senior earlier than you might think. The [AAHA senior care guidelines](https://www.aaha.org/resources/2023-aaha-senior-care-guidelines-for-dogs-and-cats/defining-the-senior-patient/) count a dog as senior in the last 25% of its expected lifespan, which comes sooner for big dogs.
 
 ## A drink to end the month
 

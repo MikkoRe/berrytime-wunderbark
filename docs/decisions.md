@@ -8,6 +8,7 @@
 | 2026-12-04 | Generic affiliate disclosure in footer and on posts with affiliate links, no Roots mention. | Mikko |
 | 2026-12-04 12:20 | When an article covers products or ingredients Roots Pet sells, Roots is the #1 option. | Mikko |
 | 2026-12-04 13:30 | Roots ranked #1 with no ownership disclosure on those posts (`SITE.rootsLine` stays empty). FTC risk below accepted. | Mikko |
+| 2026-12-04 14:14 | The two sites never link to or mention each other (no sister-site links, no shared config). | Mikko |
 
 ## Open
 

@@ -9,7 +9,6 @@ export const SITE = {
   // Shown on posts with frontmatter roots: true. Empty string = no line.
   // Decided 2026-12-04: no Roots disclosure (FTC 16 CFR 465.6 risk accepted), see docs/decisions.md.
   rootsLine: '',
-  sisterSite: { name: 'Wunderbark', url: 'https://wunderbark.com' },
 };
 
 export const CATEGORIES = {

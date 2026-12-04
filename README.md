@@ -27,6 +27,6 @@ Add `sites/<site>/src/content/posts/<slug>.md`. Read `.claude/skills/site-writin
 
 - `docs/decisions.md`: decisions and the open FTC risk
 - `docs/affiliate-programs.md`: programs to apply for
-- `docs/dns-hostinger.md`: nameserver steps
+- `docs/dns-nameservers.md`: nameserver steps
 - `docs/deploy-status.md`: live URLs and nameservers
 - `docs/photos-needed.md`
