@@ -22,7 +22,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
     <section class="hero">
       <div class="wrap hero-grid">
         <a class="hero-text" href={`/${lead.id}/`}>
-          <h2 class="h1"><mark>{lead.data.title}</mark></h2>
+          <h2 class="h1"><mark class="swipe">{lead.data.title}</mark></h2>
           <p class="dek">{lead.data.dek}</p>
           <span class="hero-go">Read issue No. {String(nos.get(lead.id)).padStart(2, '0')} <span aria-hidden="true">→</span></span>
         </a>

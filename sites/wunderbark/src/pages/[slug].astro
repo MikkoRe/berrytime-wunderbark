@@ -37,6 +37,7 @@ const jsonld: object[] = [
 if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
 <Base title={d.title} description={d.description} type="article" jsonld={jsonld}>
+  <div class="walk" aria-hidden="true"></div>
   <header class="article-head">
     <p class="crumbs"><a href="/">Wunderbark</a> › <a href={`/category/${d.category}/`}>{cat.label}</a></p>
     <h1>{d.title}</h1>
@@ -90,4 +91,15 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <div class="grid grid--3">{related.map((p) => <PostCard post={p} />)}</div>
     </div>
   </section>
+<script>
+  // Highlight the section you are reading in the table of contents.
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const byId = new Map(links.map((a) => [decodeURIComponent(a.hash.slice(1)), a]));
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) {
+      links.forEach((a) => a.classList.toggle('is-active', a.hash.slice(1) === e.target.id));
+    }
+  }, { rootMargin: '0px 0px -70% 0px' });
+  byId.forEach((_, id) => { const h = document.getElementById(id); if (h) io.observe(h); });
+</script>
 </Base>
