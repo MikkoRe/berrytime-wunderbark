@@ -1,0 +1,560 @@
+[
+ {
+  "site": "berrytime",
+  "slug": "_home",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A sunny living room with a dog asleep on a striped rug",
+  "prompt": "Wide shot of a sunny, stylish small living room, a medium mixed-breed dog asleep on a striped cobalt and white rug, a yellow armchair, plants, a stack of magazines, morning sun. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 0
+ },
+ {
+  "site": "wunderbark",
+  "slug": "_home",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A happy dog trotting along a sunny park path",
+  "prompt": "A cheerful medium-sized mixed-breed dog trotting toward the camera along a park path at golden hour, ears flopping, tongue out, owner's legs and leash blurred behind, wide open sky. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 1
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-air-purifiers-for-pets",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A white air purifier beside a sofa where a dog naps",
+  "prompt": "A plain white unbranded tower air purifier beside a light sofa where a golden retriever naps in a sunlit living room. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 2
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-air-purifiers-for-pets",
+  "key": "a",
+  "anchor": "## How to choose",
+  "alt": "Dog fur and dust caught in a beam of window light",
+  "prompt": "Close detail of a few dog hairs and dust motes floating in a beam of window light above a wood floor, a dog's paw at the edge of frame. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 3
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-air-purifiers-for-pets",
+  "key": "b",
+  "anchor": "## Where to put it",
+  "alt": "An air purifier placed in a bedroom corner near a dog bed",
+  "prompt": "A plain white unbranded air purifier in a bright bedroom corner, a round dog bed nearby with a small terrier curled up, open floor space around it. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 4
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-robot-vacuum-for-pet-hair",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A robot vacuum on a wood floor with a curious dog watching",
+  "prompt": "A plain unbranded round robot vacuum on a light oak floor, a curious corgi watching it from a few feet away, bright modern apartment. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 5
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-robot-vacuum-for-pet-hair",
+  "key": "a",
+  "anchor": "## What matters with a dog",
+  "alt": "Dog hair gathered along a baseboard",
+  "prompt": "Close-up of tufts of dog hair gathered along a white baseboard and the edge of a rug, a dog's tail just in frame. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 6
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-robot-vacuum-for-pet-hair",
+  "key": "b",
+  "anchor": "## Making it work",
+  "alt": "A tidy floor with cords lifted and a dog bowl on a mat",
+  "prompt": "A tidy bright floor with cables clipped up off the ground, a dog water bowl on a washable mat, clear paths between furniture. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 7
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-walking-pads",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A walking pad under a standing desk in a small apartment",
+  "prompt": "A slim plain unbranded walking pad under a standing desk in a small bright apartment, person in socks walking, laptop, a dog lying on a rug watching. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 8
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-walking-pads",
+  "key": "a",
+  "anchor": "## What to check before buying",
+  "alt": "A walking pad folded and stored under a sofa",
+  "prompt": "A slim plain unbranded walking pad slid half under a low sofa for storage in a compact bright living room. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 9
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-walking-pads",
+  "key": "b",
+  "anchor": "## With a dog in the house",
+  "alt": "A dog resting on its bed a safe distance from a walking pad",
+  "prompt": "A calm dog lying on its own bed several feet away from a walking pad in use, a baby gate in the doorway, bright room. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 10
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-weighted-blankets",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A chunky knit weighted blanket on a couch with a sleepy dog",
+  "prompt": "A chunky cream knit weighted blanket draped over a sofa, a sleepy dog's head resting on it, winter afternoon light, a yellow mug on the side table. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 11
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-weighted-blankets",
+  "key": "a",
+  "anchor": "## Knit or bead-filled?",
+  "alt": "Two weighted blankets side by side, one knit and one quilted",
+  "prompt": "Two weighted blankets folded side by side on a bed, one chunky open knit in cobalt, one quilted grid pattern in white, flat lay from above. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 12
+ },
+ {
+  "site": "berrytime",
+  "slug": "best-weighted-blankets",
+  "key": "b",
+  "anchor": "## Living with a dog and a weighted blanket",
+  "alt": "A dog curled up next to a person under a blanket on the couch",
+  "prompt": "A person reading on the couch under a knit blanket, a small dog curled up beside them on top of a separate throw, cozy winter evening light. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 13
+ },
+ {
+  "site": "berrytime",
+  "slug": "dry-january-mocktails",
+  "key": "hero",
+  "anchor": null,
+  "alt": "Colorful mocktails on a kitchen counter",
+  "prompt": "Four colorful mocktails in different glasses on a white kitchen counter, grapefruit, rosemary, lime and cranberry garnishes, bright overhead daylight. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 14
+ },
+ {
+  "site": "berrytime",
+  "slug": "dry-january-mocktails",
+  "key": "a",
+  "anchor": "## 3. Ginger lime fizz",
+  "alt": "A ginger lime fizz with fresh lime wedges",
+  "prompt": "A tall glass of sparkling ginger lime drink with ice and lime wedges, fresh ginger root on a cutting board beside it. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 15
+ },
+ {
+  "site": "berrytime",
+  "slug": "dry-january-mocktails",
+  "key": "b",
+  "anchor": "## Bottles worth keeping in the fridge",
+  "alt": "Sparkling water and tonic bottles in an open fridge door",
+  "prompt": "An open fridge door with unlabeled glass bottles of sparkling water, tonic and juice, lemons and limes in a bowl. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 16
+ },
+ {
+  "site": "berrytime",
+  "slug": "gifts-for-dog-lovers",
+  "key": "hero",
+  "anchor": null,
+  "alt": "Wrapped gifts, a dog toy and a leash on a table",
+  "prompt": "Flat lay of wrapped presents in cobalt and yellow paper, a rope dog toy, a leather leash and a paw balm tin without labels, on a white table. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 17
+ },
+ {
+  "site": "berrytime",
+  "slug": "gifts-for-dog-lovers",
+  "key": "a",
+  "anchor": "## For the walk",
+  "alt": "A hands-free leash and treat pouch ready for a walk",
+  "prompt": "A hands-free leash, a treat pouch and a small clip-on light laid out by a front door with sneakers, plain unbranded gear. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 18
+ },
+ {
+  "site": "berrytime",
+  "slug": "gifts-for-dog-lovers",
+  "key": "b",
+  "anchor": "### 4. A really good bed",
+  "alt": "A dog stretched out on a plush new bed",
+  "prompt": "A dog stretched out happily on a plush round dog bed beside a window, gift ribbon on the floor. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 19
+ },
+ {
+  "site": "berrytime",
+  "slug": "how-to-get-dog-hair-off-couch",
+  "key": "hero",
+  "anchor": null,
+  "alt": "Dog hair on a gray couch cushion with a rubber glove",
+  "prompt": "A gray fabric couch cushion covered in light dog hair, a yellow rubber glove wiping a clean stripe through it, a dog lying on the floor in soft focus. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 20
+ },
+ {
+  "site": "berrytime",
+  "slug": "how-to-get-dog-hair-off-couch",
+  "key": "a",
+  "anchor": "## 3. The vacuum's upholstery tool (5 minutes)",
+  "alt": "A handheld vacuum tool on a sofa seat",
+  "prompt": "A plain unbranded handheld vacuum upholstery tool cleaning a sofa seat, bright room. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 21
+ },
+ {
+  "site": "berrytime",
+  "slug": "how-to-get-dog-hair-off-couch",
+  "key": "b",
+  "anchor": "## Make the next cleanup shorter",
+  "alt": "A washable throw on a couch where the dog likes to sit",
+  "prompt": "A washable cotton throw folded on one end of a sofa, a dog sitting on it, the rest of the couch clean. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 22
+ },
+ {
+  "site": "berrytime",
+  "slug": "january-reset-with-your-dog",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A person and dog setting out on a winter morning walk",
+  "prompt": "A person in a warm coat and a dog on a leash setting out on a crisp winter morning walk on a city sidewalk, bright cold sunlight. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 23
+ },
+ {
+  "site": "berrytime",
+  "slug": "january-reset-with-your-dog",
+  "key": "a",
+  "anchor": "## Week 2: Home",
+  "alt": "A freshly washed dog bed and tidy toy basket",
+  "prompt": "A freshly washed dog bed drying by a sunny window, a tidy basket of dog toys beside it. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 24
+ },
+ {
+  "site": "berrytime",
+  "slug": "january-reset-with-your-dog",
+  "key": "b",
+  "anchor": "## Week 3: Rest",
+  "alt": "A dog asleep on the couch on a quiet afternoon",
+  "prompt": "A dog fast asleep on a couch on a quiet afternoon, a book and a cup of tea on the side table. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 25
+ },
+ {
+  "site": "berrytime",
+  "slug": "pet-friendly-rugs",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A flatweave rug in an entryway with a dog's muddy paws",
+  "prompt": "A striped flatweave rug in a bright entryway, a dog with slightly muddy paws standing on it, rain boots by the door. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 26
+ },
+ {
+  "site": "berrytime",
+  "slug": "pet-friendly-rugs",
+  "key": "a",
+  "anchor": "## Flatweaves",
+  "alt": "Close-up texture of a flatweave rug",
+  "prompt": "Close-up texture of a cobalt and cream flatweave rug on a wood floor, a dog paw resting on the corner. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 27
+ },
+ {
+  "site": "berrytime",
+  "slug": "pet-friendly-rugs",
+  "key": "b",
+  "anchor": "## Indoor-outdoor polypropylene",
+  "alt": "An indoor-outdoor rug on a patio with a dog",
+  "prompt": "A patterned indoor-outdoor rug on a small sunny patio, a dog lying on it, potted plants. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 28
+ },
+ {
+  "site": "berrytime",
+  "slug": "pet-safe-cleaning-products",
+  "key": "hero",
+  "anchor": null,
+  "alt": "Plain cleaning bottles and cloths on a counter with a dog nearby",
+  "prompt": "Plain unlabeled glass spray bottles, a lemon, baking soda in a jar and microfiber cloths on a bright kitchen counter, a dog's head peeking in at the edge. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 29
+ },
+ {
+  "site": "berrytime",
+  "slug": "pet-safe-cleaning-products",
+  "key": "a",
+  "anchor": "## Floors",
+  "alt": "A mop on a clean kitchen floor with a dog waiting",
+  "prompt": "A flat mop on a gleaming clean kitchen floor, a dog waiting patiently in the doorway. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 30
+ },
+ {
+  "site": "berrytime",
+  "slug": "pet-safe-cleaning-products",
+  "key": "b",
+  "anchor": "## Simple DIY options",
+  "alt": "Vinegar, baking soda and a spray bottle for DIY cleaning",
+  "prompt": "A plain glass spray bottle, a jar of baking soda, white vinegar in an unlabeled bottle and a lemon on a wood board. Bright editorial lifestyle photograph for a modern home magazine. Crisp daylight, white walls, clean bright apartment, small bold pops of cobalt blue and butter yellow, candid and real, shallow depth of field. No text, no logos, no brand names, no visible screens.",
+  "index": 31
+ },
+ {
+  "site": "wunderbark",
+  "slug": "dog-anxiety-and-stress",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A worried dog resting its chin on a windowsill",
+  "prompt": "A medium-sized dog resting its chin on a windowsill looking outside with a slightly worried expression, soft afternoon window light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 32
+ },
+ {
+  "site": "wunderbark",
+  "slug": "dog-anxiety-and-stress",
+  "key": "a",
+  "anchor": "## Signs of stress",
+  "alt": "A dog with ears back and a tucked tail",
+  "prompt": "A dog standing with ears pulled back and tail tucked, lip slightly licked, in a hallway, gentle light, empathetic photo. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 33
+ },
+ {
+  "site": "wunderbark",
+  "slug": "dog-anxiety-and-stress",
+  "key": "b",
+  "anchor": "### 3. A safe spot",
+  "alt": "A dog relaxing in a covered crate with a blanket",
+  "prompt": "A dog relaxing in a cozy covered crate with a soft blanket and a chew, door open, calm warm room. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 34
+ },
+ {
+  "site": "wunderbark",
+  "slug": "fish-oil-for-dogs",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A dog waiting by its food bowl in a sunny kitchen",
+  "prompt": "A happy dog sitting by its food bowl in a sunny kitchen looking up, a plain amber pump bottle on the counter. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 35
+ },
+ {
+  "site": "wunderbark",
+  "slug": "fish-oil-for-dogs",
+  "key": "a",
+  "anchor": "## Dose by weight",
+  "alt": "Small and large dogs side by side",
+  "prompt": "A small terrier and a large Labrador sitting side by side on a lawn at golden hour, size difference clear. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 36
+ },
+ {
+  "site": "wunderbark",
+  "slug": "fish-oil-for-dogs",
+  "key": "b",
+  "anchor": "## Fish oil and older dogs",
+  "alt": "An older dog with a gray muzzle resting in the sun",
+  "prompt": "An older dog with a gray muzzle resting on a porch in warm evening sun, content. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 37
+ },
+ {
+  "site": "wunderbark",
+  "slug": "fresh-dog-food-delivery",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A bowl of fresh cooked dog food on a kitchen floor",
+  "prompt": "A ceramic bowl of fresh cooked dog food with visible turkey, carrots and peas on a kitchen floor, a dog's nose approaching, warm morning light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 38
+ },
+ {
+  "site": "wunderbark",
+  "slug": "fresh-dog-food-delivery",
+  "key": "a",
+  "anchor": "## The services",
+  "alt": "An insulated delivery box on a doorstep",
+  "prompt": "A plain unbranded insulated cardboard delivery box on a sunny front doorstep, a curious dog sniffing it. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 39
+ },
+ {
+  "site": "wunderbark",
+  "slug": "fresh-dog-food-delivery",
+  "key": "b",
+  "anchor": "## Is fresh right for your dog?",
+  "alt": "A dog licking its lips after a meal",
+  "prompt": "A happy dog licking its lips beside an empty bowl in a warm kitchen. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 40
+ },
+ {
+  "site": "wunderbark",
+  "slug": "gifts-for-dog-lovers",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A dog sitting among wrapped gifts",
+  "prompt": "A dog sitting among wrapped gifts in kraft paper with marigold ribbon, warm living room light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 41
+ },
+ {
+  "site": "wunderbark",
+  "slug": "gifts-for-dog-lovers",
+  "key": "a",
+  "anchor": "## For the outdoor adventurer",
+  "alt": "A dog in a harness on a hiking trail",
+  "prompt": "A dog in a plain hiking harness on a forest trail at golden hour, owner's boots beside it. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 42
+ },
+ {
+  "site": "wunderbark",
+  "slug": "gifts-for-dog-lovers",
+  "key": "b",
+  "anchor": "## For someone with an older dog",
+  "alt": "An older dog on an orthopedic bed",
+  "prompt": "An older dog with a gray muzzle resting on a thick orthopedic dog bed by a window. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 43
+ },
+ {
+  "site": "wunderbark",
+  "slug": "how-to-tell-if-dog-is-in-pain",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A dog lying quietly on its side while its owner strokes it",
+  "prompt": "A dog lying quietly on its side on a rug while an owner gently strokes its head, soft natural light, tender mood. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 44
+ },
+ {
+  "site": "wunderbark",
+  "slug": "how-to-tell-if-dog-is-in-pain",
+  "key": "a",
+  "anchor": "## Posture",
+  "alt": "A dog hesitating at the bottom of the stairs",
+  "prompt": "A middle-aged dog hesitating at the bottom of a wooden staircase, looking up, warm light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 45
+ },
+ {
+  "site": "wunderbark",
+  "slug": "how-to-tell-if-dog-is-in-pain",
+  "key": "b",
+  "anchor": "## What to do before the vet",
+  "alt": "An owner sitting calmly beside a resting dog",
+  "prompt": "An owner sitting on the floor beside a resting dog, phone in hand, calm, warm home light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 46
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-biting",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A puppy chewing on a rope toy instead of a hand",
+  "prompt": "A playful puppy chewing a rope toy held by a person's hand, small sharp teeth visible, soft morning light on a wood floor. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 47
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-biting",
+  "key": "a",
+  "anchor": "### 4. Protect nap time",
+  "alt": "A sleepy puppy napping in a pen",
+  "prompt": "A sleepy puppy napping in a playpen with a blanket, afternoon light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 48
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-biting",
+  "key": "b",
+  "anchor": "### 5. Give the teeth a job",
+  "alt": "A puppy with a chew toy and a frozen lick mat",
+  "prompt": "A puppy working on a rubber chew toy next to a lick mat on a kitchen floor. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 49
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-potty-schedule",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A puppy on the grass outside the back door",
+  "prompt": "A small puppy standing on the grass just outside a back door in early morning sun, owner's slippers at the doorstep. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 50
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-potty-schedule",
+  "key": "a",
+  "anchor": "## The routine, every trip",
+  "alt": "A puppy on a leash at the same potty spot",
+  "prompt": "A puppy on a leash at a small patch of grass in a backyard, owner holding a treat, morning light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 51
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-potty-schedule",
+  "key": "b",
+  "anchor": "## Signs your puppy needs to go",
+  "alt": "A puppy sniffing in circles on the floor",
+  "prompt": "A puppy sniffing the floor in a circle near a door indoors, warm light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 52
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-training-techniques",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A puppy sitting and looking up at a treat",
+  "prompt": "A puppy sitting attentively and looking up at a treat in an owner's hand in a sunny backyard. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 53
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-training-techniques",
+  "key": "a",
+  "anchor": "## 2. Crate",
+  "alt": "A puppy stepping into an open crate",
+  "prompt": "A puppy stepping willingly into an open crate with a soft bed inside, warm living room. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 54
+ },
+ {
+  "site": "wunderbark",
+  "slug": "puppy-training-techniques",
+  "key": "b",
+  "anchor": "## 5. Handling",
+  "alt": "An owner gently checking a puppy's paw",
+  "prompt": "An owner gently holding and checking a puppy's front paw, puppy relaxed on a blanket. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 55
+ },
+ {
+  "site": "wunderbark",
+  "slug": "supplements-for-older-dogs",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A gray-muzzled senior dog on a sunny walk",
+  "prompt": "A gray-muzzled senior Labrador walking happily on a sunny path in autumn, relaxed and content. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 56
+ },
+ {
+  "site": "wunderbark",
+  "slug": "supplements-for-older-dogs",
+  "key": "a",
+  "anchor": "## 3. Glucosamine and chondroitin",
+  "alt": "An older dog getting up from its bed",
+  "prompt": "An older dog stretching as it gets up from its bed in the morning, warm window light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 57
+ },
+ {
+  "site": "wunderbark",
+  "slug": "supplements-for-older-dogs",
+  "key": "b",
+  "anchor": "## How to read a label",
+  "alt": "A person reading a plain supplement label at the counter",
+  "prompt": "A person's hands holding a plain unlabeled supplement jar, reading the back, an older dog sitting at their feet in a warm kitchen. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 58
+ },
+ {
+  "site": "wunderbark",
+  "slug": "when-is-a-dog-a-senior",
+  "key": "hero",
+  "anchor": null,
+  "alt": "A senior dog with a gray face resting on a porch",
+  "prompt": "Close portrait of a senior dog with a gray face and kind eyes resting on a sunny porch. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 59
+ },
+ {
+  "site": "wunderbark",
+  "slug": "when-is-a-dog-a-senior",
+  "key": "a",
+  "anchor": "## Senior age by size",
+  "alt": "Three dogs of different sizes on a lawn",
+  "prompt": "A small, a medium and a large dog of different ages lying together on a lawn at golden hour. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 60
+ },
+ {
+  "site": "wunderbark",
+  "slug": "when-is-a-dog-a-senior",
+  "key": "b",
+  "anchor": "### Make the house easier",
+  "alt": "A rug runner on a hallway floor for an older dog",
+  "prompt": "An older dog walking on a non-slip rug runner across a smooth wooden hallway floor, warm light. Warm natural-light documentary photograph. Soft golden light, gentle film grain, warm cream, sky blue and marigold tones, real relaxed dog, candid moment, not posed. No text, no logos, no brand names.",
+  "index": 61
+ }
+]

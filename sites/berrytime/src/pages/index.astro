@@ -1,13 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
+import { Image } from 'astro:assets';
 import Cover from '../components/Cover.astro';
+import { homeHero } from '../lib/images';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts, issueNumbers } from '../lib/posts';
 const posts = await allPosts();
 const nos = issueNumbers(posts);
 const lead = posts.find((p) => p.data.featured) ?? posts[0];
 const rest = posts.filter((p) => p.id !== lead.id);
+const photo = homeHero();
 const tiles = [
   { href: '/category/home/', small: 'For the fur on everything', big: 'At home, with a dog', cls: 'cobalt' },
   { href: '/category/feel-good/', small: 'For a better week', big: 'Small rituals', cls: 'mist' },
@@ -26,7 +29,9 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
           <p class="dek">{lead.data.dek}</p>
           <span class="hero-go">Read issue No. {String(nos.get(lead.id)).padStart(2, '0')} <span aria-hidden="true">→</span></span>
         </a>
-        <Cover cat={lead.data.category} word={lead.data.kicker} no={nos.get(lead.id)!} class="hero-cover" />
+        {photo
+          ? <Image class="hero-cover hero-photo" src={photo.src} alt={photo.alt} widths={[640, 1000, 1400]} sizes="(max-width: 900px) 100vw, 640px" loading="eager" fetchpriority="high" />
+          : <Cover cat={lead.data.category} word={lead.data.kicker} no={nos.get(lead.id)!} class="hero-cover" />}
       </div>
     </section>
   )}

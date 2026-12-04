@@ -1,10 +1,14 @@
 ---
+import { Image } from 'astro:assets';
+import { rootsPhoto, isRootsLink } from '../lib/images';
 interface Pick { name: string; link: string; bestFor: string; retailer: string; facts: string[] }
 interface Props { pick: Pick; compact?: boolean; label?: string }
 const { pick, compact = false, label = 'Our top pick' } = Astro.props;
+const photo = isRootsLink(pick.link) ? rootsPhoto : undefined;
 ---
 <aside class={`pick ${compact ? 'pick--compact' : ''}`} aria-label={`${label}: ${pick.name}`}>
   <p class="pick-flag">{label}</p>
+  {photo && <Image class="pick-photo" src={photo} alt={`${pick.name}: pouch and soft chews`} widths={compact ? [160, 320] : [240, 480]} sizes={compact ? '120px' : '200px'} />}
   <p class="pick-name">{pick.name}</p>
   <p class="pick-for"><span>Best for</span> {pick.bestFor}</p>
   {!compact && <ul class="pick-facts">{pick.facts.map((f) => <li>{f}</li>)}</ul>}

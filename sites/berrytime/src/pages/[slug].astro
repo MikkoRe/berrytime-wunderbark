@@ -3,6 +3,8 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import PickCard from '../components/PickCard.astro';
+import { Image } from 'astro:assets';
+import { heroOf } from '../lib/images';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts, fmtDate, readingTime, hasAffiliate, issueNumbers, pad, type Post } from '../lib/posts';
 
@@ -13,6 +15,7 @@ export async function getStaticPaths() {
 const { post, posts } = Astro.props as { post: Post; posts: Post[] };
 const { Content, headings } = await render(post);
 const d = post.data;
+const hero = heroOf(post.id);
 const cat = CATEGORIES[d.category];
 const toc = headings.filter((h) => h.depth === 2);
 const nos = issueNumbers(posts);
@@ -45,6 +48,7 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
       <p class="dek">{d.dek}</p>
     </div>
   </header>
+  {hero && <figure class="wrap article-photo"><Image src={hero.src} alt={hero.alt} widths={[700, 1100, 1600]} sizes="(max-width: 1320px) 100vw, 1320px" loading="eager" fetchpriority="high" /></figure>}
   <div class="wrap article-layout">
     <aside class="rail">
       <p class="rail-no" aria-hidden="true">No.<b>{pad(no)}</b></p>

@@ -4,6 +4,8 @@ import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Cover from '../components/Cover.astro';
 import PickCard from '../components/PickCard.astro';
+import { Image } from 'astro:assets';
+import { heroOf } from '../lib/images';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts, fmtDate, readingTime, hasAffiliate, type Post } from '../lib/posts';
 
@@ -14,6 +16,7 @@ export async function getStaticPaths() {
 const { post, posts } = Astro.props as { post: Post; posts: Post[] };
 const { Content, headings } = await render(post);
 const d = post.data;
+const hero = heroOf(post.id);
 const cat = CATEGORIES[d.category];
 const toc = headings.filter((h) => h.depth === 2);
 const url = new URL(`/${post.id}/`, SITE.url).toString();
@@ -46,7 +49,9 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
     {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine} <a href="/disclosure/">How this works</a>.</p>}
     {d.roots && SITE.rootsLine && <p class="disclose">{SITE.rootsLine}</p>}
   </header>
-  {!d.topPick && <div class="wrap"><Cover id={post.id} cat={d.category} word={d.kicker} class="article-cover" /></div>}
+  {hero
+    ? <figure class="wrap article-photo"><Image src={hero.src} alt={hero.alt} widths={[700, 1100, 1500]} sizes="(max-width: 1100px) 100vw, 1100px" loading="eager" fetchpriority="high" /></figure>
+    : !d.topPick && <div class="wrap"><Cover id={post.id} cat={d.category} word={d.kicker} class="article-cover" /></div>}
   <div class="wrap article-layout">
     <article class="prose">
       <section class="quick" aria-labelledby="quick-h">

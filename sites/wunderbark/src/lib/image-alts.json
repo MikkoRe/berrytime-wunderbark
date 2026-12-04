@@ -1,0 +1,55 @@
+{
+ "_home": {
+  "hero": "A happy dog trotting along a sunny park path"
+ },
+ "dog-anxiety-and-stress": {
+  "hero": "A worried dog resting its chin on a windowsill",
+  "a": "A dog with ears back and a tucked tail",
+  "b": "A dog relaxing in a covered crate with a blanket"
+ },
+ "fish-oil-for-dogs": {
+  "hero": "A dog waiting by its food bowl in a sunny kitchen",
+  "a": "Small and large dogs side by side",
+  "b": "An older dog with a gray muzzle resting in the sun"
+ },
+ "fresh-dog-food-delivery": {
+  "hero": "A bowl of fresh cooked dog food on a kitchen floor",
+  "a": "An insulated delivery box on a doorstep",
+  "b": "A dog licking its lips after a meal"
+ },
+ "gifts-for-dog-lovers": {
+  "hero": "A dog sitting among wrapped gifts",
+  "a": "A dog in a harness on a hiking trail",
+  "b": "An older dog on an orthopedic bed"
+ },
+ "how-to-tell-if-dog-is-in-pain": {
+  "hero": "A dog lying quietly on its side while its owner strokes it",
+  "a": "A dog hesitating at the bottom of the stairs",
+  "b": "An owner sitting calmly beside a resting dog"
+ },
+ "puppy-biting": {
+  "hero": "A puppy chewing on a rope toy instead of a hand",
+  "a": "A sleepy puppy napping in a pen",
+  "b": "A puppy with a chew toy and a frozen lick mat"
+ },
+ "puppy-potty-schedule": {
+  "hero": "A puppy on the grass outside the back door",
+  "a": "A puppy on a leash at the same potty spot",
+  "b": "A puppy sniffing in circles on the floor"
+ },
+ "puppy-training-techniques": {
+  "hero": "A puppy sitting and looking up at a treat",
+  "a": "A puppy stepping into an open crate",
+  "b": "An owner gently checking a puppy's paw"
+ },
+ "supplements-for-older-dogs": {
+  "hero": "A gray-muzzled senior dog on a sunny walk",
+  "a": "An older dog getting up from its bed",
+  "b": "A person reading a plain supplement label at the counter"
+ },
+ "when-is-a-dog-a-senior": {
+  "hero": "A senior dog with a gray face resting on a porch",
+  "a": "Three dogs of different sizes on a lawn",
+  "b": "A rug runner on a hallway floor for an older dog"
+ }
+}

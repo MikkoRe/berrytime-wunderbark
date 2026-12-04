@@ -1,13 +1,19 @@
 ---
+import { Image } from 'astro:assets';
 import Cover from './Cover.astro';
+import { heroOf } from '../lib/images';
 import { CATEGORIES } from '../site.config';
 import type { Post } from '../lib/posts';
 interface Props { post: Post; no: number }
+const hero = heroOf(Astro.props.post.id);
 const { post, no } = Astro.props;
 ---
 <a class="card" href={`/${post.id}/`}>
-  <Cover cat={post.data.category} word={post.data.kicker} no={no} />
+  {hero
+    ? <Image class="card-img" src={hero.src} alt="" widths={[480, 800]} sizes="(max-width: 700px) 100vw, 400px" />
+    : <Cover cat={post.data.category} word={post.data.kicker} no={no} />}
   <div class="card-body">
+    {hero && <p class="card-no">No. {String(no).padStart(2, '0')}</p>}
     <h3>{post.data.title}</h3>
     <p class="card-meta">{CATEGORIES[post.data.category].label}</p>
   </div>

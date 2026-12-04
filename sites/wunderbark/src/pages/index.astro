@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
+import { Image } from 'astro:assets';
 import Cover from '../components/Cover.astro';
+import { homeHero } from '../lib/images';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts } from '../lib/posts';
 const posts = await allPosts();
@@ -14,6 +16,7 @@ const questions = [
   ['How much fish oil for my dog?', 'fish-oil-for-dogs'],
   ['Why won\'t my puppy stop biting?', 'puppy-biting'],
 ].filter(([, id]) => posts.some((p) => p.id === id));
+const photo = homeHero();
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
 ---
 <Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
@@ -26,7 +29,9 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
           <p>{lead.data.dek}</p>
           <span class="btn">Read the guide <span aria-hidden="true">→</span></span>
         </div>
-        <Cover id={lead.id} cat={lead.data.category} word={lead.data.kicker} class="hero-cover" />
+        {photo
+          ? <Image class="hero-cover hero-photo" src={photo.src} alt={photo.alt} widths={[640, 1000, 1400]} sizes="(max-width: 900px) 100vw, 600px" loading="eager" fetchpriority="high" />
+          : <Cover id={lead.id} cat={lead.data.category} word={lead.data.kicker} class="hero-cover" />}
       </a>
     </div>
   </section>
