@@ -29,7 +29,7 @@ The sites are independent-looking. Roots Pet is one option among several, never 
 7. Only facts from `references/roots-facts.md`. If you need a fact that is not there, leave it out and flag it.
 8. Link `/go/roots-lv`. The build adds UTM (campaign = slug) and `rel="sponsored nofollow noopener"`.
 9. Set `roots: true` in frontmatter so the post shows the disclosure line once one is set in `site.config.ts`.
-10. No Roots ownership disclosure today (decision 2026-12-04). See `docs/decisions.md` for the FTC risk. Do not add any wording that implies independence ("we are not paid", "unbiased", "independent review") on a post with Roots.
+10. No Roots ownership disclosure (Mikko, 2026-12-04 13:30 UTC, risk accepted). See `docs/decisions.md` for the FTC risk. Do not add any wording that implies independence ("we are not paid", "unbiased", "independent review") on a post with Roots.
 
 ## Article structure
 

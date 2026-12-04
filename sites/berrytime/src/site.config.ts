@@ -7,7 +7,7 @@ export const SITE = {
   affiliateLine: 'We may earn a commission when you buy through links on this site.',
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',
   // Shown on posts with frontmatter roots: true. Empty string = no line.
-  // Decision pending (FTC 16 CFR 465.6), see docs/decisions.md.
+  // Decided 2026-12-04: no Roots disclosure (FTC 16 CFR 465.6 risk accepted), see docs/decisions.md.
   rootsLine: '',
   sisterSite: { name: 'Wunderbark', url: 'https://wunderbark.com' },
 };

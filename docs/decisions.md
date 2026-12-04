@@ -7,10 +7,10 @@
 | 2026-12-04 | No disclosure of the Roots Pet ownership link. | Mikko |
 | 2026-12-04 | Generic affiliate disclosure in footer and on posts with affiliate links, no Roots mention. | Mikko |
 | 2026-12-04 12:20 | When an article covers products or ingredients Roots Pet sells, Roots is the #1 option. | Mikko |
+| 2026-12-04 13:30 | Roots ranked #1 with no ownership disclosure on those posts (`SITE.rootsLine` stays empty). FTC risk below accepted. | Mikko |
 
 ## Open
 
-- Roots disclosure line on posts that rank Roots (toggle: `SITE.rootsLine`). Recommendation: a short line such as "Roots Pet is a sister company of this site." on `roots: true` posts.
 - Payout entity for affiliate income.
 - Personas and bylines (today: "The Berrytime editors", "The Wunderbark editors").
 - Newsletter provider (form is a placeholder).

@@ -8,7 +8,7 @@ export const SITE = {
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',
   healthLine: 'General information, not a diagnosis. If something seems wrong with your dog, call your vet.',
   // Shown on posts with frontmatter roots: true. Empty string = no line.
-  // Decision pending (FTC 16 CFR 465.6), see docs/decisions.md.
+  // Decided 2026-12-04: no Roots disclosure (FTC 16 CFR 465.6 risk accepted), see docs/decisions.md.
   rootsLine: '',
   sisterSite: { name: 'Berrytime', url: 'https://berrytime.com' },
 };
