@@ -14,6 +14,15 @@ faqs:
     a: "For adult humans, yes. Keep heavy blankets away from small dogs and puppies, who can get stuck underneath, and check that a curious dog cannot chew into a bead-filled blanket."
   - q: "Can you wash a weighted blanket?"
     a: "Many knit blankets are machine washable on gentle. Bead-filled blankets often have a removable cover that washes separately while the heavy insert is spot cleaned. Check the label before buying if you have a dog."
+topPick:
+  name: "Bearaby Cotton Napper"
+  link: bearaby-napper
+  bestFor: "A living room with a dog in it"
+  retailer: "Bearaby"
+  facts:
+    - "Chunky knit, no beads to leak"
+    - "Machine washable"
+    - "Breathes well; looks good left on the sofa"
 ---
 
 A weighted blanket is the most-requested winter comfort buy we see, and for good reason: the even pressure feels like being tucked in. The catch is that a bad one is hot, lumpy and impossible to wash. With a dog in the house, washability matters more than anything else.

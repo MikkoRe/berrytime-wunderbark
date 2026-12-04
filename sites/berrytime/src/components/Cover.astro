@@ -1,9 +1,10 @@
 ---
-import { cover } from '../lib/posts';
-interface Props { id: string; word: string; class?: string }
-const { id, word, class: cls = '' } = Astro.props;
-const c = cover(id);
+import { catCover, pad } from '../lib/posts';
+interface Props { cat: string; word: string; no: number; class?: string }
+const { cat, word, no, class: cls = '' } = Astro.props;
+const c = catCover(cat);
 ---
-<div class={`cover ${cls}`} style={`background:${c.bg};color:${c.fg}`} aria-hidden="true">
+<div class={`cover ${cls}`} style={`--cbg:${c.bg};--cfg:${c.fg}`} aria-hidden="true">
+  <span class="cover-no">No.&nbsp;{pad(no)}</span>
   <span class="cover-word">{word}</span>
 </div>

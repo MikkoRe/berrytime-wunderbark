@@ -4,6 +4,6 @@ interface Props { title: string; description: string; kicker?: string; noindex?:
 const { title, description, kicker = 'Wunderbark', noindex } = Astro.props;
 ---
 <Base title={title} description={description} noindex={noindex}>
-  <div class="wrap page-head"><p class="kicker">{kicker}</p><h1>{title}</h1></div>
+  <div class="wrap page-head"><h1>{title}</h1></div>
   <div class="wrap article-layout"><article class="prose"><slot /></article></div>
 </Base>

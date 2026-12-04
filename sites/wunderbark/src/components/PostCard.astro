@@ -6,9 +6,9 @@ interface Props { post: Post }
 const { post } = Astro.props;
 ---
 <a class="card" href={`/${post.id}/`}>
-  <Cover id={post.id} word={post.data.kicker} />
+  <Cover id={post.id} cat={post.data.category} word={post.data.kicker} />
   <div class="card-body">
-    <p class="kicker">{CATEGORIES[post.data.category].label}</p>
     <h3>{post.data.title}</h3>
+    <p class="card-meta">{CATEGORIES[post.data.category].label}</p>
   </div>
 </a>

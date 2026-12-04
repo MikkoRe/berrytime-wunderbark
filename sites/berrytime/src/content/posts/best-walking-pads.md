@@ -14,6 +14,15 @@ faqs:
     a: "Only with care. Keep dogs out of the room while the belt runs, unplug it or remove the safety key when you are done, and never let a dog walk on it unsupervised. Paws and tails can get caught at the rear roller."
   - q: "How fast does a walking pad go?"
     a: "Most top out around 4 mph, which is a brisk walk. A few models fold out handrails and go faster for jogging, but they are bigger and louder."
+topPick:
+  name: "WalkingPad P1"
+  link: amazon-walkingpad-p1
+  bestFor: "Small apartments"
+  retailer: "Amazon"
+  facts:
+    - "Folds in half to store upright or under a bed"
+    - "Walking only, modest top speed"
+    - "Fine for a desk setup"
 ---
 
 A walking pad is a flat, motorized belt without the big frame of a treadmill. It slides under a desk while you work and under a sofa when you do not. For people who work from home in a city apartment, it turns a dark January into 8,000 steps without leaving the building.

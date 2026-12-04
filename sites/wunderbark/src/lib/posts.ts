@@ -19,16 +19,12 @@ export function fmtDate(d: Date): string {
   return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 }
 
-// Deterministic cover colors per post, from the Sunny Walkies palette.
-const COVERS = [
-  { bg: '#FFB31A', fg: '#14213D' },
-  { bg: '#BFD6EE', fg: '#14213D' },
-  { bg: '#FFC3BB', fg: '#14213D' },
-  { bg: '#FFD9A0', fg: '#14213D' },
-  { bg: '#14213D', fg: '#FFB31A' },
-];
-export function cover(id: string) {
-  let h = 0;
-  for (const c of id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return COVERS[h % COVERS.length];
-}
+// Cover colours by category, so a colour means something.
+const CAT_COVERS: Record<string, { bg: string; fg: string }> = {
+  health: { bg: '#14213D', fg: '#FFB31A' },
+  food: { bg: '#FFB31A', fg: '#14213D' },
+  behavior: { bg: '#BFD6EE', fg: '#14213D' },
+  training: { bg: '#FF6B5B', fg: '#14213D' },
+  gear: { bg: '#FFFFFF', fg: '#14213D' },
+};
+export const catCover = (cat: string) => CAT_COVERS[cat] ?? CAT_COVERS.gear;

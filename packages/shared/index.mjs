@@ -2,7 +2,9 @@
 // Articles link to /go/<id>. At build end this integration rewrites every
 // /go/<id> href in the generated HTML to the real URL from links.json, adds
 // rel="sponsored nofollow noopener" and target="_blank", and adds UTM tags to
-// Roots Pet links (utm_campaign = the article slug).
+// Roots Pet links (utm_campaign = the article slug). Each link gets class "out"
+// and a visually hidden "(opens store in new tab)". Ranked h2/h3 headings get
+// a .rank badge.
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -52,12 +54,15 @@ export function affiliateLinks({ site }) {
           // /<slug>/index.html -> slug
           const slug = rel.length > 1 ? rel[rel.length - 2] : 'home';
           const html = readFileSync(file, 'utf8');
-          const next = html.replace(/<a([^>]*?)href="\/go\/([a-z0-9-]+)\/?"([^>]*)>/g, (_, pre, id, post) => {
+          let next = html.replace(/<a([^>]*?)href="\/go\/([a-z0-9-]+)\/?"([^>]*)>([\s\S]*?)<\/a>/g, (_, pre, id, post, inner) => {
             count++;
             const href = resolveLink(id, { site, slug }).replace(/&/g, '&amp;');
-            const attrs = (pre + post).replace(/\s(rel|target)="[^"]*"/g, '');
-            return `<a${attrs} href="${href}" rel="sponsored nofollow noopener" target="_blank">`;
+            let attrs = (pre + post).replace(/\s(rel|target)="[^"]*"/g, '');
+            attrs = /\sclass="/.test(attrs) ? attrs.replace(/\sclass="([^"]*)"/, ' class="$1 out"') : `${attrs} class="out"`;
+            return `<a${attrs} href="${href}" rel="sponsored nofollow noopener" target="_blank">${inner}<span class="sr"> (opens store in new tab)</span></a>`;
           });
+          // Ranked headings ("1. Name") get a styled rank badge.
+          next = next.replace(/<(h[23])([^>]*)>(\d{1,2})\. /g, '<$1$2><span class="rank">$3</span> ');
           if (next !== html) writeFileSync(file, next);
         }
         logger.info(`rewrote ${count} outbound commercial links`);

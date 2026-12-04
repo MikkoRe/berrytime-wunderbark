@@ -5,9 +5,15 @@ import Cover from '../components/Cover.astro';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts } from '../lib/posts';
 const posts = await allPosts();
-const lead = posts.find((p) => p.data.category === 'health') ?? posts[0];
+const lead = posts.find((p) => p.data.featured) ?? posts.find((p) => p.data.category === 'health') ?? posts[0];
 const rest = posts.filter((p) => p.id !== lead.id);
-const questions = posts.slice(0, 6);
+// The questions people actually type, mapped to the guide that answers them.
+const questions = [
+  ['When is my dog a senior?', 'when-is-a-dog-a-senior'],
+  ['Is my dog in pain?', 'how-to-tell-if-dog-is-in-pain'],
+  ['How much fish oil for my dog?', 'fish-oil-for-dogs'],
+  ['Why won\'t my puppy stop biting?', 'puppy-biting'],
+].filter(([, id]) => posts.some((p) => p.id === id));
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
 ---
 <Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
@@ -16,12 +22,11 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
     <div class="wrap">
       <a class="hero-card" href={`/${lead.id}/`}>
         <div class="hero-text">
-          <span class="pill" style="align-self:flex-start">{CATEGORIES[lead.data.category].label}</span>
           <h2 class="h1">{lead.data.title}</h2>
           <p>{lead.data.dek}</p>
-          <span class="btn" style="align-self:flex-start">Read the guide</span>
+          <span class="btn">Read the guide <span aria-hidden="true">→</span></span>
         </div>
-        <Cover id={lead.id} word={lead.data.kicker} />
+        <Cover id={lead.id} cat={lead.data.category} word={lead.data.kicker} class="hero-cover" />
       </a>
     </div>
   </section>
@@ -29,29 +34,22 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
     <div class="wrap">
       <h2 class="section-title">What's on your mind?</h2>
       <div class="chips">
-        {questions.map((p, i) => <a class={i === questions.length - 1 ? 'hot' : ''} href={`/${p.id}/`}>{p.data.keyword.charAt(0).toUpperCase() + p.data.keyword.slice(1)}</a>)}
+        {questions.map(([q, id]) => <a href={`/${id}/`}>{q}</a>)}
       </div>
     </div>
   </section>
   <section class="section">
     <div class="wrap">
       <h2 class="section-title">New on Wunderbark</h2>
-      <div class="grid">{rest.map((p) => <PostCard post={p} />)}</div>
+      <div class="grid grid--3">{rest.map((p) => <PostCard post={p} />)}</div>
     </div>
   </section>
   <section class="section">
     <div class="wrap">
       <div class="panel">
-        <p class="kicker">How we work</p>
         <h2 class="section-title" style="margin-bottom:10px">Answers first, then the detail</h2>
-        <p style="margin:0;max-width:760px">Every guide opens with a short answer you can act on today. Below it: the reasons, the research we read, and when to call your vet. <a href="/how-we-research/" style="color:var(--link);text-decoration:underline">How we research</a>.</p>
+        <p style="margin:0;max-width:760px">Every guide opens with a short answer you can act on today. Below it: the reasons, the research we read, and when to call your vet. <a href="/how-we-research/">How we research</a>.</p>
       </div>
-    </div>
-  </section>
-  <section class="band">
-    <div class="wrap">
-      <h2>Good walks, delivered weekly.</h2>
-      <p>Our Sunday letter starts in January: one tip, one treat idea, one gear find.</p>
     </div>
   </section>
 </Base>

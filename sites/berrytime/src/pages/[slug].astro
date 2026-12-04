@@ -2,8 +2,9 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
+import PickCard from '../components/PickCard.astro';
 import { SITE, CATEGORIES } from '../site.config';
-import { allPosts, fmtDate, readingTime, hasAffiliate, type Post } from '../lib/posts';
+import { allPosts, fmtDate, readingTime, hasAffiliate, issueNumbers, pad, type Post } from '../lib/posts';
 
 export async function getStaticPaths() {
   const posts = await allPosts();
@@ -14,6 +15,8 @@ const { Content, headings } = await render(post);
 const d = post.data;
 const cat = CATEGORIES[d.category];
 const toc = headings.filter((h) => h.depth === 2);
+const nos = issueNumbers(posts);
+const no = nos.get(post.id)!;
 const url = new URL(`/${post.id}/`, SITE.url).toString();
 const related = posts.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
 const jsonld: object[] = [
@@ -26,7 +29,7 @@ const jsonld: object[] = [
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+      { '@type': 'ListItem', position: 1, name: SITE.name, item: `${SITE.url}/` },
       { '@type': 'ListItem', position: 2, name: cat.label, item: `${SITE.url}/category/${d.category}/` },
       { '@type': 'ListItem', position: 3, name: d.title, item: url },
     ],
@@ -37,39 +40,55 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
 <Base title={d.title} description={d.description} type="article" jsonld={jsonld}>
   <header class="article-hero">
     <div class="wrap">
-      <p class="crumbs"><a href="/">Home</a> / <a href={`/category/${d.category}/`}>{cat.label}</a></p>
+      <p class="crumbs"><a href="/">Berrytime</a> / <a href={`/category/${d.category}/`}>{cat.label}</a> / <span>No. {pad(no)}</span></p>
       <h1>{d.title}</h1>
       <p class="dek">{d.dek}</p>
+    </div>
+  </header>
+  <div class="wrap article-layout">
+    <aside class="rail">
+      <p class="rail-no" aria-hidden="true">No.<b>{pad(no)}</b></p>
       <ul class="meta">
         <li>By <a href="/about/">{SITE.author}</a></li>
         <li><time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time></li>
         <li>{readingTime(post.body)} min read</li>
       </ul>
-      {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine}</p>}
+      {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine} <a href="/disclosure/">How this works</a>.</p>}
       {d.roots && SITE.rootsLine && <p class="disclose">{SITE.rootsLine}</p>}
-    </div>
-  </header>
-  <div class="wrap article-layout">
-    {toc.length > 2 && (
-      <nav class="toc" aria-label="Jump to">
-        <h2>Jump to</h2>
-        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
-      </nav>
-    )}
+      {toc.length > 2 && (
+        <nav class="toc toc--rail" aria-label="Jump to">
+          <h2>In this issue</h2>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+      )}
+    </aside>
     <article class="prose">
+      {d.topPick && <PickCard pick={d.topPick} />}
+      {toc.length > 2 && (
+        <details class="toc toc--inline">
+          <summary>Jump to ({toc.length} sections)</summary>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
       <Content />
       {d.faqs.length > 0 && (
         <section class="faq" aria-labelledby="faq-h">
-          <h2 id="faq-h">Questions people ask</h2>
+          <h2 id="faq-h">Asked and answered</h2>
           {d.faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+        </section>
+      )}
+      {d.topPick && (
+        <section class="bottom-line" aria-labelledby="bl-h">
+          <h2 id="bl-h">The bottom line</h2>
+          <PickCard pick={d.topPick} compact />
         </section>
       )}
     </article>
   </div>
   <section class="section related">
     <div class="wrap">
-      <h2 class="section-title">More like this</h2>
-      <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+      <h2 class="section-title">More issues</h2>
+      <div class="grid">{related.map((p) => <PostCard post={p} no={nos.get(p.id)!} />)}</div>
     </div>
   </section>
 </Base>

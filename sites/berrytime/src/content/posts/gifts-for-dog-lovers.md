@@ -13,6 +13,15 @@ faqs:
     a: "Something that makes daily life with the dog easier: better walk gear, a washable throw for the sofa, a good bed, or a treat the dog gets every day. Practical gifts get used; novelty gifts get shelved."
   - q: "What is a good gift for a dog owner under $50?"
     a: "A hands-free leash, a silicone lick mat, a washable throw, a lint and fur remover, or a rechargeable collar light all come in under $50 and get used daily."
+topPick:
+  name: "Roots Pet Longevity & Vitality"
+  link: roots-lv
+  bestFor: "Dogs going grey around the muzzle"
+  retailer: "Roots Pet"
+  facts:
+    - "Daily soft chew: joints, digestion, healthy aging"
+    - "Serving by weight; not for dogs under 7.5 lb"
+    - "NASC-approved facility, every batch third-party tested"
 ---
 
 Dog people are easy to buy for if you watch what they do all day. They walk in the dark, they clean fur off everything, they worry about the dog getting older, and they buy treats on autopilot. Gift into those habits and the present gets used for years.
@@ -23,7 +32,7 @@ Prices change daily, so we link to the current listing rather than quoting a num
 
 ### 1. A daily chew for an older dog
 
-[Roots Pet Longevity & Vitality](/go/roots-lv) is a daily soft chew for adult dogs. It supports healthy joints and comfortable movement, healthy digestion and healthy aging, with Turkey Tail mushroom, Curcuvet® curcumin phytosome and three more functional ingredients in one beef liver and bone broth chew. The serving goes by the dog's weight, so ask roughly how big the dog is before you order. A good pick for anyone whose dog has gone grey around the muzzle.
+[Roots Pet Longevity & Vitality](/go/roots-lv) is a daily soft chew that supports joints, digestion and healthy aging. A good pick for anyone whose dog has gone grey around the muzzle. The serving goes by weight, so find out roughly how big the dog is first; not for dogs under 7.5 lb.
 
 ### 2. A lick mat set
 
@@ -107,7 +116,7 @@ A rubber tray for wet boots and a towel for wet paws. Small gift, daily use. [Sh
 
 ### 21. A pet camera
 
-For the owner who worries at work. We cover the options in our upcoming pet camera guide; [shop pet cameras](/go/amazon-pet-camera) in the meantime.
+For the owner who worries at work. Look for two-way audio and a clear night view. [Shop pet cameras](/go/amazon-pet-camera).
 
 ## For the human
 

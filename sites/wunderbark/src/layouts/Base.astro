@@ -1,4 +1,6 @@
 ---
+import '@fontsource/young-serif/latin-400.css';
+import '@fontsource-variable/figtree/wght.css';
 import '../styles/theme.css';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts } from '../lib/posts';
@@ -29,9 +31,6 @@ const path = Astro.url.pathname;
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Young+Serif&display=swap" />
   {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
 <body>

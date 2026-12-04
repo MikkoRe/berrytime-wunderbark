@@ -12,7 +12,7 @@ export const SITE = {
 };
 
 export const CATEGORIES = {
-  home: { label: 'Home', blurb: 'Rooms that look good and survive real life, dog included.' },
+  home: { label: 'At home', blurb: 'Rooms that look good and survive real life, dog included.' },
   'feel-good': { label: 'Feel good', blurb: 'Routines, rest and small rituals that make a week better.' },
   gifts: { label: 'Gifts', blurb: 'Gift ideas people actually use.' },
   go: { label: 'Go', blurb: 'Weekends and trips, with or without the dog.' },

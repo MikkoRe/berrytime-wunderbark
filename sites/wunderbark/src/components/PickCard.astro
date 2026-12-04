@@ -1,0 +1,13 @@
+---
+interface Pick { name: string; link: string; bestFor: string; retailer: string; facts: string[] }
+interface Props { pick: Pick; compact?: boolean; label?: string; note?: string }
+const { pick, compact = false, label = 'Our top pick', note } = Astro.props;
+---
+<aside class={`pick ${compact ? 'pick--compact' : ''}`} aria-label={`${label}: ${pick.name}`}>
+  <p class="pick-tab"><span class="pick-rank">1</span> {label}</p>
+  <p class="pick-name">{pick.name}</p>
+  <p class="pick-for">Best for: {pick.bestFor}</p>
+  {!compact && <ul class="pick-facts">{pick.facts.map((f) => <li>{f}</li>)}</ul>}
+  <a class="pick-cta" href={`/go/${pick.link}`}>See it at {pick.retailer}<span aria-hidden="true"> ↗</span></a>
+  {note && <p class="pick-note">{note}</p>}
+</aside>

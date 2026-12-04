@@ -3,31 +3,33 @@ import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Cover from '../components/Cover.astro';
 import { SITE, CATEGORIES } from '../site.config';
-import { allPosts } from '../lib/posts';
+import { allPosts, issueNumbers } from '../lib/posts';
 const posts = await allPosts();
-const [lead, ...rest] = posts;
+const nos = issueNumbers(posts);
+const lead = posts.find((p) => p.data.featured) ?? posts[0];
+const rest = posts.filter((p) => p.id !== lead.id);
 const tiles = [
-  { href: '/category/home/', small: 'For the fur on everything', big: 'Home, with a dog', cls: 'cobalt' },
-  { href: '/category/feel-good/', small: 'For a better week', big: 'Small rituals', cls: 'butter' },
+  { href: '/category/home/', small: 'For the fur on everything', big: 'At home, with a dog', cls: 'cobalt' },
+  { href: '/category/feel-good/', small: 'For a better week', big: 'Small rituals', cls: 'mist' },
   { href: '/category/gifts/', small: 'For everyone on the list', big: 'Gifts that get used', cls: 'ink' },
-  { href: '/how-we-pick/', small: 'For your wallet', big: 'Buy it once', cls: '' },
+  { href: '/how-we-pick/', small: 'How we pick', big: 'Buy it once', cls: '' },
 ];
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
 ---
 <Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
+  <h1 class="skip">{SITE.name}: {SITE.tagline}</h1>
   {lead && (
     <section class="hero">
-      <div class="wrap">
-        <p class="chip">Cover story · {CATEGORIES[lead.data.category].label}</p>
-        <a href={`/${lead.id}/`} style="display:block">
-          <h2 class="h1">{lead.data.title}</h2>
+      <div class="wrap hero-grid">
+        <a class="hero-text" href={`/${lead.id}/`}>
+          <h2 class="h1"><mark>{lead.data.title}</mark></h2>
           <p class="dek">{lead.data.dek}</p>
-          <Cover id={lead.id} word={lead.data.kicker} />
+          <span class="hero-go">Read issue No. {String(nos.get(lead.id)).padStart(2, '0')} <span aria-hidden="true">→</span></span>
         </a>
+        <Cover cat={lead.data.category} word={lead.data.kicker} no={nos.get(lead.id)!} class="hero-cover" />
       </div>
     </section>
   )}
-  <h1 class="skip">{SITE.name}: {SITE.tagline}</h1>
   <section class="section">
     <div class="wrap">
       <h2 class="section-title">Start here</h2>
@@ -40,10 +42,9 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
     <div class="wrap split">
       <div class="main">
         <h2 class="section-title">Fresh this week</h2>
-        <div class="grid">{rest.map((p) => <PostCard post={p} />)}</div>
+        <div class="grid">{rest.map((p) => <PostCard post={p} no={nos.get(p.id)!} />)}</div>
       </div>
       <aside class="almanac" aria-labelledby="almanac-h">
-        <p class="kicker">The almanac</p>
         <h2 id="almanac-h">This week in December</h2>
         <ol>
           <li><b>1</b><span>Swap to flannel sheets before the first hard frost.</span></li>
@@ -52,12 +53,6 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
           <li><b>4</b><span>Check shipping cutoffs before you order gifts.</span></li>
         </ol>
       </aside>
-    </div>
-  </section>
-  <section class="band">
-    <div class="wrap">
-      <h2>Good ideas, every Thursday.</h2>
-      <p>Our weekly letter starts in January: three things to try, one thing worth buying.</p>
     </div>
   </section>
 </Base>

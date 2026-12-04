@@ -6,7 +6,7 @@ calendarDate: 2027-01-05
 category: home
 keyword: best air purifier for pets
 kicker: "Clear air"
-dek: "Five picks for fur, dander and smell, sized by room, and the filter costs nobody mentions up front."
+dek: "Five picks for fur, dander and smell, sized by room, and why to check filter prices before you buy."
 faqs:
   - q: "Do air purifiers help with pet hair?"
     a: "They catch loose fur and dander floating in the air before it settles, which means less on the sofa and floors. They do not replace vacuuming; hair that has already landed needs to be picked up."
@@ -14,6 +14,15 @@ faqs:
     a: "Look at the clean air delivery rate (CADR). A common rule is a smoke CADR of at least two thirds of the room's area in square feet. A 300 sq ft living room needs a CADR of about 200 or more."
   - q: "Do air purifiers remove pet odor?"
     a: "Only models with a substantial activated carbon filter help with odor, and even then they reduce smells rather than eliminate them. Washing bedding and cleaning accidents with an enzyme cleaner matters more."
+topPick:
+  name: "Winix 5530"
+  link: amazon-winix-5530
+  bestFor: "Most homes, average rooms"
+  retailer: "Amazon"
+  facts:
+    - "Washable prefilter catches fur first"
+    - "Carbon + HEPA-type filter, Wi-Fi control"
+    - "Budget for replacement filters each year"
 ---
 
 A good air purifier pulls floating fur and dander out of the room before it lands on the furniture. If anyone in the house sneezes around the dog, it is one of the most useful things you can buy.

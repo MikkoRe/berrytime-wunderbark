@@ -1,10 +1,20 @@
 ---
-import { cover } from '../lib/posts';
-interface Props { id: string; word: string; class?: string }
-const { id, word, class: cls = '' } = Astro.props;
-const c = cover(id);
+import { catCover } from '../lib/posts';
+interface Props { id: string; cat: string; word: string; class?: string }
+const { id, cat, word, class: cls = '' } = Astro.props;
+const c = catCover(cat);
+// A dashed walk route that differs per post: same family, never identical.
+let h = 0;
+for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+const r = (n: number) => ((h >>> n) & 63) / 63;
+const y0 = 150 + r(0) * 40, y1 = 60 + r(6) * 60, y2 = 130 + r(12) * 50, y3 = 40 + r(18) * 50;
+const sunX = 300 + r(24) * 60, sunY = 50 + r(3) * 30;
+const d = `M-10 ${y0.toFixed(0)} C 70 ${y1.toFixed(0)}, 140 ${y2.toFixed(0)}, 210 ${((y1 + y2) / 2).toFixed(0)} S 330 ${y3.toFixed(0)}, 410 ${(y3 + 30).toFixed(0)}`;
 ---
-<div class={`cover ${cls}`} style={`background:${c.bg};color:${c.fg}`} aria-hidden="true">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="4"/><circle cx="6" cy="9" r="2"/><circle cx="10" cy="5" r="2"/><circle cx="14" cy="5" r="2"/><circle cx="18" cy="9" r="2"/></svg>
+<div class={`cover ${cls}`} style={`--cbg:${c.bg};--cfg:${c.fg}`} aria-hidden="true">
+  <svg class="cover-art" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">
+    <circle cx={sunX.toFixed(0)} cy={sunY.toFixed(0)} r="34" class="sun" />
+    <path d={d} class="route" />
+  </svg>
   <span class="cover-word">{word}</span>
 </div>

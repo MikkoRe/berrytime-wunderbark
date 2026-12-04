@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import Cover from '../components/Cover.astro';
+import PickCard from '../components/PickCard.astro';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts, fmtDate, readingTime, hasAffiliate, type Post } from '../lib/posts';
 
@@ -27,7 +28,7 @@ const jsonld: object[] = [
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+      { '@type': 'ListItem', position: 1, name: SITE.name, item: `${SITE.url}/` },
       { '@type': 'ListItem', position: 2, name: cat.label, item: `${SITE.url}/category/${d.category}/` },
       { '@type': 'ListItem', position: 3, name: d.title, item: url },
     ],
@@ -37,46 +38,56 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
 ---
 <Base title={d.title} description={d.description} type="article" jsonld={jsonld}>
   <header class="article-head">
-    <p class="crumbs"><a href="/">Home</a> › <a href={`/category/${d.category}/`}>{cat.label}</a></p>
+    <p class="crumbs"><a href="/">Wunderbark</a> › <a href={`/category/${d.category}/`}>{cat.label}</a></p>
     <h1>{d.title}</h1>
     <p class="dek">{d.dek}</p>
     <p class="byline"><strong><a href="/about/">{SITE.author}</a></strong> · <time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time> · {readingTime(post.body)} min read</p>
-    {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine}</p>}
+    {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine} <a href="/disclosure/">How this works</a>.</p>}
     {d.roots && SITE.rootsLine && <p class="disclose">{SITE.rootsLine}</p>}
   </header>
-  <div class="wrap"><Cover id={post.id} word={d.kicker} class="article-cover" /></div>
+  {!d.topPick && <div class="wrap"><Cover id={post.id} cat={d.category} word={d.kicker} class="article-cover" /></div>}
   <div class="wrap article-layout">
     <article class="prose">
       <section class="quick" aria-labelledby="quick-h">
         <h2 id="quick-h">Quick answer</h2>
         <p>{d.quickAnswer}</p>
+        {d.topPick && <PickCard pick={d.topPick} />}
       </section>
+      {toc.length > 2 && (
+        <details class="toc toc--inline">
+          <summary>Jump to ({toc.length} sections)</summary>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
       <Content />
       {d.faqs.length > 0 && (
         <section class="faq" aria-labelledby="faq-h">
-          <h2 id="faq-h">Questions people ask</h2>
+          <h2 id="faq-h">Your questions</h2>
           {d.faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
         </section>
       )}
-      {d.health && <p class="disclose" style="margin-top:32px">{SITE.healthLine}</p>}
+      {d.topPick && (
+        <section class="bottom-line" aria-labelledby="bl-h">
+          <h2 id="bl-h">The bottom line</h2>
+          <PickCard pick={d.topPick} compact note={d.health ? SITE.healthLine : undefined} />
+        </section>
+      )}
+      {d.health && !d.topPick && <p class="health-line">{SITE.healthLine}</p>}
     </article>
     <aside class="sidebar">
       {toc.length > 2 && (
-        <nav class="toc" aria-label="On this page">
+        <nav class="toc toc--side" aria-label="On this page">
           <h2>On this page</h2>
           <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
         </nav>
       )}
-      <div class="side-card">
-        <h2>Good walks, weekly.</h2>
-        <p>One tip, one treat idea, one gear find. Our Sunday letter starts in January.</p>
-      </div>
+      {d.topPick && <PickCard pick={d.topPick} compact />}
     </aside>
   </div>
   <section class="section">
     <div class="wrap">
       <h2 class="section-title">Keep exploring</h2>
-      <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+      <div class="grid grid--3">{related.map((p) => <PostCard post={p} />)}</div>
     </div>
   </section>
 </Base>

@@ -17,6 +17,14 @@ const posts = defineCollection({
     health: z.boolean().default(false),
     roots: z.boolean().default(false),
     calendarDate: z.coerce.date().optional(),
+    topPick: z.object({
+      name: z.string(),
+      link: z.string(),
+      bestFor: z.string(),
+      retailer: z.string(),
+      facts: z.array(z.string()).max(4),
+    }).optional(),
+    featured: z.boolean().default(false),
     faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),
 });

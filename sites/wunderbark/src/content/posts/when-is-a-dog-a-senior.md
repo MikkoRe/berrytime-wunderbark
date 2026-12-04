@@ -17,6 +17,15 @@ faqs:
     a: "Small breeds such as Chihuahuas, Yorkies and Shih Tzus usually live longer and become seniors later, often around 10 to 12 years."
   - q: "How often should a senior dog see the vet?"
     a: "Twice a year is the common recommendation for senior dogs, because problems like kidney disease, dental disease and arthritis show up faster than in younger dogs and are easier to manage when caught early."
+topPick:
+  name: "Roots Pet Longevity & Vitality"
+  link: roots-lv
+  bestFor: "Adding daily support as your dog ages"
+  retailer: "Roots Pet"
+  facts:
+    - "One chew for joints, immune health and digestion"
+    - "Serving by weight, half a chew to three"
+    - "Ask your vet first if your dog takes medication"
 ---
 
 There is no single birthday when a dog becomes a senior. Size is the biggest factor: big dogs age faster than small ones. The [American Animal Hospital Association](https://www.aaha.org/resources/2019-aaha-canine-life-stage-guidelines/) describes the senior stage as the last 25% of a dog's estimated life span, which is why a Great Dane and a Chihuahua reach it years apart.
@@ -71,9 +80,9 @@ Senior wellness exams often include bloodwork and a urine test. They catch commo
 
 ## Daily support
 
-Many owners add a daily supplement when their dog reaches middle age, before problems show. The most common choices:
+Many owners add a daily supplement when their dog reaches middle age, before problems show. Options worth considering:
 
-1. **[Roots Pet Longevity & Vitality](/go/roots-lv).** A daily soft chew built for healthy aging. Its five functional ingredients are Turkey Tail mushroom, Curcuvet® curcumin phytosome, Quercefit® quercetin phytosome, Fibalance® prebiotic fiber and EpiCor® postbiotic. Curcuvet supports healthy joints and comfortable movement, Turkey Tail and EpiCor support natural immune defenses, and Fibalance and EpiCor support healthy digestion. The serving goes by weight, from half a chew for small dogs to three for dogs over 60 lb.
+1. **[Roots Pet Longevity & Vitality](/go/roots-lv).** A daily soft chew that supports joints, immune health and digestion in one step. Serving goes by weight, from half a chew to three. Skip it for dogs under 7.5 lb, and check with your vet first if your dog takes medication.
 2. **Omega-3 fish oil.** Supports skin, coat and joints. See our [guide to fish oil for dogs](/fish-oil-for-dogs/), including dose by weight.
 3. **A glucosamine and chondroitin joint supplement**, such as [Dasuquin](/go/chewy-dasuquin), a long-standing choice for joint support.
 

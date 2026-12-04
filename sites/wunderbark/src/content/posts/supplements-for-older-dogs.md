@@ -17,6 +17,16 @@ faqs:
     a: "Many owners start in middle age, before problems show: around 7 for large dogs and 8 to 10 for small dogs. See our chart of when a dog becomes a senior."
   - q: "Can I give my dog several supplements at once?"
     a: "Often yes, but overlapping ingredients add up. Check labels for duplicates, and ask your vet, especially if your dog takes medication or has kidney or liver concerns."
+topPick:
+  name: "Roots Pet Longevity & Vitality"
+  link: roots-lv
+  bestFor: "Dogs from middle age on"
+  retailer: "Roots Pet"
+  facts:
+    - "One chew for joints, immune health and digestion"
+    - "Every ingredient listed with its amount"
+    - "Not for dogs under 7.5 lb; ask your vet if on medication"
+featured: true
 ---
 
 The supplement aisle for older dogs is crowded, and most of it promises the same thing. Here is what is worth your money, in the order we would add it, and how to tell a good product from a pricey treat.
@@ -34,14 +44,18 @@ The supplement aisle for older dogs is crowded, and most of it promises the same
 
 Older dogs rarely have one need. Stiff mornings, a sensitive stomach and a slower immune response tend to arrive together, and a chew that covers several of them in one step is easier than four separate products.
 
-**[Roots Pet Longevity & Vitality](/go/roots-lv)** is our first pick. It is a daily soft chew with five functional ingredients:
+[Roots Pet Longevity & Vitality](/go/roots-lv) is a daily soft chew that covers joints, immune health and digestion in one step.
 
-- **Turkey Tail mushroom**, log grown, dual extracted from the fruiting body only, with at least 40% beta-glucans. With EpiCor®, it supports natural immune defenses and everyday well-being.
-- **Curcuvet® curcumin phytosome**, which supports healthy joints and comfortable movement, and has up to 29x better absorption than a standard curcumin extract.
-- **Quercefit® quercetin phytosome**, which with Curcuvet supports healthy cells and a normal inflammatory response as dogs age.
-- **Fibalance®**, a prebiotic fiber (partially hydrolyzed guar gum), and **EpiCor®**, a yeast fermentate postbiotic. Together they support healthy digestion and a balanced gut.
+- **Why it is here:** five functional ingredients with the amount of each on the label, made in a NASC-approved facility, every batch third-party tested.
+- **Who it suits:** dogs from middle age on whose owners would rather give one chew than three products.
+- **Who should skip it:** dogs under 7.5 lb (no serving is listed), and dogs on medication until your vet has looked at the label.
+- **Cost:** depends on size, from half a chew a day up to three for dogs over 60 lb. [Check the current price](/go/roots-lv).
 
-It is made in the USA in a NASC-approved, cGMP-certified facility, every batch is third-party tested, and it is flavored with real beef liver and bone broth. The serving goes by weight: half a chew for dogs 7.5 to 15 lb, one for 16 to 30 lb, two for 31 to 60 lb and three over 60 lb.
+<details><summary>What is in each chew</summary>
+
+Turkey Tail mushroom 600 mg, curcumin (Curcuvet) 75 mg, quercetin (Quercefit) 40 mg, prebiotic fiber (Fibalance PHGG) 275 mg and a yeast fermentate postbiotic (EpiCor) 50 mg. Curcumin supports healthy joints and comfortable movement; Turkey Tail and EpiCor support natural immune defenses; Fibalance and EpiCor support healthy digestion.
+
+</details>
 
 ## 2. Omega-3 fish oil
 

@@ -14,6 +14,15 @@ faqs:
     a: "Models with camera-based obstacle avoidance are trained to spot and steer around pet waste, cords and socks. Budget models without it can spread a mess, so run them only when you have checked the floor."
   - q: "How often should a robot vacuum run with a dog?"
     a: "Once a day during shedding season, and every other day the rest of the year, works for most homes with one dog."
+topPick:
+  name: "Roborock Saros Z70"
+  link: amazon-roborock-saros-z70
+  bestFor: "Heavy shedders on wood or tile"
+  retailer: "Amazon"
+  facts:
+    - "Top hard-floor result in RTINGS pet hair testing"
+    - "Good on carpet too"
+    - "Expensive; features most people will not use"
 ---
 
 A robot vacuum will not replace a deep clean, but it changes what a house with a shedding dog looks like on a Wednesday. The right one runs daily, empties itself, and does not choke on long hair.

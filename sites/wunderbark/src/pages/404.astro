@@ -1,6 +1,12 @@
 ---
 import Page from '../layouts/Page.astro';
+import { CATEGORIES } from '../site.config';
+import { allPosts } from '../lib/posts';
+const used = new Set((await allPosts()).map((p) => p.data.category));
+const cats = Object.entries(CATEGORIES).filter(([k]) => used.has(k as any));
 ---
-<Page title="Page not found" description="This page does not exist." noindex>
-  <p>That page is not here. Try the <a href="/">homepage</a>.</p>
+<Page title="This trail goes nowhere" description="This page does not exist." noindex>
+  <p>We could not find that page. It may have moved, or the link had a typo.</p>
+  <p>Start from the <a href="/">latest guides</a>, or pick a topic:</p>
+  <ul>{cats.map(([k, c]) => <li><a href={`/category/${k}/`}>{c.label}</a></li>)}</ul>
 </Page>
