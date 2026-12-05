@@ -27,4 +27,4 @@ Replace the plain brand URL with the network deep link (Impact, CJ, Awin, Partne
 
 - Footer line on every page, and a post line on every post with any `/go/` link (automatic).
 - No Roots-specific line today. Toggle is `SITE.rootsLine` in each site's `src/site.config.ts`.
-- Payout entity: not decided. See `docs/decisions.md`.
+- Payee: TMI Mikko Revonniemi; public publisher name Kettle & Pine Publishing. Sign-up answers in `docs/affiliate-signup-checklist.md`.

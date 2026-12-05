@@ -1,7 +1,9 @@
 ---
 import Page from '../layouts/Page.astro';
+import { SITE } from '../site.config';
 ---
 <Page title="Contact" description="How to reach the Berrytime editors.">
   <p>Email <a href="mailto:hello@berrytime.com">hello@berrytime.com</a> with questions, corrections or ideas. We read everything and reply to most.</p>
   <p>We do not accept paid placements or sponsored posts.</p>
+  <p>Berrytime is published by {SITE.publisher}.</p>
 </Page>

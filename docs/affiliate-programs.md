@@ -22,4 +22,4 @@ Mikko applies (needs the payout entity, tax form and bank details). Apply once e
 
 "verify" = network not confirmed; check the brand's site footer for "Affiliates".
 
-Open decision: which entity receives affiliate income (CEM Group Oy, Roots Pet Inc., or a separate company). If Roots Pet Inc., the ownership link is easier to trace.
+Payee decided 2026-12-04: TMI Mikko Revonniemi (Finnish sole trader). Public publisher name: Kettle & Pine Publishing (auxiliary business name, to be registered at PRH). Sign-up answers: docs/affiliate-signup-checklist.md.

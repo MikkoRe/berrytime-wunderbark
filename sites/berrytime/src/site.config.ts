@@ -3,6 +3,7 @@ export const SITE = {
   url: 'https://berrytime.com',
   tagline: 'Good ideas for a well-kept life.',
   description: 'A lifestyle magazine with practical, good-looking ideas for home, routines, food and drink, gifts and weekends.',
+  publisher: 'Kettle & Pine Publishing',
   author: 'The Berrytime editors',
   affiliateLine: 'We may earn a commission when you buy through links on this site.',
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',

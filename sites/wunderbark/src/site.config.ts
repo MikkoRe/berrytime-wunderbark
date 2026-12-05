@@ -3,6 +3,7 @@ export const SITE = {
   url: 'https://wunderbark.com',
   tagline: 'Everything for the dog who is family.',
   description: 'Plain-spoken answers on dog health, food, behavior, training and gear, written like a friend who reads the studies.',
+  publisher: 'Kettle & Pine Publishing',
   author: 'The Wunderbark team',
   affiliateLine: 'We may earn a commission when you buy through links on this site.',
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',
