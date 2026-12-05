@@ -3,7 +3,7 @@ title: "Pet-Friendly Rugs That Survive Muddy Paws"
 description: "Pet-friendly rugs that handle muddy paws, accidents and shedding: washable rugs, flatweaves, wool and indoor-outdoor options, with what to avoid."
 date: 2026-12-04
 calendarDate: 2026-12-15
-category: home
+category: pets
 keyword: pet friendly rugs
 kicker: "Rugs vs paws"
 dek: "Washable, flatweave, wool or indoor-outdoor: which rug fits which room, and the three types to skip."

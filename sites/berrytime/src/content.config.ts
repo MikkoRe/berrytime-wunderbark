@@ -9,7 +9,7 @@ const posts = defineCollection({
     description: z.string().max(170),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    category: z.enum(['home', 'feel-good', 'gifts', 'go', 'wear']),
+    category: z.enum(['home', 'feel-good', 'pets', 'gifts', 'go', 'wear']),
     keyword: z.string(),
     kicker: z.string(),
     dek: z.string(),

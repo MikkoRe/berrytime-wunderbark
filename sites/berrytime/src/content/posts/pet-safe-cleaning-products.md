@@ -3,7 +3,7 @@ title: "Pet-Safe Cleaning Products for Every Room"
 description: "Pet-safe cleaning products room by room: what to use on floors, kitchens and accidents, which ingredients to avoid around dogs, and simple DIY options."
 date: 2026-12-04
 calendarDate: 2027-01-07
-category: home
+category: pets
 keyword: pet safe cleaning products
 kicker: "Clean, safely"
 dek: "What to use on floors, counters and accidents when a dog walks, licks and naps on everything you clean."

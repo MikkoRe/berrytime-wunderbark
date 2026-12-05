@@ -3,7 +3,7 @@ title: "How to Get Dog Hair Off the Couch (Without a Lint Roller Habit)"
 description: "How to get dog hair off the couch fast: rubber gloves, fur rollers, the right vacuum tool, fabric softener spray, and how to stop it coming back."
 date: 2026-12-04
 calendarDate: 2026-12-17
-category: home
+category: pets
 keyword: how to get dog hair off couch
 kicker: "Fur, gone"
 dek: "Six methods that work on fabric, velvet and leather, ranked by how fast they are, plus how to make the next cleanup shorter."

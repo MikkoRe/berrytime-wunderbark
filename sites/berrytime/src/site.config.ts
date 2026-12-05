@@ -1,8 +1,8 @@
 export const SITE = {
   name: 'Berrytime',
   url: 'https://berrytime.com',
-  tagline: 'A well-kept life, with a dog in it.',
-  description: 'Practical, good-looking ideas for home, routines, gifts and weekends, for people who share their life with a dog.',
+  tagline: 'Good ideas for a well-kept life.',
+  description: 'A lifestyle magazine with practical, good-looking ideas for home, routines, food and drink, gifts and weekends.',
   author: 'The Berrytime editors',
   affiliateLine: 'We may earn a commission when you buy through links on this site.',
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',
@@ -12,11 +12,12 @@ export const SITE = {
 };
 
 export const CATEGORIES = {
-  home: { label: 'At home', blurb: 'Rooms that look good and survive real life, dog included.' },
+  home: { label: 'At home', blurb: 'Rooms that look good and survive real life.' },
   'feel-good': { label: 'Feel good', blurb: 'Routines, rest and small rituals that make a week better.' },
+  pets: { label: 'Pets', blurb: 'Living well with the animals you share a home with.' },
   gifts: { label: 'Gifts', blurb: 'Gift ideas people actually use.' },
-  go: { label: 'Go', blurb: 'Weekends and trips, with or without the dog.' },
-  wear: { label: 'Wear', blurb: 'Clothes and care for a life with a dog in it.' },
+  go: { label: 'Go', blurb: 'Weekends, trips and days out.' },
+  wear: { label: 'Wear', blurb: 'Clothes, care and the things you reach for every day.' },
 } as const;
 
 export type CategoryKey = keyof typeof CATEGORIES;

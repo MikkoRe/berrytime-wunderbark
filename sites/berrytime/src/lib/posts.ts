@@ -44,6 +44,7 @@ export const pad = (n: number) => String(n).padStart(2, '0');
 const CAT_COVERS: Record<string, { bg: string; fg: string }> = {
   home: { bg: '#1F3FD1', fg: '#FFFFFF' },
   'feel-good': { bg: '#C9D2F5', fg: '#111111' },
+  pets: { bg: '#FFE45C', fg: '#111111' },
   gifts: { bg: '#111111', fg: '#FFE45C' },
   go: { bg: '#FFFFFF', fg: '#111111' },
   wear: { bg: '#F3E7B0', fg: '#111111' },

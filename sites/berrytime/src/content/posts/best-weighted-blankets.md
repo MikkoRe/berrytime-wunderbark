@@ -4,9 +4,10 @@ description: "The best weighted blankets for winter: how heavy to go, knit vs be
 date: 2026-12-04
 calendarDate: 2026-12-10
 category: feel-good
+featured: true
 keyword: best weighted blanket
 kicker: "Heavy, good"
-dek: "How heavy to go, knit or beads, and which ones hold up when the dog claims half the sofa."
+dek: "How heavy to go, knit or beads, and which ones still look good after a winter of daily use."
 faqs:
   - q: "How heavy should a weighted blanket be?"
     a: "The usual guide is about 10% of your body weight, rounded to the nearest size the brand sells. A 150 lb adult would pick a 15 lb blanket. If you are between sizes, go lighter for a first blanket."

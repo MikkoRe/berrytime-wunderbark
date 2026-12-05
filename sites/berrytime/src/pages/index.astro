@@ -12,7 +12,7 @@ const lead = posts.find((p) => p.data.featured) ?? posts[0];
 const rest = posts.filter((p) => p.id !== lead.id);
 const photo = homeHero();
 const tiles = [
-  { href: '/category/home/', small: 'For the fur on everything', big: 'At home, with a dog', cls: 'cobalt' },
+  { href: '/category/home/', small: 'For rooms that work', big: 'At home', cls: 'cobalt' },
   { href: '/category/feel-good/', small: 'For a better week', big: 'Small rituals', cls: 'mist' },
   { href: '/category/gifts/', small: 'For everyone on the list', big: 'Gifts that get used', cls: 'ink' },
   { href: '/how-we-pick/', small: 'How we pick', big: 'Buy it once', cls: '' },
@@ -53,7 +53,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
         <h2 id="almanac-h">This week in December</h2>
         <ol>
           <li><b>1</b><span>Swap to flannel sheets before the first hard frost.</span></li>
-          <li><b>2</b><span>Wipe paws after salted sidewalks; salt dries the pads.</span></li>
+          <li><b>2</b><span>Rinse boots after salted sidewalks; salt cracks leather.</span></li>
           <li><b>3</b><span>Batch cook a soup for the freezer.</span></li>
           <li><b>4</b><span>Check shipping cutoffs before you order gifts.</span></li>
         </ol>

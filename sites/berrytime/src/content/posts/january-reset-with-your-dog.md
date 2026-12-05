@@ -3,7 +3,7 @@ title: "A January Reset for You and Your Dog"
 description: "A gentle January reset you can do with your dog: walking goals, a cleaner home, a calmer routine and a few health check-ins, week by week."
 date: 2026-12-04
 calendarDate: 2026-12-24
-category: feel-good
+category: pets
 keyword: january reset
 kicker: "Reset"
 dek: "Four weeks, one small change at a time. Most of them involve a leash."
