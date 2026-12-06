@@ -1,6 +1,6 @@
 ---
 title: "Supplements for Older Dogs: What Is Worth It"
-description: "Supplements for older dogs, ranked by what is worth it: daily healthy-aging chews, omega-3s, joint support and gut support, plus how to choose a quality product."
+description: "Supplements for older dogs, ranked by what is worth it: healthy-aging chews, omega-3s, joint support and gut support, plus how to choose a quality product."
 date: 2026-12-04
 calendarDate: 2026-12-23
 category: health

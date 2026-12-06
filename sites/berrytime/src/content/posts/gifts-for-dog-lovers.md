@@ -1,6 +1,6 @@
 ---
 title: "31 Gifts for Dog Lovers They Will Actually Use"
-description: "Gifts for dog lovers that get used, not shelved: walk gear, home fixes, treats for the dog and a few nice things just for the human."
+description: "Gifts for dog lovers that get used, not shelved: walk gear, home fixes, good treats for the dog and a few nice things just for the human in the house."
 date: 2026-12-04
 calendarDate: 2026-12-08
 category: gifts

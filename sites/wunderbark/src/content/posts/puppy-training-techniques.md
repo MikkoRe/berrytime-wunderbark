@@ -1,6 +1,6 @@
 ---
 title: "Puppy Training Techniques That Work in Week One"
-description: "Puppy training techniques for the first week home: name, crate, potty, sit, and handling, using short reward-based sessions that work."
+description: "Puppy training techniques for the first week home: name, crate, potty, sit, and handling, using short reward-based sessions that actually work."
 date: 2026-12-04
 calendarDate: 2026-12-14
 category: training

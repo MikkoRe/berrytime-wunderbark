@@ -1,6 +1,6 @@
 ---
 title: "The Best Air Purifiers for Homes With Pets"
-description: "The best air purifiers for pets: picks for fur, dander and odor by room size and budget, plus how to size one and what filters actually do."
+description: "The best air purifiers for pets: picks for fur, dander and odor by room size and budget, plus how to size one and what the filters actually do."
 date: 2026-12-04
 calendarDate: 2027-01-05
 category: home

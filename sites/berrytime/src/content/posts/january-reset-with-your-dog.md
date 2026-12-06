@@ -1,6 +1,6 @@
 ---
 title: "A January Reset for You and Your Dog"
-description: "A gentle January reset you can do with your dog: walking goals, a cleaner home, a calmer routine and a few health check-ins, week by week."
+description: "A gentle January reset you can do with your dog: walking goals, a cleaner home, a calmer routine and a few health check-ins, laid out week by week."
 date: 2026-12-04
 calendarDate: 2026-12-24
 category: pets

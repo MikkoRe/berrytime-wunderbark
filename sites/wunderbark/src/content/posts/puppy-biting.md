@@ -1,6 +1,6 @@
 ---
 title: "Puppy Biting: A Calm, Step-by-Step Fix"
-description: "Puppy biting explained: why puppies bite, when it stops, and a calm step-by-step plan to teach bite inhibition and redirect to toys."
+description: "Puppy biting explained: why puppies bite, when it stops, and a calm step-by-step plan to teach bite inhibition and redirect those teeth to toys."
 date: 2026-12-04
 calendarDate: 2026-12-21
 category: training

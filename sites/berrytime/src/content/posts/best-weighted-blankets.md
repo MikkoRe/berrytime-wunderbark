@@ -1,6 +1,6 @@
 ---
 title: "The Best Weighted Blankets for Winter Couch Nights"
-description: "The best weighted blankets for winter: how heavy to go, knit vs bead-filled, which ones sleep cool, and which survive a dog on the sofa."
+description: "The best weighted blankets for winter: how heavy to go, knit vs bead-filled, which ones sleep cool, and which ones survive a dog on the sofa."
 date: 2026-12-04
 calendarDate: 2026-12-10
 category: feel-good
