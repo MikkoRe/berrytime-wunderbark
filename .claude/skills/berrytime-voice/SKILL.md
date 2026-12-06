@@ -19,3 +19,7 @@ Reader: US millennial, 28 to 42, good income, owns a dog, cares how the home loo
 - Cobalt #1F3FD1, butter #FFE45C, ink #111, white. Bricolage Grotesque headings, Source Serif 4 body. 2px ink borders, hard shadows.
 - Must not resemble Roots Pet: no deep greens, no Playfair Display or DM Sans, no #FCFCF7 off-white, no pill buttons.
 - Theme lives in `sites/berrytime/src/styles/theme.css`. Swapping a design means replacing that file and the font links in `Base.astro`.
+
+## Photos
+
+- Outside Pets, most photos have no dog. A dog may appear in at most 1 of a post's 3 photos, only where it feels natural and cozy, never as the subject (Mikko 2026-12-06). Pets posts may show dogs freely. Homepage hero: no dog.

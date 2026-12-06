@@ -44,6 +44,7 @@ Follow `site-writing` exactly. Non-negotiables:
 ## 4. Images (Higgsfield)
 
 - 3 per post: `hero.jpg` (16:9 or 3:2), `a.jpg`, `b.jpg`. Match the site's existing photo style (look at 2 existing heroes first). No text, logos or real brand packaging in images. Real Roots product photo only from `src/assets/roots/`.
+- Berrytime dog rule (Mikko 2026-12-06): outside the Pets category, most photos have no dog. A dog may appear in at most 1 of a post's 3 photos, and only where it feels natural and adds coziness (a dog asleep on a sofa in a home post). Never a dog in every photo, never the dog as the subject. Pets posts may show dogs freely. Wunderbark is unaffected. Write this into each Berrytime prompt explicitly ("no dog" or "a dog resting in the background").
 - Generate with Higgsfield `generate_image_batch`, model `gpt_image_2_6`, quality high, 2k. Budget about 6 credits per post. Wait with `jobs_wait`.
 - Download with curl (this environment allows `d8j0ntlcm91z4.cloudfront.net`). Resize to max 1800 px wide, JPEG quality about 84, under 400 KB (Pillow is fine).
 - Paths: `sites/<site>/src/assets/posts/<slug>/hero.jpg` (picked up by `src/lib/images.ts`), in-body as `![alt](../../assets/posts/<slug>/a.jpg)`. Alt text for the hero in `src/lib/image-alts.json`.
