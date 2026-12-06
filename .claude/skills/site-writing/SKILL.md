@@ -5,7 +5,9 @@ description: Write or edit any Berrytime or Wunderbark article. Load before draf
 
 # Site writing
 
-Load the site voice skill too: `berrytime-voice` or `wunderbark-voice`. Then `site-seo` before publishing.
+Load the site voice skill too: `berrytime-voice` or `wunderbark-voice`. Then `no-ai-slop` for the final edit pass, then `site-seo` before publishing.
+
+Order for every article, new or edited: write with this skill and the voice skill, then the no-ai-slop pass, then the SEO check. Never skip a step and never reorder them.
 
 ## Hard rules (both sites)
 
@@ -40,6 +42,17 @@ The sites are independent-looking. Roots Pet is one option among several, never 
 - 3 to 5 FAQs in frontmatter (they render and become FAQPage schema). Real questions from People Also Ask or keyword data.
 - 2 to 4 internal links to published posts only. Check the target file exists.
 - Length: as long as the query needs. Roundups 1,200 to 2,000 words, how-tos 900 to 1,500.
+
+## Final edit pass: no-ai-slop
+
+Run `.claude/skills/no-ai-slop` (vendored, pinned) in Edit mode on the finished draft: body, dek, quickAnswer and FAQ answers. Then check the draft against its `eval.md`. House rules win wherever they conflict:
+
+- The rules above, the site voice skill, Roots placement, claim rules and disclosures beat anything in no-ai-slop. Never cut or reword the Roots entry, `/go/` links, the affiliate disclosure, vet guidance or a sourced fact to make prose tighter.
+- Em dashes: zero, not "1 to 2" as no-ai-slop allows.
+- No questions to the user. Where no-ai-slop says to ask (unclear goal, missing source for a weasel claim), decide yourself: find and link a real source checked today, or cut the claim. Never invent a source.
+- Keep the article structure: answer-first opening, list or table first, one section per pick, FAQs. Formatting-slop rules apply inside that structure, not to it.
+- Do not touch title, description, slug, H2 wording or frontmatter keyword fields in this pass. Those belong to `site-seo`, which runs next and restores keyword placement if the pass weakened it.
+- No "What changed" section in the article. A one-line note in the run summary is enough.
 
 ## Before you finish
 

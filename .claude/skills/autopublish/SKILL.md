@@ -7,7 +7,7 @@ description: The scheduled weekday publishing run for Berrytime and Wunderbark. 
 
 Goal of every run: 1 new Berrytime post and 1 new Wunderbark post, live, checked and logged. Runs Monday to Friday, so 5 per site per week. Mikko is not in the loop. Only stop for a real blocker (see the end).
 
-Load first: `site-writing`, `site-seo`, `publishing`, the voice skill for each site, `affiliate-ops` if you add links, `impeccable` for the design check.
+Load first: `site-writing`, `no-ai-slop`, `site-seo`, `publishing`, the voice skill for each site, `affiliate-ops` if you add links, `impeccable` for the design check.
 
 ## 0. Set up
 
@@ -41,6 +41,13 @@ Follow `site-writing` exactly. Non-negotiables:
 - No em dashes. No invented stats, studies, quotes or testing claims.
 - 2 to 4 internal links to published posts on the same site, and add a link to the new post from 1 or 2 older posts.
 
+## 3b. No-AI-slop pass, then SEO check
+
+Order is fixed: our writing rules (step 3), then no-ai-slop, then SEO. Do it for each post.
+
+1. **No-ai-slop.** Run `.claude/skills/no-ai-slop/SKILL.md` in Edit mode on body, dek, quickAnswer and FAQ answers, then self-check against its `eval.md`. Follow the house overrides in `site-writing` ("Final edit pass: no-ai-slop"): our rules win on any conflict, zero em dashes, never ask, cut or source weasel claims, leave title, description, slug, H2s and keyword fields alone, never touch Roots entries, `/go/` links or disclosures.
+2. **SEO check.** Then run `site-seo` "Per article" on the edited draft: keyword in title, first paragraph, one H2 and description; title under 60 chars; description 140 to 160; H2s match how people search. If the pass removed a keyword from the first paragraph or an H2, put it back in natural wording.
+
 ## 4. Images (Higgsfield)
 
 - 3 per post: `hero.jpg` (16:9 or 3:2), `a.jpg`, `b.jpg`. Match the site's existing photo style (look at 2 existing heroes first). No text, logos or real brand packaging in images. Real Roots product photo only from `src/assets/roots/`.
@@ -58,7 +65,7 @@ All must pass before pushing:
 2. `npm run build`.
 3. Visual QA: `npx astro preview` per site (or serve `dist`), Playwright screenshots of the new post at 1440 and 390 wide plus the homepage. Look at them: hero loads, no layout break, table fits on mobile, pick card renders, no lorem or placeholder text.
 4. Impeccable: run the `impeccable` critique checks on the new post page only (typography, hierarchy, spacing, contrast). Fix anything material.
-5. Reread the post once as an editor: claims sourced, keyword in title, first paragraph, one H2; title under 60 chars; description 140 to 160.
+5. Reread the post once as an editor: claims sourced, no AI-slop patterns crept back in after the SEO fixes, keyword in title, first paragraph, one H2; title under 60 chars; description 140 to 160.
 
 If a check fails and you can't fix it in two tries, drop that post (set its row back to `Idea` with a note) and still ship the other site.
 

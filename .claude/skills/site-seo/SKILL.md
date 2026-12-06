@@ -7,6 +7,8 @@ description: On-page SEO checklist for Berrytime and Wunderbark articles, plus h
 
 ## Per article
 
+Run this after the no-ai-slop pass (see `site-writing`), so its edits can't undo keyword placement.
+
 - One target keyword (frontmatter `keyword`) from the Notion Content Calendar. Use it in title, first paragraph, one H2, and naturally in the description.
 - Title under 60 characters where possible. Description 140 to 160 characters, a promise, not a summary.
 - Slug: the keyword, short, no dates or years (years go stale).
