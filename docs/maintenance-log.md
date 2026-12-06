@@ -11,6 +11,7 @@ Weekly run, newest first. Runbook: `.claude/skills/maintenance/SKILL.md`.
 - Calendar: no Drafting rows, no images pending; Idea rows Berrytime 23, Wunderbark 46. Publishing task enabled, first run Mon 7 Dec 05:47 Helsinki.
 - Pets share: 2 of last 5 Berrytime posts (target about 1). Next autopublish runs should pick non-Pets rows.
 - Observation, not changed: Berrytime homepage hero shows a dog asleep on a rug. Not covered by the audit rules; left as is.
+  - Correction 13:30 UTC: wrong. The live hero (home/hero.jpg, placed 21e4f70) is a living room with a yellow armchair and no dog, checked in the repo file and a live Firecrawl screenshot. The audit and runbook now check the homepage hero for dogs.
 - Affiliate links: 80 ids; the cloud proxy blocks all retailer hosts. Amazon and Chewy ids are search URLs, brand ids are homepages, so no product 404 risk. Roots link checked via Firecrawl.
 - Higgsfield: 324 credits after this run (2 used). Launch week burn was one-off; at normal 60 a week, about 5.4 weeks left.
 

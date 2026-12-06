@@ -54,6 +54,14 @@ for (const site of sites) {
   notes.push(`${site}: ${recent.length} post(s) dated in the last ${days} days (expected ${weekdays}); ${posts.length} total`);
   if (recent.length < weekdays) flag(site, '', `missing posts: ${recent.length} of ${weekdays} expected this week`);
 
+  // 0. Berrytime homepage hero: must exist and never show a dog (Mikko 2026-12-05). Alt text is the proxy;
+  // the maintenance run also opens the JPEG.
+  if (site === 'berrytime') {
+    if (!existsSync('sites/berrytime/src/assets/home/hero.jpg')) flag(site, '_home', 'no homepage hero.jpg');
+    else if (!alts._home?.hero) flag(site, '_home', 'homepage hero has no alt text');
+    else if (DOG.test(alts._home.hero)) flag(site, '_home', 'homepage hero shows a dog (never allowed); regenerate without a dog');
+  }
+
   for (const p of posts) {
     const { slug, fm, body, raw } = p;
     // 2. Images present.
