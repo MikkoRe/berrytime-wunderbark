@@ -1,0 +1,7 @@
+{
+  "_readme": "Posts the weekly audit must not 'fix'. Only Mikko adds entries. Key: site/slug, value: rule names to skip and why.",
+  "berrytime/best-weighted-blankets": { "skip": ["dog-photos"], "why": "Mikko 2026-12-06: dog photos kept as is." },
+  "berrytime/best-air-purifiers-for-pets": { "skip": ["dog-photos"], "why": "Launch post about pets in the home; dogs are the topic." },
+  "berrytime/best-robot-vacuum-for-pet-hair": { "skip": ["dog-photos", "dog-title"], "why": "Launch post about pet hair; dogs are the topic." },
+  "berrytime/gifts-for-dog-lovers": { "skip": ["dog-photos", "dog-title"], "why": "Launch gift guide for dog people; dogs are the topic." }
+}

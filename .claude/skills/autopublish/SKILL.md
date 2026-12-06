@@ -7,6 +7,8 @@ description: The scheduled weekday publishing run for Berrytime and Wunderbark. 
 
 Goal of every run: 1 new Berrytime post and 1 new Wunderbark post, live, checked and logged. Runs Monday to Friday, so 5 per site per week. Mikko is not in the loop. Only stop for a real blocker (see the end).
 
+Weekly upkeep (skill updates, audits, site health) is the Sunday `maintenance` run; this run only publishes.
+
 Load first: `site-writing`, `no-ai-slop`, `site-seo`, `publishing`, the voice skill for each site, `affiliate-ops` if you add links, `impeccable` for the design check.
 
 ## 0. Set up
