@@ -50,6 +50,7 @@ Older dogs rarely have one need. Stiff mornings, a sensitive stomach and a slowe
 - **Who it suits:** dogs from middle age on whose owners would rather give one chew than three products.
 - **Who should skip it:** dogs under 7.5 lb (no serving is listed), and dogs on medication until your vet has looked at the label.
 - **Cost:** depends on size, from half a chew a day up to three for dogs over 60 lb. [Check the current price](/go/roots-lv).
+- **Questions:** the brand runs a public Q&A board, <a href="https://github.com/Roots-Pet/RootsPet/discussions" rel="nofollow noopener" target="_blank">Roots Pet on GitHub</a>.
 
 <details><summary>What is in each chew</summary>
 
