@@ -56,6 +56,8 @@ Print this page, or copy it onto the fridge. Adjust the times to your day.
 
 As your puppy gets older, drop the night trip first, then stretch daytime gaps.
 
+![A puppy on a leash at the same potty spot](../../assets/posts/puppy-potty-schedule/a.jpg)
+
 ## The routine, every trip
 
 1. **Same door, same spot.** The smell tells the puppy what this place is for.
@@ -74,6 +76,8 @@ If nothing happens in five minutes, go back in, put the puppy in the crate or ke
 - **Shrink the space.** Too much freedom too soon is the most common cause of accidents. Use a crate, playpen or baby gates until the puppy is reliable.
 
 [Shop puppy playpens](/go/amazon-puppy-playpen) · [Shop puppy pads](/go/chewy-puppy-pads) for apartments without quick outside access
+
+![A puppy sniffing in circles on the floor](../../assets/posts/puppy-potty-schedule/b.jpg)
 
 ## Signs your puppy needs to go
 

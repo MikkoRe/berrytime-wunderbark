@@ -27,6 +27,8 @@ Dogs evolved to hide weakness, so pain usually looks like a change in habits rat
 3. **Limping or shifting weight**, even subtly. Watch from behind as they walk away.
 4. **Slower on stairs**, or refusing them.
 
+![A dog hesitating at the bottom of the stairs](../../assets/posts/how-to-tell-if-dog-is-in-pain/a.jpg)
+
 ## Posture
 
 5. **A hunched back** or tucked belly, often with the head held low.
@@ -57,6 +59,8 @@ Call an emergency vet straight away if your dog:
 - Is breathing fast or with effort at rest
 - Cries out when you touch them, or collapses
 - Has pale gums
+
+![An owner sitting calmly beside a resting dog](../../assets/posts/how-to-tell-if-dog-is-in-pain/b.jpg)
 
 ## What to do before the vet
 

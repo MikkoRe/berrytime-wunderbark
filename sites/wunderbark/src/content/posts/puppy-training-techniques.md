@@ -34,6 +34,8 @@ Say the puppy's name once in a happy voice. The second they look at you, say "ye
 
 Never use the name to scold. It should always mean good things.
 
+![A puppy stepping into an open crate](../../assets/posts/puppy-training-techniques/a.jpg)
+
 ## 2. Crate
 
 The crate should feel like a den, not a jail.
@@ -59,6 +61,8 @@ Go to the same spot, stand still and be boring. When they go, praise and treat r
 ## 4. Sit
 
 Hold a treat at the puppy's nose and lift it slowly up and back over their head. As their head goes up, their bottom goes down. The moment it touches the floor: "yes", treat. After a few days, add the word "sit" just before you lift your hand.
+
+![An owner gently checking a puppy's paw](../../assets/posts/puppy-training-techniques/b.jpg)
 
 ## 5. Handling
 

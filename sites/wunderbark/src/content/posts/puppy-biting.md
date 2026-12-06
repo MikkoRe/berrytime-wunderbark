@@ -42,9 +42,13 @@ The moment teeth touch skin, say a calm "oops", take your hand away and turn awa
 
 Pet and praise when your puppy licks or mouths gently without pressure. Calm behavior should get the attention.
 
+![A sleepy puppy napping in a pen](../../assets/posts/puppy-biting/a.jpg)
+
 ### 4. Protect nap time
 
 Puppies need 18 to 20 hours of sleep a day. If biting ramps up, it is usually nap time. Put the puppy in the crate with a chew and let them sleep.
+
+![A puppy with a chew toy and a frozen lick mat](../../assets/posts/puppy-biting/b.jpg)
 
 ### 5. Give the teeth a job
 

@@ -38,6 +38,8 @@ A weighted blanket is the most-requested winter comfort buy we see, and for good
 | [Luxome Removable Cover](/go/luxome-weighted) | Beads + cooling cover | For hot sleepers |
 | [YnM Weighted Blanket](/go/amazon-ynm-weighted) | Glass beads, budget | Lowest-cost way to try one |
 
+![Two weighted blankets side by side, one knit and one quilted](../../assets/posts/best-weighted-blankets/a.jpg)
+
 ## Knit or bead-filled?
 
 **Knit blankets** (Bearaby, Silk & Snow) get their weight from thick, dense yarn. Air moves through the gaps, so they sleep cooler and they look like a throw, not a medical device. The downside for dog owners: claws catch in big loops. If your dog digs at the sofa before lying down, choose a tighter knit or a bead-filled blanket with a cover.
@@ -56,6 +58,8 @@ Start at about 10% of your body weight:
 | 220 lb and up | 25 lb |
 
 If you mostly use it on the couch rather than in bed, go a size lighter. A lighter blanket is easier to fold, carry and wash.
+
+![A dog curled up next to a person under a blanket on the couch](../../assets/posts/best-weighted-blankets/b.jpg)
 
 ## Living with a dog and a weighted blanket
 

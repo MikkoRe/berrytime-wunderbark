@@ -25,6 +25,8 @@ Dog people do not need another paw-print mug. They want things that make the wal
 - **[A treat pouch](/go/amazon-treat-pouch).** Training happens all day in the first months.
 - **A puppy class gift card** from a local trainer who uses reward-based methods.
 
+![An older dog on an orthopedic bed](../../assets/posts/gifts-for-dog-lovers/b.jpg)
+
 ## For someone with an older dog
 
 - **[An orthopedic bed](/go/amazon-orthopedic-dog-bed)** with memory foam and a washable cover.
@@ -32,6 +34,8 @@ Dog people do not need another paw-print mug. They want things that make the wal
 - **[Non-slip toe grips or dog socks](/go/amazon-toe-grips)** for slippery floors.
 - **[A raised feeder](/go/amazon-raised-feeder)** for large dogs who struggle to bend.
 - **A professional photo session.** Owners of older dogs treasure these.
+
+![A dog in a harness on a hiking trail](../../assets/posts/gifts-for-dog-lovers/a.jpg)
 
 ## For the outdoor adventurer
 

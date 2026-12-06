@@ -27,6 +27,8 @@ The best answer for entryways, kitchens, and wherever the dog sleeps. Two-piece 
 
 Tip: patterned rugs hide paw prints and fur far better than solids. A busy vintage-style print can go a week looking clean.
 
+![Close-up texture of a flatweave rug](../../assets/posts/pet-friendly-rugs/a.jpg)
+
 ## Flatweaves
 
 Low or no pile, woven flat. Fur sits on top and vacuums straight off, and claws have nothing to snag. Cotton flatweaves are cheap and washable in small sizes; wool flatweaves (dhurries and kilims) last longer.
@@ -38,6 +40,8 @@ Low or no pile, woven flat. Fur sits on top and vacuums straight off, and claws 
 Wool is naturally slow to stain, holds less odor than many synthetics, and hides dirt. A low-pile wool rug in a living room is a good long-term buy. The trade-off: wool sheds for the first few months and costs more.
 
 [Shop low-pile wool rugs](/go/amazon-wool-rug)
+
+![An indoor-outdoor rug on a patio with a dog](../../assets/posts/pet-friendly-rugs/b.jpg)
 
 ## Indoor-outdoor polypropylene
 

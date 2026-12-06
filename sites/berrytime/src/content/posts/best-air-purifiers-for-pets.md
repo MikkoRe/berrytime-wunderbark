@@ -59,6 +59,8 @@ Compact and effective in a bedroom or home office. It struggles in big spaces, s
 
 Built with pet hair in mind, with an air intake designed to pull in fur. Overall filtration is less powerful than the Winix, so it fits a dog that sheds a lot more than a home with allergy problems. [Check price](/go/amazon-levoit-vital-200s).
 
+![Dog fur and dust caught in a beam of window light](../../assets/posts/best-air-purifiers-for-pets/a.jpg)
+
 ## How to choose
 
 1. **Size it by CADR.** Aim for a smoke CADR around two thirds of the room's square footage, or higher if you want it to work on a quiet setting.
@@ -66,6 +68,8 @@ Built with pet hair in mind, with an air intake designed to pull in fur. Overall
 3. **Want a washable prefilter.** It takes the fur load so the main filter lasts.
 4. **Listen to the quiet setting.** You will run it on low most of the time, especially in a bedroom.
 5. **Skip ionizers and ozone.** Ozone irritates lungs, yours and your dog's.
+
+![An air purifier placed in a bedroom corner near a dog bed](../../assets/posts/best-air-purifiers-for-pets/b.jpg)
 
 ## Where to put it
 

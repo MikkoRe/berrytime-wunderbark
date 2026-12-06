@@ -28,6 +28,8 @@ A **rubber broom** or squeegee does the same thing faster on big sectionals.
 
 Rollers like the [ChomChom](/go/amazon-chomchom) trap hair in a chamber as you roll back and forth. No sticky sheets to buy. Great for a quick pass before guests arrive.
 
+![A handheld vacuum tool on a sofa seat](../../assets/posts/how-to-get-dog-hair-off-couch/a.jpg)
+
 ## 3. The vacuum's upholstery tool (5 minutes)
 
 A motorized mini brush pulls fur out of the weave, not just off the top. Most cordless stick vacuums include one. Go slowly and work against the nap.
@@ -57,6 +59,8 @@ Fine for clothes. On a whole couch it costs too much in sheets and time.
 | Velvet | Vacuum with a soft brush, with the nap | Water, stones, softener spray |
 | Leather | Wipe with a damp microfiber cloth | Softener spray, stones |
 | Bouclé and loop fabrics | Vacuum on low suction | Rubber broom (pulls loops) |
+
+![A washable throw on a couch where the dog likes to sit](../../assets/posts/how-to-get-dog-hair-off-couch/b.jpg)
 
 ## Make the next cleanup shorter
 

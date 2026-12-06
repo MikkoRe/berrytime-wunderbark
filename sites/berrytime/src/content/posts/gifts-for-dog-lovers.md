@@ -42,6 +42,8 @@ Silicone lick mats keep a dog busy during baths, nail trims and video calls. Loo
 
 Slow feeders turn a two-minute meal into a twenty-minute job. [Outward Hound](/go/amazon-outward-hound-puzzle) makes a wide range by difficulty level.
 
+![A dog stretched out on a plush new bed](../../assets/posts/gifts-for-dog-lovers/b.jpg)
+
 ### 4. A really good bed
 
 An orthopedic memory foam bed with a removable, washable cover is the single most-used dog gift there is. [Shop orthopedic dog beds](/go/amazon-orthopedic-dog-bed).
@@ -61,6 +63,8 @@ For the escape artist or the off-leash hiker. The [Fi smart collar](/go/fi) trac
 ### 8. A subscription toy box
 
 [BarkBox](/go/barkbox) sends themed toys and treats monthly. Their Super Chewer line is for dogs that destroy plush toys in a day.
+
+![A hands-free leash and treat pouch ready for a walk](../../assets/posts/gifts-for-dog-lovers/a.jpg)
 
 ## For the walk
 

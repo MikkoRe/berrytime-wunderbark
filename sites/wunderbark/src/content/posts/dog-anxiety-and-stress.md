@@ -33,6 +33,8 @@ All dogs feel stress sometimes: a thunderstorm, a vet visit, a new baby. Stress 
 
 If anxiety appears suddenly in an adult dog, rule out pain first. See [12 quiet signs of pain](/how-to-tell-if-dog-is-in-pain/).
 
+![A dog with ears back and a tucked tail](../../assets/posts/dog-anxiety-and-stress/a.jpg)
+
 ## Signs of stress
 
 Early signs are easy to miss: lip licking, yawning when not tired, turning the head away, showing the whites of the eyes, tucked tail, and panting without exercise. Stronger signs include trembling, hiding, pacing, destruction and trying to escape.
@@ -48,6 +50,8 @@ Dogs relax when they know what comes next. Feed, walk and settle at roughly the 
 ### 2. Enough exercise and sniffing
 
 A tired dog is calmer, and sniffing is especially settling. Let at least one walk a day be a slow "sniffari" where the dog chooses the pace.
+
+![A dog relaxing in a covered crate with a blanket](../../assets/posts/dog-anxiety-and-stress/b.jpg)
 
 ### 3. A safe spot
 

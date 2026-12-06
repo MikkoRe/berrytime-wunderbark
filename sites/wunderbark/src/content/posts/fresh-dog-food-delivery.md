@@ -36,6 +36,8 @@ Every service asks for your dog's weight, age, activity and body condition, then
 
 That number is the only fair comparison. Quotes change with your dog's details and current promotions, so we do not print a single price here.
 
+![An insulated delivery box on a doorstep](../../assets/posts/fresh-dog-food-delivery/a.jpg)
+
 ## The services
 
 | Service | Format | Stands out for |
@@ -72,6 +74,8 @@ Sold online and in some retail stores, so you can buy without a subscription. Al
 - **Pick poultry recipes.** They usually cost less.
 - **Set the right body condition.** Overweight dogs on fresh food should be fed for their ideal weight, which lowers both price and weight.
 - **Check freezer space** before ordering a big box. Some services ship two to four weeks of food at a time.
+
+![A dog licking its lips after a meal](../../assets/posts/fresh-dog-food-delivery/b.jpg)
 
 ## Is fresh right for your dog?
 

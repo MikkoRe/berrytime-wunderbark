@@ -24,6 +24,8 @@ Add ten minutes to one walk a day. That is it.
 - Use a [rechargeable collar light](/go/amazon-collar-light) and a reflective jacket for dark mornings.
 - If you work from home and the weather is bad, a [walking pad](/best-walking-pads/) gets your steps in while the dog naps.
 
+![A freshly washed dog bed and tidy toy basket](../../assets/posts/january-reset-with-your-dog/a.jpg)
+
 ## Week 2: Home
 
 A one-hour Sunday reset beats a Saturday spent deep cleaning.
@@ -34,6 +36,8 @@ A one-hour Sunday reset beats a Saturday spent deep cleaning.
 4. Clear the entryway: a boot tray, a towel for paws, a hook for the leash.
 
 Switching to [pet-safe cleaning products](/pet-safe-cleaning-products/) makes the floor cleaning less of a worry with a dog nosing around.
+
+![A dog asleep on the couch on a quiet afternoon](../../assets/posts/january-reset-with-your-dog/b.jpg)
 
 ## Week 3: Rest
 

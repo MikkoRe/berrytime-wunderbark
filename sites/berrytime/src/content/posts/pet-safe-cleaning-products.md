@@ -26,6 +26,8 @@ faqs:
 4. **Never mix bleach with ammonia or vinegar.** The fumes are dangerous for everyone in the house.
 5. **Go easy on essential oils.** Concentrated tea tree, pine and some others are toxic to dogs. A scented spray is not worth it.
 
+![A mop on a clean kitchen floor with a dog waiting](../../assets/posts/pet-safe-cleaning-products/a.jpg)
+
 ## Floors
 
 - **Hardwood:** a pH-neutral wood floor cleaner like [Bona Hardwood Floor Cleaner](/go/amazon-bona-hardwood). Damp, not wet.
@@ -56,6 +58,8 @@ How to use an enzyme cleaner:
 ## Bathroom
 
 Close the toilet lid if you use bowl tablets or cleaners. Many dogs drink from the toilet, and in-tank tablets sit in that water all day.
+
+![Vinegar, baking soda and a spray bottle for DIY cleaning](../../assets/posts/pet-safe-cleaning-products/b.jpg)
 
 ## Simple DIY options
 

@@ -30,6 +30,8 @@ topPick:
 
 There is no single birthday when a dog becomes a senior. Size is the biggest factor: big dogs age faster than small ones. The [American Animal Hospital Association](https://www.aaha.org/resources/2019-aaha-canine-life-stage-guidelines/) describes the senior stage as the last 25% of a dog's estimated life span, which is why a Great Dane and a Chihuahua reach it years apart.
 
+![Three dogs of different sizes on a lawn](../../assets/posts/when-is-a-dog-a-senior/a.jpg)
+
 ## Senior age by size
 
 | Size | Adult weight | Senior from about | Typical life span |
@@ -66,6 +68,8 @@ Extra weight puts more load on aging joints. Ask your vet for your dog's ideal w
 ### Little and often
 
 Two or three shorter, gentler walks beat one long one. Soft surfaces like grass are easier on joints than pavement. Keep moving every day: rest days make stiffness worse.
+
+![A rug runner on a hallway floor for an older dog](../../assets/posts/when-is-a-dog-a-senior/b.jpg)
 
 ### Make the house easier
 

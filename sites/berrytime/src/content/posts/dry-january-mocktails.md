@@ -33,6 +33,8 @@ Build over ice in a tall glass and garnish with a rosemary sprig.
 
 Stir with ice, strain over a large cube, twist the orange peel over the top. The tea adds the dry backbone that alcohol usually provides.
 
+![A ginger lime fizz with fresh lime wedges](../../assets/posts/dry-january-mocktails/a.jpg)
+
 ## 3. Ginger lime fizz
 
 - ½ oz fresh lime juice
@@ -69,6 +71,8 @@ Muddle the cucumber, add lime and ice, top with tonic.
 - Soda water
 
 Shake the first three with ice, strain into a highball, top with soda. Smoky and savory; good with dinner.
+
+![Sparkling water and tonic bottles in an open fridge door](../../assets/posts/dry-january-mocktails/b.jpg)
 
 ## Bottles worth keeping in the fridge
 

@@ -54,12 +54,16 @@ The standout feature here is obstacle handling: it is very good at seeing and av
 
 Good on hard floors for the money. It lacks camera-based obstacle avoidance, so it is a robot for tidy floors and for times you know the dog has not had an accident. [Check price](/go/amazon-roborock-q7-m5).
 
+![Dog hair gathered along a baseboard](../../assets/posts/best-robot-vacuum-for-pet-hair/a.jpg)
+
 ## What matters with a dog
 
 1. **Brushes that do not tangle.** Long hair wraps around bristle brushes. Rubber or dual rubber rollers shed it far better, and some models have a cutting edge that slices wrapped hair.
 2. **Obstacle avoidance.** Camera-based avoidance is the difference between a robot that steers around a mess and one that drags it through the house. Worth paying for if you have a puppy or an older dog.
 3. **A self-emptying dock.** A robot's onboard bin fills fast with fur. A dock that empties into a bag means you deal with it every few weeks instead of every day.
 4. **Carpet performance.** Fur sinks into carpet. If most of your floor is rugs, look for strong carpet results, not just hard-floor results.
+
+![A tidy floor with cords lifted and a dog bowl on a mat](../../assets/posts/best-robot-vacuum-for-pet-hair/b.jpg)
 
 ## Making it work
 

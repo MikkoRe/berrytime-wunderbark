@@ -26,6 +26,8 @@ Fish oil is one of the few supplements most vets are comfortable recommending fo
 - **Joints.** EPA supports a normal inflammatory response, which is why fish oil is part of many joint care plans for older dogs.
 - **Brain and eyes.** DHA is a building block of the brain and retina, which is why it is added to many puppy foods.
 
+![Small and large dogs side by side](../../assets/posts/fish-oil-for-dogs/a.jpg)
+
 ## Dose by weight
 
 The chart uses about 50 to 75 mg of combined EPA and DHA per kilogram of body weight per day, a range commonly used for general support. Your vet may recommend a different amount for a specific condition.
@@ -70,6 +72,8 @@ Ask your vet before starting fish oil if your dog:
 - Has had pancreatitis
 - Is scheduled for surgery
 - Is on a weight-loss plan (fish oil adds calories)
+
+![An older dog with a gray muzzle resting in the sun](../../assets/posts/fish-oil-for-dogs/b.jpg)
 
 ## Fish oil and older dogs
 

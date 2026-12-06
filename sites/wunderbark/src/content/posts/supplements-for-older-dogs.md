@@ -64,6 +64,8 @@ EPA and DHA from fish oil support skin, coat and joints. It pairs well with a da
 
 [Nordic Naturals Omega-3 Pet](/go/amazon-nordic-naturals-pet) and [Grizzly Salmon Plus](/go/chewy-grizzly-salmon) are both easy to dose.
 
+![An older dog getting up from its bed](../../assets/posts/supplements-for-older-dogs/a.jpg)
+
 ## 3. Glucosamine and chondroitin
 
 The classic joint supplement. Evidence in dogs is mixed, but many vets suggest it as part of a joint plan, and it is low risk. [Dasuquin](/go/chewy-dasuquin) and [Cosequin](/go/chewy-cosequin) are long-standing options often recommended in vet clinics.
@@ -77,6 +79,8 @@ Useful during a stomach upset, a diet change or a course of antibiotics. [Purina
 - **Products with a "proprietary blend"** that hides the amount of each ingredient.
 - **Human supplements** with xylitol, garlic, onion or vitamin D doses meant for people.
 - **Anything that promises to cure or treat a disease.** Supplements support health; they are not medicine. <!-- check-copy: ignore -->
+
+![A person reading a plain supplement label at the counter](../../assets/posts/supplements-for-older-dogs/b.jpg)
 
 ## How to read a label
 

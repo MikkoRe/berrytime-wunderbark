@@ -54,6 +54,8 @@ If you walk for hours a day or have neighbors below, the extra cost buys a quiet
 
 A sensible way to find out if you will actually use one before spending more. [Check price](/go/amazon-urevo-strol).
 
+![A walking pad folded and stored under a sofa](../../assets/posts/best-walking-pads/a.jpg)
+
 ## What to check before buying
 
 - **Footprint, folded and unfolded.** Measure under your desk and wherever it will be stored.
@@ -61,6 +63,8 @@ A sensible way to find out if you will actually use one before spending more. [C
 - **Noise.** Listen to owner videos. Anything above a fridge hum is noticeable on calls.
 - **Belt width.** Narrow belts feel fine at a desk and cramped without one.
 - **A remote or app.** You will want to change speed without bending down.
+
+![A dog resting on its bed a safe distance from a walking pad](../../assets/posts/best-walking-pads/b.jpg)
 
 ## With a dog in the house
 
