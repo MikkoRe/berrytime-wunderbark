@@ -27,4 +27,4 @@ Run this after the no-ai-slop pass (see `site-writing`), so its edits can't undo
 ## After launch
 
 - Add both domains to Google Search Console and submit `/sitemap-index.xml`.
-- OpenSEO `submit_indexnow_urls` for new posts.
+- IndexNow runs from GitHub Actions on every push that touches posts (`.github/workflows/indexnow.yml`). Never the OpenSEO IndexNow tool (Roots account).

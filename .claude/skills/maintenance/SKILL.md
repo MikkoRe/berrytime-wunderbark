@@ -74,7 +74,8 @@ For each:
 2. Cloudflare (MCP, account `8bfc015ae8539ba24be8ea7f80d8559e`): latest Pages deployment for projects `berrytime` and `wunderbark` succeeded and matches `origin/main` HEAD. If a deploy failed, read its log and fix.
 3. Live checks (the cloud proxy blocks the live domains, so use Firecrawl `firecrawl_scrape` with `maxAge: 0`): both homepages, every post published this week, `/sitemap-index.xml`. Confirm 200, the right title, and that images load: take the page's image URLs (`formats: ["images"]` or rawHtml) and scrape 2 of them per page. A page whose images do not load means a deploy or asset problem; fix and redeploy.
 4. Affiliate destinations: for every URL in `packages/shared/links.json`, request it (curl through the proxy, or Firecrawl if blocked). For a 404, a discontinued product or an out-of-stock listing that stays out, swap to the current equivalent product per `affiliate-ops` (keep the id when it is the same product line; otherwise update the article pick and its sentence). Never add a new program.
-5. First Sunday of each month only: OpenSEO `run_site_audit` for both domains if it fits under 2,000 credits; fix crawl errors it finds.
+5. IndexNow: check the week's runs of `.github/workflows/indexnow.yml` (`gh api 'repos/MikkoRe/berrytime-wunderbark/actions/workflows/indexnow.yml/runs?per_page=10'`). Every run should have conclusion `success`. Then trigger a full resubmit of both sitemaps, which also covers pages changed outside posts this week: `gh api -X POST repos/MikkoRe/berrytime-wunderbark/actions/workflows/indexnow.yml/dispatches -f ref=main -f 'inputs[mode]=all'`, and confirm that run succeeds. A failure usually means a key file is missing: `sites/<site>/public/<key>.txt` must match `scripts/indexnow.json`.
+6. First Sunday of each month only: OpenSEO `run_site_audit` for both domains if it fits under 2,000 credits; fix crawl errors it finds.
 
 ## 5. Higgsfield credits
 

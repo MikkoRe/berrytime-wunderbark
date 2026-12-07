@@ -75,7 +75,7 @@ If a check fails and you can't fix it in two tries, drop that post (set its row 
 
 - One commit per run: `Publish: <berrytime slug>, <wunderbark slug>`. `git push origin main` (auto-deploys both Pages projects). If the push is rejected, `git pull --rebase origin main` and push again.
 - Wait about 3 minutes, then fetch both live URLs and confirm 200 and the new title (Firecrawl scrape with `maxAge: 0` if direct fetch is blocked).
-- IndexNow: OpenSEO `submit_indexnow_urls` with both post URLs and both homepages.
+- IndexNow is automatic: the GitHub Action `.github/workflows/indexnow.yml` runs on every push to main that touches posts, waits for the deploy, and pings api.indexnow.org with the new or changed post URLs plus both homepages (`scripts/indexnow.mjs`, keys in `scripts/indexnow.json`). Never use the OpenSEO IndexNow tool: its account belongs to Roots (Mikko 2026-12-07, no Roots link). Check the run succeeded: `gh api 'repos/MikkoRe/berrytime-wunderbark/actions/workflows/indexnow.yml/runs?per_page=1' --jq '.workflow_runs[0] | .status + " " + (.conclusion // "")'`. If it failed, read its log and fix; the cloud proxy blocks api.indexnow.org, so don't call it from the session.
 - Notion row: Status `Published`, Publish date = today, Notes = live URL plus anything flagged.
 
 ## 7. Report

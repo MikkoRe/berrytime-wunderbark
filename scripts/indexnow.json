@@ -1,0 +1,5 @@
+{
+  "_readme": "IndexNow keys, one per site. Each key file lives at sites/<site>/public/<key>.txt and is served at https://<host>/<key>.txt. Keys are public by design. No link to any other account.",
+  "berrytime": { "host": "berrytime.com", "key": "f0d759b6e59d424d9dbbad81e12577af" },
+  "wunderbark": { "host": "wunderbark.com", "key": "7415177847ebb4dcf756b03da756b92b" }
+}
