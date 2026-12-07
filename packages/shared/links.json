@@ -88,6 +88,10 @@
     }
   },
   "links": {
+    "amazon-beeswax-candles": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=unscented+beeswax+candles"
+    },
     "amazon-blueair-signature-large": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=Blueair+Blue+Signature+Large+air+purifier"
@@ -171,6 +175,10 @@
     "amazon-lifespan-tr1200": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=LifeSpan+TR1200+Glow+Up+treadmill"
+    },
+    "amazon-little-book-of-hygge": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=The+Little+Book+of+Hygge+Meik+Wiking"
     },
     "amazon-merach-w60": {
       "program": "amazon",
@@ -311,6 +319,10 @@
     "amazon-wool-rug": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=low+pile+wool+rug"
+    },
+    "amazon-wool-socks": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=wool+socks"
     },
     "amazon-ynm-weighted": {
       "program": "amazon",

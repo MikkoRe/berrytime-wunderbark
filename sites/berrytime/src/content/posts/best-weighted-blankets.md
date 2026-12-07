@@ -75,3 +75,5 @@ Wash on cold and gentle, and dry flat or on low heat. A knit blanket gets very h
 ## Bottom line
 
 For a living room with a dog in it, a chunky knit like the [Bearaby Cotton Napper](/go/bearaby-napper) is the easiest to live with: no beads, machine washable, and good enough to leave out. If you sleep hot or want the most even pressure for less money, go bead-filled with a removable cover.
+
+A blanket is one piece of a cozy winter evening. For the rest of it, see [what hygge really means and how to live it](/hygge-meaning/).

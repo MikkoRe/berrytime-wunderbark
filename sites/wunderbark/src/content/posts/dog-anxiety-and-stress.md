@@ -39,7 +39,7 @@ If anxiety appears suddenly in an adult dog, rule out pain first. See [12 quiet 
 
 Early signs are easy to miss: lip licking, yawning when not tired, turning the head away, showing the whites of the eyes, tucked tail, and panting without exercise. Stronger signs include trembling, hiding, pacing, destruction and trying to escape.
 
-A full symptoms checklist is coming to Wunderbark soon.
+For a sign-by-sign list to keep on hand, see our [symptoms of dog anxiety checklist](/symptoms-of-dog-anxiety/).
 
 ## What actually helps
 

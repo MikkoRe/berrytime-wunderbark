@@ -51,5 +51,10 @@
   "hero": "A senior dog with a gray face resting on a porch",
   "a": "Three dogs of different sizes on a lawn",
   "b": "A rug runner on a hallway floor for an older dog"
+ },
+ "symptoms-of-dog-anxiety": {
+  "hero": "A worried dog lying near the front door with its ears pulled back",
+  "a": "A dog licking its lips with its tail tucked as traffic passes",
+  "b": "A calm dog chewing a food toy on a soft bed while its owner takes notes"
  }
 }
