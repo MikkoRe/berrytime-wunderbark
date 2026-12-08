@@ -51,7 +51,7 @@ None of these need a renovation. Pick two or three for this week.
 
 1. **Turn off the big light.** Overhead lighting is the fastest way to kill the mood. Use lamps at eye level or lower, and a few candles. Unscented [beeswax candles](/go/amazon-beeswax-candles) burn slowly and won't fight with dinner.
 2. **Keep one blanket where you actually sit.** A throw folded in a cupboard does nothing. Leave a [washable throw](/go/amazon-washable-throw) on the sofa. If you want the heavier, hug-like version, our guide to [weighted blankets for winter couch nights](/best-weighted-blankets/) covers which ones look good left out.
-3. **Cook something slow.** Soup, a stew, a loaf of bread, a tray of cinnamon buns. The smell does half the work, and slow food gives people a reason to stay.
+3. **Cook something slow.** Soup, a stew, a loaf of bread, a tray of cinnamon buns. The smell does half the work, and slow food gives people a reason to stay. Cooking together is also the best of our [Valentine's gifts for him](/valentines-gifts-for-him/).
 4. **Invite three people, not twelve.** Hygge is small. A table of four is easier to relax at than a party.
 5. **Make phones boring.** A basket by the door, or just a shared rule that nobody checks anything until dessert is done.
 6. **Make a nook.** One chair by a window, a side table, a lamp, a cushion. A spot you go to on purpose.

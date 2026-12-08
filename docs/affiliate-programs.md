@@ -19,6 +19,11 @@ Mikko applies (needs the payout entity, tax form and bank details). Apply once e
 | Nom Nom | verify | Wunderbark | 3 | |
 | Spot & Tango | verify | Wunderbark | 3 | |
 | JustFoodForDogs | verify | Wunderbark | 3 | |
+| Quince | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
+| Fellow | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
+| Bellroy | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
+| Therabody | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
+| Artifact Uprising | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
 
 "verify" = network not confirmed; check the brand's site footer for "Affiliates".
 

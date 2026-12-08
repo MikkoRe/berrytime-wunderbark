@@ -85,6 +85,31 @@
       "name": "Spot & Tango",
       "network": "verify",
       "status": "not applied"
+    },
+    "quince": {
+      "name": "Quince",
+      "network": "verify (Impact likely)",
+      "status": "not applied"
+    },
+    "fellow": {
+      "name": "Fellow",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "bellroy": {
+      "name": "Bellroy",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "therabody": {
+      "name": "Therabody",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "artifact-uprising": {
+      "name": "Artifact Uprising",
+      "network": "verify",
+      "status": "not applied"
     }
   },
   "links": {
@@ -420,6 +445,54 @@
     "spot-and-tango": {
       "program": "spot-and-tango",
       "url": "https://www.spotandtango.com/"
+    },
+    "quince-cashmere-crew-men": {
+      "program": "quince",
+      "url": "https://www.quince.com/men/cashmere/cashmere-crewneck-sweater"
+    },
+    "amazon-ember-mug-2": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/B0CGMD6VG7"
+    },
+    "fellow-stagg-ekg": {
+      "program": "fellow",
+      "url": "https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle"
+    },
+    "bellroy-note-sleeve": {
+      "program": "bellroy",
+      "url": "https://bellroy.com/products/note-sleeve-wallet"
+    },
+    "therabody-theragun-mini": {
+      "program": "therabody",
+      "url": "https://www.therabody.com/products/theragun-mini-gen-3-black"
+    },
+    "artifact-uprising-layflat": {
+      "program": "artifact-uprising",
+      "url": "https://www.artifactuprising.com/photo-books/layflat-photo-album"
+    },
+    "amazon-instax-mini-12": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/B0BWNYBRNL"
+    },
+    "amazon-lodge-skillet": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=lodge+10.25+inch+cast+iron+skillet"
+    },
+    "chewy-purina-ha-hydrolyzed": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=purina+pro+plan+veterinary+diets+HA+hydrolyzed+dog"
+    },
+    "chewy-hills-zd": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=hills+prescription+diet+z%2Fd+dog"
+    },
+    "chewy-royal-canin-hp": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+veterinary+diet+hydrolyzed+protein+dog"
+    },
+    "chewy-pro-plan-sensitive-skin-salmon": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/purina-pro-plan-adult-sensitive-skin/dp/767798"
     }
   }
 }

@@ -22,7 +22,7 @@ Fish oil is one of the few supplements most vets are comfortable recommending fo
 
 ## What fish oil does
 
-- **Skin and coat.** Omega-3s support a healthy skin barrier and a glossy coat. Owners often notice less flaking within a couple of months.
+- **Skin and coat.** Omega-3s support a healthy skin barrier and a glossy coat. Owners often notice less flaking within a couple of months. If the itch is constant, read our guide to the [best dog food for skin allergies](/best-dog-food-for-skin-allergies/) too.
 - **Joints.** EPA supports a normal inflammatory response, which is why fish oil is part of many joint care plans for older dogs.
 - **Brain and eyes.** DHA is a building block of the brain and retina, which is why it is added to many puppy foods.
 

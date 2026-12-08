@@ -81,4 +81,4 @@ Sold online and in some retail stores, so you can buy without a subscription. Al
 
 Fresh food suits picky eaters, dogs who do better on simple recipes, and owners who want to see what is in the bowl. It is not essential: many dogs thrive on a good dry or canned food. Talk to your vet before switching a dog with a medical diet.
 
-If your dog has itchy skin or a sensitive stomach, our upcoming guides on food for skin allergies and sensitive stomachs go deeper. For everyday coat support, see [fish oil for dogs](/fish-oil-for-dogs/).
+If your dog has itchy skin, our guide to the [best dog food for skin allergies](/best-dog-food-for-skin-allergies/) explains how a vet-guided food trial works. For everyday coat support, see [fish oil for dogs](/fish-oil-for-dogs/).
