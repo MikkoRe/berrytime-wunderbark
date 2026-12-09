@@ -70,7 +70,7 @@ If you mostly use it on the couch rather than in bed, go a size lighter. A light
 
 ## Washing
 
-Wash on cold and gentle, and dry flat or on low heat. A knit blanket gets very heavy when wet, so check your washer's capacity: a 15 lb blanket is near the limit of many home machines. Laundromat front-loaders handle it easily.
+Wash on cold and gentle, and dry flat or on low heat. A knit blanket gets very heavy when wet, so check your washer's capacity: a 15 lb blanket is near the limit of many home machines. Laundromat front-loaders handle it easily. Under it, light flax sheets keep the bed from running hot: see [the best linen sheets](/best-linen-sheets/).
 
 ## Bottom line
 

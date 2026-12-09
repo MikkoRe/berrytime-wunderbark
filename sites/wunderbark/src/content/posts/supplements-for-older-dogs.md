@@ -68,7 +68,7 @@ EPA and DHA from fish oil support skin, coat and joints. It pairs well with a da
 
 ## 3. Glucosamine and chondroitin
 
-The classic joint supplement. Evidence in dogs is mixed, but many vets suggest it as part of a joint plan, and it is low risk. [Dasuquin](/go/chewy-dasuquin) and [Cosequin](/go/chewy-cosequin) are long-standing options often recommended in vet clinics.
+The classic joint supplement. Evidence in dogs is mixed, but many vets suggest it as part of a joint plan, and it is low risk. [Dasuquin](/go/chewy-dasuquin) and [Cosequin](/go/chewy-cosequin) are long-standing options often recommended in vet clinics. Our guide to [hip and joint supplements for dogs](/hip-and-joint-supplements-for-dogs/) compares them with fish oil and green-lipped mussel.
 
 ## 4. A probiotic, as needed
 

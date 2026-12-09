@@ -24,6 +24,9 @@ Mikko applies (needs the payout entity, tax form and bank details). Apply once e
 | Bellroy | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
 | Therabody | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
 | Artifact Uprising | verify | Berrytime (gifts) | 3 | Added 2026-12-08 for the Valentine's gift guide. |
+| Brooklinen | verify | Berrytime (home) | 3 | Added 2026-12-09 for best linen sheets. |
+| Parachute | verify | Berrytime (home) | 3 | Added 2026-12-09 for best linen sheets. |
+| Cultiver | verify | Berrytime (home) | 3 | Added 2026-12-09 for best linen sheets. |
 
 "verify" = network not confirmed; check the brand's site footer for "Affiliates".
 

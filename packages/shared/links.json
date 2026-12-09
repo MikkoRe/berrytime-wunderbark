@@ -110,6 +110,21 @@
       "name": "Artifact Uprising",
       "network": "verify",
       "status": "not applied"
+    },
+    "brooklinen": {
+      "name": "Brooklinen",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "parachute": {
+      "name": "Parachute",
+      "network": "verify",
+      "status": "not applied"
+    },
+    "cultiver": {
+      "name": "Cultiver",
+      "network": "verify",
+      "status": "not applied"
     }
   },
   "links": {
@@ -493,6 +508,30 @@
     "chewy-pro-plan-sensitive-skin-salmon": {
       "program": "chewy",
       "url": "https://www.chewy.com/purina-pro-plan-adult-sensitive-skin/dp/767798"
+    },
+    "quince-linen-sheet-set": {
+      "program": "quince",
+      "url": "https://www.quince.com/home/sheets/linen-sheet-set"
+    },
+    "cultiver-linen-sheet-set": {
+      "program": "cultiver",
+      "url": "https://cultiver.com/"
+    },
+    "brooklinen-linen-core": {
+      "program": "brooklinen",
+      "url": "https://www.brooklinen.com/products/washed-linen-core-sheet-set"
+    },
+    "silk-and-snow-linen-sheets": {
+      "program": "silk-and-snow",
+      "url": "https://www.silkandsnow.com/flax-linen-bed-sheets/"
+    },
+    "parachute-linen-sheet-set": {
+      "program": "parachute",
+      "url": "https://www.parachutehome.com/products/linen-sheet-set"
+    },
+    "chewy-glycoflex": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=VetriScience+GlycoFlex+Plus"
     }
   }
 }
