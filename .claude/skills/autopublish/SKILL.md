@@ -82,6 +82,8 @@ If a check fails and you can't fix it in two tries, drop that post (set its row 
 
 End with one short summary (both titles, URLs, credits used, anything flagged). Do not message Mikko unless there is a blocker.
 
+Affiliate programs are parked (Mikko 2026-12-09) until he says otherwise: do not flag missing affiliate programs, unapplied brands or sign-ups in the summary or Notion notes. Keep linking products via `/go/<id>` with plain brand URLs as usual.
+
 ## Real blockers (stop and tell Mikko)
 
 - Build broken on `main` by something you didn't change and can't fix in 15 minutes.
