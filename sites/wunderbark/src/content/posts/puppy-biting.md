@@ -70,4 +70,4 @@ Most puppy biting is play. Talk to a trainer or your vet if:
 
 ## Next step
 
-Biting gets easier once the puppy has a routine. Our guide to [puppy training techniques for week one](/puppy-training-techniques/) and the [puppy potty schedule](/puppy-potty-schedule/) cover the basics that make everything else calmer.
+Biting gets easier once the puppy has a routine. Our guide to [puppy training techniques for week one](/puppy-training-techniques/) and the [puppy potty schedule](/puppy-potty-schedule/) cover the basics that make everything else calmer. For the method behind all of it, see [positive reinforcement puppy training, explained](/positive-reinforcement-puppy-training/).

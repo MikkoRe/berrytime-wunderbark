@@ -22,7 +22,7 @@ The first week home is less about tricks and more about routine. A puppy who kno
 ## How every session works
 
 - **Short.** Three to five minutes, five or six times a day.
-- **Rewarded within a second.** Use tiny, soft treats, or part of their meal kibble. A marker word like "yes" at the exact moment helps the puppy know what earned the treat.
+- **Rewarded within a second.** Use tiny, soft treats, or part of their meal kibble. A marker word like "yes" at the exact moment helps the puppy know what earned the treat. Our guide to [positive reinforcement puppy training](/positive-reinforcement-puppy-training/) explains markers, timing and how to fade treats.
 - **Easy first.** Start in a quiet room. Add distractions later.
 - **No punishment.** The [American Veterinary Society of Animal Behavior](https://avsab.org/resources/position-statements/) recommends reward-based training and advises against punishment-based methods, which can cause fear and aggression.
 

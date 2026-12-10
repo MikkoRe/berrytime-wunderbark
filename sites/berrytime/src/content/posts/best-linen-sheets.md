@@ -103,6 +103,7 @@ Hair shows far less on oatmeal, gray or stone than on white linen, and a quick s
 
 - Wash warm or cool on a gentle cycle with a mild detergent. Skip bleach and fabric softener, which coat the fibers.
 - Tumble dry on low and pull the sheets out while slightly damp, or line dry.
+- Make it part of a weekly [Sunday reset](/sunday-reset/), swapping sets every other week so each one gets a rest.
 - Follow the care label on your set. Brands differ slightly on water temperature.
 - Skip the iron unless you want a pressed look. Most linen fans like the rumple.
 

@@ -58,7 +58,7 @@ None of these need a renovation. Pick two or three for this week.
 7. **Put on warm socks.** Thick [wool socks](/go/amazon-wool-socks) are the cheapest piece of hygge you can buy.
 8. **Have a drink worth holding.** Tea, mulled cider, cocoa, or one of our [Dry January mocktails](/dry-january-mocktails/) if you are taking a month off.
 9. **Go outside first.** A cold walk makes coming home feel better.
-10. **Leave a little mess.** Books on the table, a half-done puzzle, a board game left out.
+10. **Leave a little mess.** Books on the table, a half-done puzzle, a board game left out. A slow [Sunday reset](/sunday-reset/) earlier in the day keeps it from tipping into chaos.
 
 ![A reading nook by a snowy window with wool socks, a book and a cinnamon bun](../../assets/posts/hygge-meaning/b.jpg)
 

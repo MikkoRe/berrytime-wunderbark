@@ -66,5 +66,10 @@
   "hero": "A dog looking up at a hand offering a soft chew in a sunny kitchen",
   "a": "An older golden retriever walking along a park path at golden hour",
   "b": "A Labrador stepping down a low dog ramp from a sofa"
+ },
+ "positive-reinforcement-puppy-training": {
+  "hero": "An owner holding a training clicker while a puppy sniffs their open hand",
+  "a": "A puppy sitting and looking up at a treat held above its nose",
+  "b": "A puppy lying calmly on a kitchen rug, licking a lick mat"
  }
 }

@@ -532,6 +532,18 @@
     "chewy-glycoflex": {
       "program": "chewy",
       "url": "https://www.chewy.com/s?query=VetriScience+GlycoFlex+Plus"
+    },
+    "amazon-dog-clicker": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+training+clicker"
+    },
+    "amazon-glass-meal-prep-containers": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=glass+meal+prep+containers"
+    },
+    "amazon-weekly-planner": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=undated+weekly+planner"
     }
   }
 }
