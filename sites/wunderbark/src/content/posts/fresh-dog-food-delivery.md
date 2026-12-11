@@ -79,6 +79,6 @@ Sold online and in some retail stores, so you can buy without a subscription. Al
 
 ## Is fresh right for your dog?
 
-Fresh food suits picky eaters, dogs who do better on simple recipes, and owners who want to see what is in the bowl. It is not essential: many dogs thrive on a good dry or canned food. Talk to your vet before switching a dog with a medical diet.
+Fresh food suits picky eaters, dogs who do better on simple recipes, and owners who want to see what is in the bowl. It is not essential: many dogs thrive on a good dry or canned food. For a dog under 20 lb, our guide to the [best dog food for small dogs](/best-dog-food-for-small-dogs/) compares the main small-breed kibbles. Talk to your vet before switching a dog with a medical diet.
 
 If your dog has itchy skin, our guide to the [best dog food for skin allergies](/best-dog-food-for-skin-allergies/) explains how a vet-guided food trial works. For everyday coat support, see [fish oil for dogs](/fish-oil-for-dogs/).

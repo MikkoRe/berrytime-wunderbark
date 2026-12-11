@@ -544,6 +544,43 @@
     "amazon-weekly-planner": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=undated+weekly+planner"
+    },
+    "chewy-pro-plan-small-breed": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=purina+pro+plan+adult+small+breed+chicken+rice"
+    },
+    "chewy-hills-small-mini": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=hills+science+diet+adult+small+mini+chicken+brown+rice"
+    },
+    "chewy-royal-canin-small-adult": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+small+adult+dry+dog+food"
+    },
+    "chewy-wellness-small-breed": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=wellness+complete+health+small+breed+turkey+oatmeal"
+    },
+    "quince-cashmere-crew-women": {
+      "program": "quince",
+      "url": "https://www.quince.com/women/cashmere/cashmere-crewneck-sweater"
+    },
+    "slip-silk-pillowcase": {
+      "url": "https://www.slip.com/products/pillowcase-white-queen-zippered"
+    },
+    "parachute-waffle-robe": {
+      "program": "parachute",
+      "url": "https://www.parachutehome.com/products/waffle-robe"
+    },
+    "diptyque-baies-candle": {
+      "url": "https://us.diptyqueparis.com/en-us/products/classic-candle-baies-berries-b2"
+    },
+    "amazon-kindle-paperwhite": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Kindle+Paperwhite+16GB"
+    },
+    "mejuri-hoops": {
+      "url": "https://mejuri.com/collections/hoop-earrings"
     }
   }
 }

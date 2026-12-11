@@ -137,4 +137,4 @@ Write it by hand. Skip the store-bought verse unless it makes you both laugh.
 - **Pair it with time.** Any gift plus a planned evening beats a bigger gift handed over at the door.
 - **Order early.** Personalized items and printed albums sell out or ship slowly in early February. Aim for the last week of January.
 
-If he is the one who spends the evening under a blanket, a [weighted blanket](/best-weighted-blankets/) is another gift that gets used every night.
+If he is the one who spends the evening under a blanket, a [weighted blanket](/best-weighted-blankets/) is another gift that gets used every night. Shopping for her too? See our [Valentine's gifts for her](/valentines-gifts-for-her/).
