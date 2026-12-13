@@ -374,7 +374,7 @@
     },
     "barkbox": {
       "program": "barkbox",
-      "url": "https://www.barkbox.com/"
+      "url": "https://bark.co/"
     },
     "bearaby-napper": {
       "program": "bearaby",
@@ -426,7 +426,7 @@
     },
     "fi": {
       "program": "fi",
-      "url": "https://tryfi.com/"
+      "url": "https://fitracking.com/"
     },
     "just-food-for-dogs": {
       "program": "just-food-for-dogs",
@@ -438,11 +438,11 @@
     },
     "nom-nom": {
       "program": "nom-nom",
-      "url": "https://www.trynom.com/"
+      "url": "https://www.nomnomnow.com/"
     },
     "ollie": {
       "program": "ollie",
-      "url": "https://www.myollie.com/"
+      "url": "https://www.ollie.com/"
     },
     "roots-lv": {
       "program": "roots",
