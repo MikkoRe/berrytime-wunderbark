@@ -67,6 +67,6 @@ Fine for clothes. On a whole couch it costs too much in sheets and time.
 - **Give the dog a spot.** A dark, washable throw on the dog's favorite cushion catches most of the fur. Wash it weekly.
 - **Brush the dog first.** A few minutes with a deshedding brush outside removes hair before it reaches the sofa.
 - **Run a HEPA air purifier.** It catches loose hair and dander floating in the room. See [our air purifier guide](/best-air-purifiers-for-pets/).
-- **Choose the next couch carefully.** Tight weaves, performance fabrics and leather release fur; loose weaves and bouclé grab it.
+- **Choose the next couch carefully.** Tight weaves, performance fabrics and leather release fur; loose weaves and bouclé grab it. Our [pet-friendly couch guide](/pet-friendly-couch/) ranks fabrics and colors.
 
 Heavy shedding outside the usual seasons can reflect diet or coat health, so it is worth raising with your vet.

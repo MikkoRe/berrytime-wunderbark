@@ -71,6 +71,7 @@ These help some dogs and are safe to try alongside training:
 - **[ThunderShirt](/go/amazon-thundershirt)**, a snug wrap that applies gentle pressure.
 - **[Lick mats](/go/amazon-lick-mat)** spread with something tasty. Licking is self-soothing.
 - **Chew toys**, which give a stressed dog something to do with that energy.
+- **Calming supplements** such as L-theanine chews or a calming probiotic. Our guide to [calming supplements for dogs](/calming-supplements-for-dogs/) covers which ingredients have evidence behind them.
 
 ### 6. Your vet and a behavior professional
 
