@@ -109,7 +109,7 @@ If your vet thinks the itch is mostly environmental, an elimination trial won't 
 
 ### Purina Pro Plan Sensitive Skin & Stomach Salmon & Rice
 
-[Pro Plan Sensitive Skin & Stomach](/go/chewy-pro-plan-sensitive-skin-salmon) lists salmon as the first ingredient and includes fish oil as a source of omega-3s, per [Purina's product page](https://www.purina.com/dogs/shop/pro-plan-specialized-nutrition-sensitive-skin-stomach-salmon-rice-dry-dog-food). It is widely stocked, which matters when you need a bag on a Sunday.
+[Pro Plan Sensitive Skin & Stomach](/go/chewy-pro-plan-sensitive-skin-salmon) lists salmon as the first ingredient and includes fish oil as a source of omega-3s, per [Purina's product page](https://www.purina.com/dogs/shop/pro-plan-specialized-nutrition-sensitive-skin-stomach-salmon-rice-dry-dog-food). It is widely stocked, which matters when you need a bag on a Sunday. If loose stools are the bigger problem than itching, see our picks for the [best dog food for a sensitive stomach](/best-dog-food-for-sensitive-stomach/).
 
 Trade-off: it is not an elimination diet. It contains several ingredients and is made in a regular plant, so it can't rule food allergy in or out.
 

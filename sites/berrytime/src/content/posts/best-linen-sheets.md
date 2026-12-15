@@ -107,7 +107,7 @@ Hair shows far less on oatmeal, gray or stone than on white linen, and a quick s
 - Follow the care label on your set. Brands differ slightly on water temperature.
 - Skip the iron unless you want a pressed look. Most linen fans like the rumple.
 
-Linen pairs well with a heavier layer in winter. A knit [weighted blanket](/best-weighted-blankets/) on top of light flax sheets is about as close to [hygge](/hygge-meaning/) as a bed gets.
+Linen pairs well with a heavier layer in winter. A knit [weighted blanket](/best-weighted-blankets/) on top of light flax sheets is about as close to [hygge](/hygge-meaning/) as a bed gets. For the bathroom, our [best bath towels](/best-bath-towels/) ranking sorts towels by feel the same way.
 
 ## Bottom line
 

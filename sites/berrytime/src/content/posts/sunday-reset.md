@@ -81,6 +81,7 @@ Copy this into your notes and reuse it every week.
 - Wipe the kitchen, empty the bins
 - Vacuum the main rooms
 - Fresh sheets (every other week)
+- Fresh [bath towels](/best-bath-towels/)
 
 **Food**
 - Check the fridge, toss what's gone off

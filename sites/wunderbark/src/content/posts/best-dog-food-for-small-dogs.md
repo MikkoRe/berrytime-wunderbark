@@ -121,4 +121,4 @@ Very small puppies also have a specific risk. Veterinary Partner notes that [toy
 - You notice bad breath, red gums or dropping food while chewing, which can point to dental pain.
 - Vomiting or diarrhea lasts more than a day after a food change.
 
-When you do switch foods, mix new into old over about 7 days, as Hill's advises, so the stomach has time to adjust.
+When you do switch foods, mix new into old over about 7 days, as Hill's advises, so the stomach has time to adjust. If your dog's stomach is the fussy kind, our guide to the [best dog food for a sensitive stomach](/best-dog-food-for-sensitive-stomach/) covers digestible formulas and a slower switch.

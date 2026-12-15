@@ -605,6 +605,43 @@
     },
     "zylkene": {
       "url": "https://www.vetoquinolusa.com/products/zylkene"
+    },
+    "brooklinen-super-plush-towels": {
+      "program": "brooklinen",
+      "url": "https://www.brooklinen.com/products/super-plush-bath-towels"
+    },
+    "brooklinen-waffle-towels": {
+      "program": "brooklinen",
+      "url": "https://www.brooklinen.com/products/waffle-bath-towels"
+    },
+    "quince-turkish-bath-towels": {
+      "program": "quince",
+      "url": "https://www.quince.com/home/ultra-plush-bath-towel-set-of-2"
+    },
+    "boll-and-branch-plush-towels": {
+      "url": "https://www.bollandbranch.com/products/plush-bath-towel/"
+    },
+    "matouk-milagro-towels": {
+      "url": "https://www.matouk.com/products/milagro-bath-towels"
+    },
+    "target-threshold-spa-plush": {
+      "url": "https://www.target.com/s?searchTerm=threshold+spa+plush+bath+towel"
+    },
+    "chewy-hills-sensitive-stomach-skin": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=hills+science+diet+adult+sensitive+stomach+skin+chicken+barley"
+    },
+    "chewy-royal-canin-digestive-care": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+digestive+care+dry+dog+food"
+    },
+    "chewy-blue-digestive-care": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=blue+buffalo+true+solutions+digestive+care+dog"
+    },
+    "chewy-gi-prescription-diets": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=gastrointestinal+prescription+dog+food"
     }
   }
 }
