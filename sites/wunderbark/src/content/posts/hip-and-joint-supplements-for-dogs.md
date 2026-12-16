@@ -103,7 +103,7 @@ That's why a vet exam comes first. Our guide on [how to tell if your dog is in p
 
 - **Keep your dog lean.** Extra weight speeds up joint wear, and weight loss alone often brings significant relief.
 - **Move every day, gently.** Several short walks beat one long weekend hike.
-- **Fix the floors.** Rugs, runners or toe grips on slippery wood, and a ramp for the car or sofa.
+- **Fix the floors.** Rugs, runners or toe grips on slippery wood, and a ramp for the car or sofa. Our guide to [dog mobility aids](/dog-mobility-aids/) ranks what helps most.
 - **Choose a firm, supportive bed** away from drafts.
 
 More home changes for aging dogs are in [when is a dog a senior](/when-is-a-dog-a-senior/), and our wider ranking of [supplements for older dogs](/supplements-for-older-dogs/) covers gut and immune support too.

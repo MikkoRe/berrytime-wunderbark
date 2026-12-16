@@ -78,6 +78,8 @@ Two or three shorter, gentler walks beat one long one. Soft surfaces like grass 
 - An [orthopedic bed](/go/amazon-orthopedic-dog-bed) away from drafts.
 - Raised bowls for large dogs that struggle to bend.
 
+Our guide to [dog mobility aids](/dog-mobility-aids/) ranks these and a few more, from runners to support harnesses.
+
 ### Vet visits twice a year
 
 Senior wellness exams often include bloodwork and a urine test. They catch common age-related problems early, when they are easier to manage.

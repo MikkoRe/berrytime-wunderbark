@@ -642,6 +642,42 @@
     "chewy-gi-prescription-diets": {
       "program": "chewy",
       "url": "https://www.chewy.com/s?query=gastrointestinal+prescription+dog+food"
+    },
+    "voluspa-baltic-amber": {
+      "url": "https://voluspa.com/products/large-embossed-glass-jar-candle-1-baltic-amber"
+    },
+    "boy-smells-hinoki-fantome": {
+      "url": "https://boysmells.com/products/hinoki-fantome-candle-9oz"
+    },
+    "jo-malone-wood-sage-candle": {
+      "url": "https://www.jomalone.com/product/25969/32243/home/wood-sage-sea-salt-scented-candle"
+    },
+    "public-goods-black-currant-candle": {
+      "url": "https://www.publicgoods.com/products/black-currant-soy-candle-12-4oz-wood-lid"
+    },
+    "target-magnolia-salt-candle": {
+      "url": "https://www.target.com/s?searchTerm=hearth+and+hand+magnolia+salt+candle"
+    },
+    "help-em-up-harness": {
+      "url": "https://helpemup.com/"
+    },
+    "ginger-lead-sling": {
+      "url": "https://www.gingerlead.com/"
+    },
+    "dr-buzby-toegrips": {
+      "url": "https://toegrips.com/"
+    },
+    "amazon-yoga-mat": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=extra+thick+yoga+mat"
+    },
+    "amazon-rug-runner": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=washable+non+slip+hallway+runner+rug"
+    },
+    "amazon-dog-stroller": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=dog+stroller"
     }
   }
 }
