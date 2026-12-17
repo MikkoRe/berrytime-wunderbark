@@ -678,6 +678,18 @@
     "amazon-dog-stroller": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=dog+stroller"
+    },
+    "chewy-royal-canin-french-bulldog-adult": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+french+bulldog+adult+dry+dog+food"
+    },
+    "chewy-royal-canin-french-bulldog-puppy": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+french+bulldog+puppy+dry+dog+food"
+    },
+    "amazon-bracelet-kit": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=friendship+bracelet+making+kit"
     }
   }
 }

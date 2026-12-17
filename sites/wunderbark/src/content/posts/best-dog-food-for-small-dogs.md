@@ -103,7 +103,7 @@ Small dogs are easy to overfeed, because the difference between enough and too m
 
 ## Feeding a small breed puppy
 
-Toy and small breed puppies need a food labeled for growth or for all life stages. VCA says to feed puppy food until the skeleton stops growing: about 6 to 9 months for toy breeds and 8 to 10 months for small breeds. Pro Plan, Hill's and Royal Canin all make small-breed puppy versions of the foods above.
+Toy and small breed puppies need a food labeled for growth or for all life stages. VCA says to feed puppy food until the skeleton stops growing: about 6 to 9 months for toy breeds and 8 to 10 months for small breeds. Pro Plan, Hill's and Royal Canin all make small-breed puppy versions of the foods above. Royal Canin also makes breed-specific formulas; we compare them in our guide to the [best dog food for French Bulldogs](/best-dog-food-for-french-bulldogs/).
 
 Very small puppies also have a specific risk. Veterinary Partner notes that [toy breed puppies are prone to low blood sugar](https://veterinarypartner.vin.com/doc/?id=4952329&pid=19239), especially when they skip meals, get chilled or are stressed. Frequent small meals help. If you are setting up a routine for a new puppy, our [puppy potty schedule](/puppy-potty-schedule/) pairs feeding times with bathroom breaks.
 

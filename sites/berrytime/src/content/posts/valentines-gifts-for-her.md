@@ -135,4 +135,4 @@ Write it by hand. Skip the store-bought verse unless it makes you both laugh.
 - **Pay attention to what she mentions.** The sweater she looked at twice, the book she keeps bringing up. Write it down when you hear it.
 - **Order early.** Printed albums and personalized pieces ship slowly in early February. Aim for the last week of January.
 
-Shopping for both of you? Our list of [Valentine's gifts for him](/valentines-gifts-for-him/) uses the same rules.
+Shopping for both of you? Our list of [Valentine's gifts for him](/valentines-gifts-for-him/) uses the same rules. Celebrating friends the day before? Try one of our low-effort [Galentine's Day ideas](/galentines-day-ideas/).
