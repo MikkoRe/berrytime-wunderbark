@@ -54,7 +54,7 @@ None of these need a renovation. Pick two or three for this week.
 3. **Cook something slow.** Soup, a stew, a loaf of bread, a tray of cinnamon buns. The smell does half the work, and slow food gives people a reason to stay. Cooking together is also the best of our [Valentine's gifts for him](/valentines-gifts-for-him/).
 4. **Invite three people, not twelve.** Hygge is small. A table of four is easier to relax at than a party.
 5. **Make phones boring.** A basket by the door, or just a shared rule that nobody checks anything until dessert is done.
-6. **Make a nook.** One chair by a window, a side table, a lamp, a cushion. A spot you go to on purpose.
+6. **Make a nook.** One chair by a window, a side table, a lamp, a cushion. A spot you go to on purpose. A plant helps, and our [low light houseplants](/low-light-houseplants/) cope even if the nook is far from the glass.
 7. **Put on warm socks.** Thick [wool socks](/go/amazon-wool-socks) are the cheapest piece of hygge you can buy.
 8. **Have a drink worth holding.** Tea, mulled cider, cocoa, or one of our [Dry January mocktails](/dry-january-mocktails/) if you are taking a month off.
 9. **Go outside first.** A cold walk makes coming home feel better.

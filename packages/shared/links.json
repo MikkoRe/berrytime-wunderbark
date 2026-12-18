@@ -690,6 +690,32 @@
     "amazon-bracelet-kit": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=friendship+bracelet+making+kit"
+    },
+    "amazon-grow-light-bar": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=full+spectrum+led+grow+light+bar"
+    },
+    "amazon-plant-moisture-meter": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=plant+soil+moisture+meter"
+    },
+    "the-sill": {
+      "url": "https://www.thesill.com/collections/low-light-plants"
+    },
+    "chewy-zukes-mini-naturals": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/zukes-mini-naturals-chicken-recipe/dp/1601262"
+    },
+    "pupford-freeze-dried-treats": {
+      "url": "https://pupford.com/products/freeze-dried-training-treats"
+    },
+    "chewy-stewart-beef-liver": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/stewart-beef-liver-freeze-dried-raw/dp/44918"
+    },
+    "chewy-pet-botanics-training-rewards": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/pet-botanics-training-reward-bacon/dp/102764"
     }
   }
 }

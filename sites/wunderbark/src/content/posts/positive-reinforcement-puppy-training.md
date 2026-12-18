@@ -68,7 +68,7 @@ The most common mistake is rewarding the wrong thing by accident. If you wait to
 
 ### 3. Choose rewards that are worth it
 
-Food is the easiest reward for most puppies. Use tiny pieces they can eat in a second: Veterinary Partner suggests treats as small as a lentil or split pea for small dogs. Soft [training treats](/go/chewy-training-treats) or part of the day's kibble work for easy skills at home.
+Food is the easiest reward for most puppies. Use tiny pieces they can eat in a second: Veterinary Partner suggests treats as small as a lentil or split pea for small dogs. Soft [training treats](/go/chewy-training-treats) or part of the day's kibble work for easy skills at home. Our roundup of the [best puppy training treats](/puppy-training-treats/) compares calories per piece.
 
 The harder the situation, the better the reward needs to be. Sitting in the kitchen might be worth kibble. Sitting on the sidewalk while a squirrel runs past is worth a piece of chicken. A [treat pouch](/go/amazon-treat-pouch) on your hip makes fast delivery much easier.
 

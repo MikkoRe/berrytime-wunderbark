@@ -26,7 +26,7 @@ The first week home is less about tricks and more about routine. A puppy who kno
 - **Easy first.** Start in a quiet room. Add distractions later.
 - **No punishment.** The [American Veterinary Society of Animal Behavior](https://avsab.org/resources/position-statements/) recommends reward-based training and advises against punishment-based methods, which can cause fear and aggression.
 
-[Shop small training treats](/go/chewy-training-treats) · [Shop treat pouches](/go/amazon-treat-pouch)
+[Shop small training treats](/go/chewy-training-treats) · [Shop treat pouches](/go/amazon-treat-pouch) · [Our puppy training treat picks](/puppy-training-treats/)
 
 ## 1. Name
 
