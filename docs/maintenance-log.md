@@ -2,6 +2,18 @@
 
 Weekly run, newest first. Runbook: `.claude/skills/maintenance/SKILL.md`.
 
+## 2026-12-20 (06:40 UTC)
+
+- Upstream: no-ai-slop 000650b, upstream HEAD same, nothing to do. Impeccable adopted ba1ff6f (skill 4.13.16, script 0.1.51): reference files now single-quote page text in shell commands, the manual-edit applier only edits files inside the repo root, the launcher refuses an IMPECCABLE_BIN that loops back into itself, Vue support in live previews, Grok TUI hook docs removed. License unchanged (Apache 2.0); no hooks, telemetry or auto-run scripts added; no conflict with house overrides. Re-test: `impeccable detect` runs on low-light-houseplants (0 findings, 3 advisory hard-offset-shadow notes, intended) and puppy-training-treats (0 findings, 1 advisory stripes note), same as last week.
+- npm: astro 7.5.1 to 7.5.2 plus transitive patch/minor bumps (vite plugin, babel, oxc). Build, dist audit and screenshots (both homepages and one post per site, 1440 and 390) pixel-identical except a lazy-loaded image caught at a different moment. `npm audit --omit=dev`: same 4 moderate (css-what via svgo, build time only, fix is an astro downgrade), skipped.
+- Publishing: task enabled, last run succeeded; 5 posts per site Mon 14 to Fri 18 Dec, each deployed. Audit clean. Roots: Wunderbark 1 of last 4, Berrytime 0 of 10. Pets share: 1 of last 5 Berrytime posts (pet-friendly-couch), on target.
+- Photos: Berrytime homepage hero has no dog. Dogs in 1 of 3 photos in best-candles, galentines-day-ideas and low-light-houseplants (allowed, but 3 of the 4 non-pet posts this week have one; next runs should lean dog-free outside Pets). No text, logos or brand packaging. Wunderbark fine.
+- Calendar: no Drafting rows, no images pending. Idea rows Berrytime 27, Wunderbark 36.
+- Live (Firecrawl, maxAge 0): both homepages, all 10 posts and both sitemap indexes 200 with the right titles; sampled images 200 image/webp. Cloudflare Pages: latest production deploys (b42194c) succeeded on both projects.
+- Affiliate destinations: 153 URLs; 97 retailer search URLs skipped (no 404 risk). The other 56 via Firecrawl: all 200, products live, no changes needed.
+- IndexNow: 5 push runs this week all success. Full resubmit dispatched after this push.
+- Higgsfield: 593.5 credits (monthly 600 grant reset on 17 Dec); last 7 days 60 spent. About 9.9 weeks left. 0 used this run. Firecrawl about 72 credits.
+
 ## 2026-12-13 (06:35 UTC)
 
 - Upstream: no-ai-slop 000650b, upstream HEAD same, nothing to do. Impeccable adopted 6a5c946 (skill 4.13.8, script 0.1.42): SKILL.md compacted, critique, document, live and polish references rewritten, foundations reference removed, launcher gained an opt-in Codex hook offer (asks first, never runs on its own, Codex only). License unchanged (Apache 2.0); no conflict with house overrides. Re-test: `impeccable detect` runs on valentines-gifts-for-her and best-dog-food-for-small-dogs. Berrytime 0 findings plus 4 advisory hard-offset-shadow notes (intended design). Wunderbark 1 cramped-padding note on the FAQ `<details>` and 1 advisory stripes note; design unchanged, new-version noise, not acted on.
