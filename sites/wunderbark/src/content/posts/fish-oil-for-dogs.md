@@ -53,6 +53,8 @@ How to use it: find the EPA and DHA per pump, capsule or chew on the label, add 
 4. **Freshness.** Oil should smell like the sea, not rotten fish. Pumps should be refrigerated after opening if the label says so.
 5. **Format.** Pumps are easiest for big dogs. Chews and capsules suit small dogs and picky eaters.
 
+Thinking of sardines or other kitchen toppers instead? See which [homemade dog supplements](/homemade-dog-supplements/) are safe.
+
 ## Products worth a look
 
 | Product | Format | Note |

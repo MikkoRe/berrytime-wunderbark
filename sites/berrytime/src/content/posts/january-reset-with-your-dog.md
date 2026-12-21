@@ -21,6 +21,7 @@ New Year resolutions fail because they arrive all at once. A reset works better 
 Add ten minutes to one walk a day. That is it.
 
 - Pick the walk that is easiest to stretch, usually the morning one.
+- Planning a weekend away to mark the new year? These [dog-friendly getaways](/dog-friendly-getaways/) work from New York, LA and Chicago.
 - Use a [rechargeable collar light](/go/amazon-collar-light) and a reflective jacket for dark mornings.
 - If you work from home and the weather is bad, a [walking pad](/best-walking-pads/) gets your steps in while the dog naps.
 
