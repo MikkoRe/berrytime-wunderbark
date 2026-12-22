@@ -7,7 +7,7 @@ category: behavior
 keyword: calming supplements for dogs
 health: true
 kicker: "Calm, explained"
-dek: "Most calming chews lean on the same handful of ingredients. Here is how each one is meant to work, how good the evidence is, and where supplements stop helping."
+dek: "Most calming chews lean on the same handful of ingredients. What VCA and a veterinary behaviorist say about each one, and where supplements stop helping."
 quickAnswer: "Calming supplements can take the edge off mild, predictable stress, like visitors, car rides or a noisy week, but they are not a fix for real anxiety on their own. The ingredients with the best dog research are L-theanine, alpha-casozepine (a milk protein) and the probiotic strain BL999. Give one daily for a few weeks, pair it with training, and see your vet if your dog panics, hurts itself or gets worse."
 topPick:
   name: "Purina Pro Plan Veterinary Supplements Calming Care"
@@ -32,7 +32,7 @@ faqs:
     a: "Not without asking your vet. VCA warns that products made for people can contain ingredients that are toxic to pets, such as xylitol, and there is little scientific evidence that melatonin helps anxiety in dogs."
 ---
 
-Calming supplements for dogs can help with mild, predictable stress, but they work best as one part of a plan, not the whole plan. The ingredients with real dog research behind them are L-theanine, alpha-casozepine and the probiotic strain BL999. Melatonin, hemp and herbal blends are popular and much less proven. If your dog's fear is intense, a vet visit beats any chew.
+Calming supplements for dogs can help with mild, predictable stress, but they work best alongside training. The ingredients with real dog research behind them are L-theanine, alpha-casozepine and the probiotic strain BL999. Melatonin, hemp and herbal blends are popular and much less proven. If your dog's fear is intense, a vet visit beats any chew.
 
 ## Calming supplements for dogs, at a glance
 
@@ -43,7 +43,7 @@ Calming supplements for dogs can help with mild, predictable stress, but they wo
 | [Nutramax Solliquin](/go/solliquin) | L-theanine, magnolia and phellodendron, whey protein | Soft chew | Noise sensitivity |
 | [Vetoquinol Zylkene](/go/zylkene) | Alpha-casozepine (milk protein) | Capsule, open onto food | Fear of strangers and handling |
 
-All four appear on [VCA's list of calming nutraceuticals](https://vcahospitals.com/know-your-pet/behavior-counseling---medication-complementary), written by three board-certified veterinary behaviorists. Ingredients come from each brand's product page, checked December 2026. Prices change often, so we link to the listing instead.
+All four appear on [VCA's list of calming nutraceuticals](https://vcahospitals.com/know-your-pet/behavior-counseling---medication-complementary), written by three board-certified veterinary behaviorists. Ingredients come from each brand's product page, checked December 2026. Current prices are on the listings.
 
 ## How calming supplements for dogs work
 
@@ -51,7 +51,7 @@ Most calming products try to nudge the brain chemistry tied to stress, either by
 
 ![A young dog peeking out from a blanket-covered crate during an evening rainstorm](../../assets/posts/calming-supplements-for-dogs/a.jpg)
 
-Here is what the main ingredients do and how strong the case is, based on VCA and on [Veterinary Partner's review of behavior supplements](https://veterinarypartner.vin.com/doc/?id=10160693&pid=19239) by a board-certified behaviorist.
+The table below rates the main ingredients, based on VCA and on [Veterinary Partner's review of behavior supplements](https://veterinarypartner.vin.com/doc/?id=10160693&pid=19239) by a board-certified behaviorist.
 
 | Ingredient | What it is | Evidence in dogs |
 |---|---|---|
@@ -62,7 +62,7 @@ Here is what the main ingredients do and how strong the case is, based on VCA an
 | Alpha-lactalbumin, tryptophan | Milk protein; amino acid | Mixed. Purina Institute says changing tryptophan levels is not consistently supported |
 | Melatonin | Sleep hormone | Used for storms and fireworks, but Veterinary Partner says evidence for anxiety is lacking |
 
-The [Purina Institute's summary](https://www.purinainstitute.com/centresquare/therapeutic-nutrition/stress-related-behavioral-disorders) lands in the same place: alpha-casozepine, L-theanine and some plant extracts "may help reduce some stress-related behaviors," and the probiotic BL999 cut several stress behaviors in a controlled study. Keep in mind that Purina sells the BL999 product, so treat its study as promising rather than settled.
+The [Purina Institute's summary](https://www.purinainstitute.com/centresquare/therapeutic-nutrition/stress-related-behavioral-disorders) agrees: alpha-casozepine, L-theanine and some plant extracts "may help reduce some stress-related behaviors," and the probiotic BL999 cut several stress behaviors in a controlled study. Purina sells the BL999 product, so treat its study as promising until someone else repeats it.
 
 ## The best calming supplements for dogs, reviewed
 
@@ -70,7 +70,7 @@ The [Purina Institute's summary](https://www.purinainstitute.com/centresquare/th
 
 Our top pick for dogs whose anxiety shows up every day: pacing, spinning, barking at every sound. [Calming Care](/go/purina-calming-care) is a single probiotic strain, BL999, in a powder you mix into food. In a 17-week crossover study, Purina gave 24 anxious Labradors either BL999 or a placebo and found fewer anxious behaviors and more willingness to explore new places on the probiotic, per [Purina's write-up of the research](https://www.purinaproclub.com/pro-resources/todays-breeder/purina-pro-plan-veterinary-supplements-calming-care-helps-dog-anxiety). The idea is the gut-brain axis: gut bacteria influence stress responses.
 
-Trade-off: it is a slow build, not a before-the-fireworks fix, and the main study is the maker's own and small.
+Trade-off: it takes weeks, so it won't help with tonight's fireworks, and the main study is the maker's own and small.
 
 ### 2. VetriScience Calm & Confident (Composure)
 
@@ -97,7 +97,7 @@ Trade-off: capsules are fiddly for a dog who eats around anything new, and it is
 1. **Name the trigger.** Write down when the anxious behavior happens and what it looks like. Our guide to the [symptoms of dog anxiety](/symptoms-of-dog-anxiety/) helps you spot the quieter signs: lip licking, yawning, pacing.
 2. **Pick one product.** Stacking three at once means you won't know which one did anything.
 3. **Give it consistently.** Daily products need weeks. Event products need timing; follow the label.
-4. **Keep training.** VCA is blunt: medications and products alone are rarely effective. Reward calm behavior and build tolerance in small steps, the way we describe in our [positive reinforcement training guide](/positive-reinforcement-puppy-training/).
+4. **Keep training.** VCA says medications and products alone are rarely effective. Reward calm behavior and build tolerance in small steps, the way we describe in our [positive reinforcement training guide](/positive-reinforcement-puppy-training/).
 5. **Judge after a month.** If nothing changed, stop and talk to your vet instead of trying a fourth brand.
 
 ## What supplements won't fix

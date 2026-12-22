@@ -26,7 +26,7 @@ topPick:
     - "Breathes well; looks good left on the sofa"
 ---
 
-A weighted blanket is the most-requested winter comfort buy we see, and for good reason: the even pressure feels like being tucked in. The catch is that a bad one is hot, lumpy and impossible to wash. With a dog in the house, washability matters more than anything else.
+The best weighted blanket feels like being tucked in, with even pressure all over. A bad one is hot, lumpy and impossible to wash. With a dog in the house, check the washing instructions first.
 
 ## The short list
 
@@ -42,9 +42,9 @@ A weighted blanket is the most-requested winter comfort buy we see, and for good
 
 ## Knit or bead-filled?
 
-**Knit blankets** (Bearaby, Silk & Snow) get their weight from thick, dense yarn. Air moves through the gaps, so they sleep cooler and they look like a [regular throw](/best-throw-blankets/), not a medical device. The downside for dog owners: claws catch in big loops. If your dog digs at the sofa before lying down, choose a tighter knit or a bead-filled blanket with a cover.
+**Knit blankets** (Bearaby, Silk & Snow) get their weight from thick, dense yarn. Air moves through the gaps, so they sleep cooler, and they look like a [regular throw](/best-throw-blankets/). Claws do catch in the big loops. If your dog digs at the sofa before lying down, choose a tighter knit or a bead-filled blanket with a cover.
 
-**Bead-filled blankets** (Gravity, Luxome, YnM) use small glass beads sewn into a grid of pockets. The weight is more even and they cost less per pound. Most come with a removable duvet-style cover, which is the part that gets dirty. The insert is heavy and awkward to wash, so the cover is what makes or breaks one.
+**Bead-filled blankets** (Gravity, Luxome, YnM) use small glass beads sewn into a grid of pockets. The weight is more even and they cost less per pound. Most come with a removable duvet-style cover, which is the part that gets dirty. The insert is heavy and awkward to wash, so buy one with a cover that zips off easily.
 
 ## How heavy?
 
@@ -74,6 +74,6 @@ Wash on cold and gentle, and dry flat or on low heat. A knit blanket gets very h
 
 ## Bottom line
 
-For a living room with a dog in it, a chunky knit like the [Bearaby Cotton Napper](/go/bearaby-napper) is the easiest to live with: no beads, machine washable, and good enough to leave out. If you sleep hot or want the most even pressure for less money, go bead-filled with a removable cover.
+For a living room with a dog in it, a chunky knit like the [Bearaby Cotton Napper](/go/bearaby-napper) is the easiest to live with. It goes in the machine and looks good enough to leave out. If you sleep hot or want the most even pressure for less money, go bead-filled with a removable cover.
 
 A blanket is one piece of a cozy winter evening. For the rest of it, see [what hygge really means and how to live it](/hygge-meaning/).

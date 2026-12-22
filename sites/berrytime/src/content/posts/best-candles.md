@@ -29,7 +29,7 @@ faqs:
 
 Of the best candles we found, [Voluspa's Baltic Amber](/go/voluspa-baltic-amber) suits the most homes: warm, cozy and good for about 100 hours from the large jar. For something woodier, [Boy Smells Hinoki Fantôme](/go/boy-smells-hinoki-fantome) is a Wirecutter top pick, and [Diptyque Baies](/go/diptyque-baies-candle) is the classic splurge. On a budget, [Public Goods Black Currant](/go/public-goods-black-currant-candle) smells expensive and isn't.
 
-We sorted these by scent, because that is how most people choose a candle. Picks lean on testing and editor picks from [Forbes Vetted](https://www.forbes.com/sites/forbes-personal-shopper/article/best-scented-candles/), [Domino](https://www.domino.com/content/best-candles/) and [Wirecutter](https://www.nytimes.com/wirecutter/reviews/best-candles/), checked against each brand's own specs. Prices change often, so we link to the current listing instead of quoting them.
+The list runs by scent. It combines testing and editor picks from [Forbes Vetted](https://www.forbes.com/sites/forbes-personal-shopper/article/best-scented-candles/), [Domino](https://www.domino.com/content/best-candles/) and [Wirecutter](https://www.nytimes.com/wirecutter/reviews/best-candles/), checked against each brand's own specs.
 
 ## The best candles at a glance
 
@@ -48,7 +48,7 @@ We sorted these by scent, because that is how most people choose a candle. Picks
 
 Forbes Vetted named [Voluspa's Baltic Amber](/go/voluspa-baltic-amber) its best scented candle overall. Voluspa lists notes of amber resin, sandalwood, cedar and vanilla orchid, poured into a coconut wax blend with a natural wick. The large 18 oz jar is rated for about 100 hours, and the brand says its candles are free of phthalates, parabens and sulfates.
 
-It suits anyone who wants one candle that works in every room and every season. A Forbes writer said hers burned evenly for years of use.
+Buy it if you want one candle for every room and season. A Forbes writer said hers burned evenly for years of use.
 
 Trade-off: the same writer found the scent noticeable but not strong. If you want a candle that fills a big open-plan room, look at Diptyque or Jo Malone.
 
@@ -56,7 +56,7 @@ Trade-off: the same writer found the scent noticeable but not strong. If you wan
 
 Wirecutter calls [Boy Smells Hinoki Fantôme](/go/boy-smells-hinoki-fantome) a top pick. It opens with cardamom and pear, then settles into hinoki and cedarwood with oakmoss and smoked amber underneath. Boy Smells recently moved to a vegan, non-GMO soy blend and says the 8.5 oz candle burns for 50 hours or more.
 
-It suits a living room or a home office where you want the candle to smell grown-up rather than sweet.
+Put it in a living room or a home office where a sweet candle would feel wrong.
 
 Trade-off: it is a smaller candle for the money than the Voluspa. If you burn one every night, it won't last as long.
 
@@ -111,4 +111,4 @@ Every brand above prints much the same care advice:
 - **Keep it out of drafts and away from pets and kids.** Jo Malone and Public Goods both print that on the label. A coffee table at tail height is the wrong spot.
 - **Put it out with a snuffer or the lid,** and stop when about 1/4 inch of wax is left.
 
-A candle is the easiest piece of [hygge](/hygge-meaning/) you can buy, and lighting one is a good last step in a [Sunday reset](/sunday-reset/). If it's a gift, pair it with a stack of thick [bath towels](/best-bath-towels/) for a bathroom that feels like a hotel.
+A candle is the easiest piece of [hygge](/hygge-meaning/) you can buy, and lighting one is a good last step in a [Sunday reset](/sunday-reset/). If it's a gift, pair it with a stack of thick [bath towels](/best-bath-towels/).

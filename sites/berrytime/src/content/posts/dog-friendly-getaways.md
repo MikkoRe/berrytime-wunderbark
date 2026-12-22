@@ -6,7 +6,7 @@ calendarDate: 2027-01-26
 category: pets
 keyword: dog friendly getaways
 kicker: "Weekend, with dog"
-dek: "Two easy escapes from each city, picked for one thing: the dog is welcome at the hotel, on the trail and, in one case, at the bar."
+dek: "Two easy escapes from each city, where the dog is welcome at the hotel, on the trail and, in one case, at the bar."
 faqs:
   - q: "Where is the best place to vacation with a dog?"
     a: "Somewhere the dog is welcome in more than the hotel room. Look for a town with off-leash or leash-friendly beaches and trails, patios that allow dogs, and a hotel with a clear written pet policy. Carmel-by-the-Sea in California is the classic example: dogs can run off-leash on Carmel Beach under voice control."
@@ -18,9 +18,9 @@ faqs:
     a: "It depends on the park. Many national parks keep dogs to roads, campgrounds and a few paths, but some are generous. At Indiana Dunes National Park, leashed dogs are allowed on all beaches year round, apart from the lifeguarded swimming area at West Beach in summer."
 ---
 
-The best dog-friendly getaways welcome the dog everywhere you want to go: a hotel with a written pet policy, trails and beaches that allow dogs, and a town that doesn't flinch at a wet dog on the patio.
+The best dog-friendly getaways have a hotel with a written pet policy, trails and beaches that allow dogs, and a town that doesn't flinch at a wet dog on the patio.
 
-Below are two weekend escapes from each of New York, Los Angeles and Chicago that pass that test. Pet policies change, so every hotel below links to its own pet policy page, checked in December 2026.
+These six qualify, two each from New York, Los Angeles and Chicago. Pet policies change, so every hotel below links to its own pet policy page, checked in December 2026.
 
 ## Dog-friendly getaways at a glance
 
@@ -88,14 +88,13 @@ Sandstone canyons, waterfalls in spring and bald eagles in winter, under two hou
 "Pet friendly" on a booking site can mean anything from a welcome bed and treats to one ground-floor room by the ice machine. Before you pay:
 
 - **Read the hotel's own pet policy page.** It beats third-party listings, which lag behind changes.
-- **Ask about the fee structure.** Per stay, per night, per dog, or a cleaning charge. The difference on a two-night trip with two dogs is real money.
+- **Ask about the fee structure.** Per stay, per night, per dog, or a cleaning charge. On a two-night trip with two dogs, a per-dog, per-night fee is charged four times.
 - **Check weight and number limits.** Many hotels cap at one or two dogs, and some cap by weight.
 - **Ask where the dog can't go.** Restaurants, spa areas and pools are the usual no-go zones.
 - **Ask about leaving the dog alone.** Some hotels require a crate if the dog is left in the room; others don't allow it at all.
 
 ## What to pack
 
-A weekend bag for the dog is short, but forgetting one thing ruins a morning.
 
 - Food for every meal, plus a day extra in case you stay longer
 - Collapsible bowls and a water bottle for the car and trail

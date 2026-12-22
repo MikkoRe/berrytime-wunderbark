@@ -14,7 +14,7 @@ faqs:
     a: "Most classic cocktail bitters contain alcohol, though a few dashes in a drink add very little. If you avoid alcohol completely, buy bitters labeled non-alcoholic or glycerin based."
 ---
 
-Most mocktails fail because they are sweet. A good one has the same shape as a cocktail: something bitter, something sour, a little sugar, a lot of ice. These six take five minutes or less.
+Most mocktails fail because they are sweet. These six dry January mocktails are built like cocktails, with something bitter, something sour, a little sugar and plenty of ice. Once the syrup or tea is cold, each takes a few minutes.
 
 ## 1. Grapefruit and rosemary spritz
 
@@ -52,7 +52,7 @@ Muddle the ginger and a few mint leaves, add lime and ice, top with ginger beer.
 - 1 egg white or 1 oz aquafaba
 - A pinch of cinnamon
 
-Shake hard without ice, then again with ice. Strain into a coupe. The foam makes it feel like an occasion.
+Shake hard without ice, then again with ice. Strain into a coupe so the foam sits on top.
 
 ## 5. Cucumber tonic
 

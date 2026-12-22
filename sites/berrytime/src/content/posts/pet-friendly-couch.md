@@ -27,7 +27,7 @@ faqs:
     a: "You can, if the cover comes off and goes in the washer, or the fabric is a performance weave. Pick a warm white or oatmeal rather than optical white, and match the shade to your dog's coat where you can."
 ---
 
-A pet-friendly couch comes down to three choices: a tight weave that claws can't hook, a color close to your dog's fur, and covers that come off or wipe clean. Get those right and a light sofa is realistic. Get them wrong and even a dark one looks tired in a month.
+A pet-friendly couch comes down to three choices: a tight weave that claws can't hook, a color close to your dog's fur, and covers that come off or wipe clean. Get those right and a light sofa is realistic.
 
 Our top pick is the [Burrow Nomad Sofa](/go/burrow-nomad-sofa), which Better Homes & Gardens named its best pet- and kid-friendly couch after a year of daily testing. If you want covers you can throw in the wash, look at [Lovesac Sactionals](/go/lovesac-sactionals).
 
@@ -40,17 +40,17 @@ Our top pick is the [Burrow Nomad Sofa](/go/burrow-nomad-sofa), which Better Hom
 | [Sabai Essential Sofa in Recycled Velvet](/go/sabai-essential-velvet) | Dense velvet resists fur; washable slipcovers sold | Soft and cozy, without the fur |
 | [Crypton Home fabric](/go/crypton-pet-friendly-couches), via retailers | Stain- and odor-resistant performance fabric | Custom upholstery from furniture stores |
 
-Details from each brand's own site, checked December 2026. Prices move constantly, so we link to the current listing.
+Details from each brand's own site, checked December 2026. Check the listing for the current price.
 
 ![A lint roller lifting a dog hair off tightly woven cream upholstery where water beads on the surface](../../assets/posts/pet-friendly-couch/a.jpg)
 
 ## What makes a couch pet friendly
 
-**The weave.** This matters more than the fiber. Claws catch on loops and loose threads, so the tighter and flatter the weave, the better. Burrow explains its approach as an ultra-tight weave that keeps individual threads from being pulled, tested with a custom 3D-printed claw. Skip bouclé, nubby tweeds and anything with visible loops.
+**The weave.** Look at this before the fiber. Claws catch on loops and loose threads, so the tighter and flatter the weave, the better. Burrow explains its approach as an ultra-tight weave that keeps individual threads from being pulled, tested with a custom 3D-printed claw. Skip bouclé, nubby tweeds and anything with visible loops.
 
-**The fabric finish.** Performance fabrics are built to make spills bead up and stains lift. [Crypton](https://crypton.com/residential-performance-fabric/) says its home fabric is stain- and odor-resistant, PFAS-free and protected by a process that is part of the fabric, not a spray on top. Odor resistance matters most if your dog naps in the same corner every afternoon.
+**The fabric finish.** Performance fabrics are built to make spills bead up and stains lift. [Crypton](https://crypton.com/residential-performance-fabric/) says its home fabric is stain- and odor-resistant, PFAS-free and protected by a process built into the fabric. Pay for odor resistance if your dog naps in the same corner every afternoon.
 
-**The covers.** Removable, washable covers turn a disaster into a laundry load. Check the care label before you buy: "removable" is not always "machine washable."
+**The covers.** Removable, washable covers go in with the laundry after an accident. Check the care label before you buy: "removable" is not always "machine washable."
 
 **The cushions.** Tight-back sofas (no loose back pillows) give a dog less to dig into and rearrange. Fixed seat cushions stay put when a 60-pound dog launches onto them.
 
@@ -67,7 +67,7 @@ Details from each brand's own site, checked December 2026. Prices move constantl
 
 ## Which color hides dog hair
 
-Match your dog, not your mood board. A golden retriever disappears on oatmeal and camel. A black Lab vanishes into charcoal and navy. For two-tone or merle dogs, a heathered or flecked fabric beats any solid. Pure optical white and jet black show everything, including fur from dogs you don't own.
+Match the sofa to your dog. A golden retriever disappears on oatmeal and camel. A black Lab vanishes into charcoal and navy. For two-tone or merle dogs, a heathered or flecked fabric beats any solid. Pure optical white and jet black show everything, including fur from dogs you don't own.
 
 Pattern helps too. A small woven texture or a subtle stripe breaks up fur and paw prints the way a [patterned rug](/pet-friendly-rugs/) does.
 
@@ -81,7 +81,7 @@ Trade-off: the seat cushions are not machine washable like Lovesac's covers. You
 
 ### 2. Lovesac Sactionals
 
-If your dog is young, old or prone to "incidents," washable covers are the feature to pay for. [Sactionals](/go/lovesac-sactionals) are modular seats and sides with covers that unzip, and Lovesac says most of its covers are machine washable, with more than 150 cover options to choose from. When the dog wrecks one cover, you replace one cover, not the sofa.
+If your dog is young, old or prone to "incidents," washable covers are worth paying for. [Sactionals](/go/lovesac-sactionals) are modular seats and sides with covers that unzip, and Lovesac says most of its covers are machine washable, with more than 150 cover options to choose from. When the dog wrecks one cover, you replace that cover.
 
 Trade-off: the look is chunky and boxy, and building a large configuration takes time.
 
@@ -89,13 +89,13 @@ Trade-off: the look is chunky and boxy, and building a large configuration takes
 
 ### 3. Sabai Essential Sofa in Recycled Velvet
 
-For people who want soft and plush, not crisp and technical. Sabai's [Essential Sofa](/go/sabai-essential-velvet) comes in a 100% recycled polyester velvet that is OEKO-TEX certified, and the brand describes it as particularly resistant to pet hair. Sabai also sells washable slipcovers, so a tired cover can be swapped later.
+Choose this if you find performance weaves too crisp. Sabai's [Essential Sofa](/go/sabai-essential-velvet) comes in a 100% recycled polyester velvet that is OEKO-TEX certified, and the brand describes it as particularly resistant to pet hair. Sabai also sells washable slipcovers, so a tired cover can be swapped later.
 
 Trade-off: velvet shows pressure marks and paw prints when light hits it sideways. Brush it with a damp hand to reset.
 
 ### 4. Anything in Crypton Home fabric
 
-This one is a fabric you can ask for. [Crypton Home](/go/crypton-pet-friendly-couches) is sold through furniture retailers, so you can pick the frame you love and specify a fabric built for stains, odors and muddy paws. It is GREENGUARD Gold certified and PFAS-free, per Crypton.
+[Crypton Home](/go/crypton-pet-friendly-couches) is a fabric, sold through furniture retailers, so you can pick the frame you love and specify a fabric built for stains, odors and muddy paws. It is GREENGUARD Gold certified and PFAS-free, per Crypton.
 
 Trade-off: you are relying on each retailer's frame and cushion quality, and custom upholstery takes weeks.
 
@@ -103,6 +103,6 @@ Trade-off: you are relying on each retailer's frame and cushion quality, and cus
 
 - **Give the dog a spot.** A washable throw folded on one end, always the same end, keeps most of the fur in one place. Wash it weekly.
 - **Do a fast fur sweep.** A rubber glove or a pet hair stone pulls fur off most fabrics in a minute. Our guide to [getting dog hair off the couch](/how-to-get-dog-hair-off-couch/) compares the tools.
-- **Wipe paws at the door.** Most sofa dirt arrives on feet.
+- **Wipe paws at the door.** Keep a towel on a hook there.
 - **Trim nails.** Short nails snag less, on any fabric.
 - **Treat accidents fast, and gently.** Blot, don't scrub, and use an enzyme cleaner safe for your fabric; we cover options in [pet-safe cleaning products](/pet-safe-cleaning-products/).

@@ -6,7 +6,7 @@ calendarDate: 2026-12-23
 category: health
 keyword: dog supplements for older dogs
 kicker: "Worth it?"
-dek: "Four types of supplement older dogs actually get value from, in order, and the label checks that separate good products from expensive treats."
+dek: "Four types of supplement for older dogs, ranked, and five label checks to run before you buy."
 quickAnswer: "For most older dogs, the supplements worth considering are a daily healthy-aging chew that covers several needs at once, an omega-3 fish oil, joint support, and gut support. Choose products that list every ingredient with an amount per serving, carry a quality seal such as NASC, and dose by your dog's weight. Ask your vet first if your dog takes medication."
 health: true
 roots: true
@@ -29,7 +29,7 @@ topPick:
 featured: true
 ---
 
-The supplement aisle for older dogs is crowded, and most of it promises the same thing. Here is what is worth your money, in the order we would add it, and how to tell a good product from a pricey treat.
+The shelf of dog supplements for older dogs is crowded, and most of the labels promise the same thing. We would add four types, in the order below, and check five things on the label first.
 
 ## The short list
 
@@ -60,7 +60,7 @@ Turkey Tail mushroom 600 mg, curcumin (Curcuvet) 75 mg, quercetin (Quercefit) 40
 
 ## 2. Omega-3 fish oil
 
-EPA and DHA from fish oil support skin, coat and joints. It pairs well with a daily chew because it covers a different need. Dose by EPA and DHA, not by total oil: our [fish oil guide](/fish-oil-for-dogs/) has a dose-by-weight chart.
+EPA and DHA from fish oil support skin, coat and joints. It pairs well with a daily chew because it covers a different need. Dose by EPA and DHA: our [fish oil guide](/fish-oil-for-dogs/) has a dose-by-weight chart.
 
 [Nordic Naturals Omega-3 Pet](/go/amazon-nordic-naturals-pet) and [Grizzly Salmon Plus](/go/chewy-grizzly-salmon) are both easy to dose.
 

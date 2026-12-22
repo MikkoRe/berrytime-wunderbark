@@ -22,14 +22,12 @@ faqs:
   - q: "What is the best Valentine's Day gift for a girlfriend?"
     a: "Early on, keep it small and shared: an instant camera for your dates, a dinner you cook, or tickets to something she has mentioned. Further in, gold hoops she can wear daily or a photo album of your year together tend to land best."
   - q: "What is the 5 gift rule for girlfriends?"
-    a: "It is a social media gifting idea: five gifts covering something she wants, needs, can wear, can read and can experience. It is a handy checklist, not a rule. One good gift and a planned evening work just as well."
+    a: "It is a social media gifting idea: five gifts covering something she wants, needs, can wear, can read and can experience. Nobody is keeping count. One good gift and a planned evening work just as well."
   - q: "What is the most popular Valentine's Day gift?"
-    a: "Flowers, chocolates, jewelry and a dinner out are the classics, and there is nothing wrong with any of them. Popular is not the same as memorable, though. A gift that fits her routine, plus a handwritten card, usually wins."
+    a: "Flowers, chocolates, jewelry and a dinner out are the classics, and there is nothing wrong with any of them. To make one of them feel personal, add a handwritten card."
 ---
 
-The best Valentine's gifts for her are upgrades to things she already loves doing: the sweater she lives in, the pillow she sleeps on, the robe she reaches for on Sunday morning, the book she reads before bed. Add one gift about the two of you, like a photo album or a dinner you cook, and you have the practical and the romantic side covered. Below are ten picks, sorted by the moment of her day they fit.
-
-Prices jump around before February 14, so we link to the current listing instead of quoting numbers.
+The best Valentine's gifts for her are upgrades to things she already loves doing: the sweater she lives in, the pillow she sleeps on, the robe she reaches for on Sunday morning, the book she reads before bed. Add one gift about the two of you, like a photo album or a dinner you cook, and you have the practical and the romantic side covered. The ten picks below are sorted by the part of her day they fit.
 
 ## Valentine's gifts for her at a glance
 
@@ -44,7 +42,7 @@ Prices jump around before February 14, so we link to the current listing instead
 | [Artifact Uprising layflat album](/go/artifact-uprising-layflat) | Sentimental types | Your year together, printed |
 | [Instax Mini 12](/go/amazon-instax-mini-12) | Date nights | Instant prints for the fridge |
 | A weighted blanket | Restless sleepers | Calm, heavy and very cozy |
-| A dinner you cook | Everyone | Costs little, means the most |
+| A dinner you cook | Everyone | An evening with phones in another room |
 
 ## For the woman who is always cold
 
@@ -74,13 +72,13 @@ Trade-off: if she loves the smell and feel of paper, skip it and buy the three b
 
 ### 4. A waffle robe
 
-The [Parachute Waffle Robe](/go/parachute-waffle-robe) is a lightweight robe in long-staple Turkish cotton with a textured waffle weave. It dries fast and is light enough for spring, which is why it gets worn more than a heavy plush robe that hangs on the door.
+The [Parachute Waffle Robe](/go/parachute-waffle-robe) is a lightweight robe in long-staple Turkish cotton with a textured waffle weave. It dries fast and is light enough for spring.
 
-Trade-off: it is a light robe, not a blanket. If she wants something to wrap up in on cold nights, look for fleece instead.
+Trade-off: it won't keep her warm on cold nights. If that is what she wants, look for fleece instead.
 
 ### 5. A candle worth keeping
 
-The [Diptyque Baies candle](/go/diptyque-baies-candle) is a fruity, floral classic, and the 190 g size burns for roughly 50 to 60 hours, per [Diptyque](https://us.diptyqueparis.com/en-us/products/classic-candle-baies-berries-b2). It is the candle that ends up as a pen holder long after the wax is gone. If she is into slow, cozy evenings, our guide to [hygge at home](/hygge-meaning/) has more ideas for the mood.
+The [Diptyque Baies candle](/go/diptyque-baies-candle) is a fruity, floral classic, and the 190 g size burns for roughly 50 to 60 hours, per [Diptyque](https://us.diptyqueparis.com/en-us/products/classic-candle-baies-berries-b2). Once the wax is gone, the jar makes a good pen holder. If she is into slow, cozy evenings, our guide to [hygge at home](/hygge-meaning/) has more ideas for the mood.
 
 Trade-off: it is a splurge for a candle. If scent is a gamble, ask a friend of hers what she already burns.
 
@@ -116,22 +114,22 @@ Trade-off: they are bulky to wrap. A big ribbon on the folded blanket works fine
 
 ### 10. A dinner you cook
 
-This one costs almost nothing and beats everything above. Pick a recipe neither of you has made, shop for it together, and cook with phones in another room. If you are skipping wine, make one of our [Dry January mocktails](/dry-january-mocktails/) instead.
+This one costs little more than the groceries. Pick a recipe neither of you has made, shop for it together, and cook with phones in another room. If you are skipping wine, make one of our [Dry January mocktails](/dry-january-mocktails/) instead.
 
 ## What to write in the card
 
-The card often outlasts the gift. Three lines are enough:
+Three lines are enough:
 
 1. **One specific memory from the year.** "The rainy Saturday we never left the bookstore" beats "all our adventures."
 2. **One thing she does that you notice.** The way she remembers everyone's birthday, the playlist she makes for long drives, the coffee she brings you.
-3. **One plan.** A date, a trip, a dinner. It gives her something to look forward to.
+3. **One plan.** A date, a trip or a dinner, with the day already picked.
 
-Write it by hand. Skip the store-bought verse unless it makes you both laugh.
+Write it by hand.
 
 ## How to choose a Valentine's gift for her
 
 - **Follow her routine.** Watch a normal weekday: morning coffee, commute, workout, the last hour before bed. The gift goes where she already spends time.
-- **Upgrade, don't add.** Replace the worn-out version of something she uses daily. It never becomes clutter.
+- **Upgrade, don't add.** Replace the worn-out version of something she uses daily.
 - **Pay attention to what she mentions.** The sweater she looked at twice, the book she keeps bringing up. Write it down when you hear it.
 - **Order early.** Printed albums and personalized pieces ship slowly in early February. Aim for the last week of January.
 

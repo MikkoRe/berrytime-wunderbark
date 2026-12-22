@@ -18,7 +18,7 @@ faqs:
     a: "It can be. Panting while resting in a cool room, with no recent exercise or excitement, is a common sign of pain or stress and is worth mentioning to your vet."
 ---
 
-Dogs evolved to hide weakness, so pain usually looks like a change in habits rather than a yelp. You know your dog's normal better than anyone. These are the changes worth noticing.
+To tell if your dog is in pain, watch for a change in habits. Many dogs in pain never yelp. They skip the sofa, sleep more or get up stiffly, and you will spot it first because you know what is normal for them.
 
 ## Movement
 
@@ -71,6 +71,6 @@ Call an emergency vet straight away if your dog:
 
 ## Pain and aging
 
-Stiffness in an older dog is common, but it is not something to just accept. Arthritis pain can be managed, and dogs move more happily when it is. If your dog is getting older, our guide to [when a dog is considered a senior](/when-is-a-dog-a-senior/) covers the changes worth making at home, and [supplements for older dogs](/supplements-for-older-dogs/) covers daily support.
+Stiffness in an older dog is common, and arthritis pain can be managed, so raise it with your vet. If your dog is getting older, our guide to [when a dog is considered a senior](/when-is-a-dog-a-senior/) covers the changes worth making at home, and [supplements for older dogs](/supplements-for-older-dogs/) covers daily support.
 
 Pain and anxiety can look alike, too. If the signs are mainly behavioral, read [dog anxiety and stress](/dog-anxiety-and-stress/).

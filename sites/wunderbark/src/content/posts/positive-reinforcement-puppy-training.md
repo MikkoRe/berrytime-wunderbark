@@ -21,9 +21,9 @@ faqs:
     a: "A clicker is one tool inside positive reinforcement training. It works as a marker, a sound that tells the puppy a reward is coming. A short word like \"yes\" does the same job and is always with you."
 ---
 
-Positive reinforcement puppy training is simple to describe: when your puppy does something you like, something good happens right away, so they do it again. The hard part is the detail. The reward has to land at the right moment, be worth the effort, and slowly fade without the behavior falling apart. This guide covers how it works and how to do it well at home.
+Positive reinforcement puppy training is simple to describe: when your puppy does something you like, something good happens right away, so they do it again. Doing it well takes practice. The reward has to land at the right moment, be worth the effort, and slowly fade without the behavior falling apart.
 
-If you just brought a puppy home, start with our [first-week training plan](/puppy-training-techniques/). This post explains the method behind it.
+If you just brought a puppy home, start with our [first-week training plan](/puppy-training-techniques/).
 
 ## What is positive reinforcement puppy training?
 
@@ -40,7 +40,7 @@ You still decide the rules. You teach them by showing the puppy what pays, and b
 
 ## Why vets and behaviorists recommend it
 
-The [American Veterinary Society of Animal Behavior](https://avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf) recommends that only reward-based methods are used for all dog training, including behavior problems. Its 2021 position statement makes three points worth knowing:
+The [American Veterinary Society of Animal Behavior](https://avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf) recommends that only reward-based methods are used for all dog training, including behavior problems. Its 2021 position statement gives three reasons:
 
 - **It works better.** Reward-based training has been shown to be more effective than aversive methods, and survey studies found higher obedience in dogs trained with rewards.
 - **It is kinder to welfare.** Dogs trained with aversive methods or tools showed more stress-related behaviors during training, such as lip licking, yawning and a lowered posture.
@@ -62,9 +62,9 @@ A [plain clicker](/go/amazon-dog-clicker) works the same way. Use one or the oth
 
 ### 2. Get the timing right
 
-Veterinary Partner puts it bluntly: rewards must be given immediately, and timing is crucial. Whatever the puppy is doing when the marker sounds is what you are paying for. Mark the sit as their bottom touches the floor, not three seconds later when they've stood up to sniff your hand.
+Veterinary Partner says rewards must be given immediately. Whatever the puppy is doing when the marker sounds is what you are paying for. Mark the sit as their bottom touches the floor, not three seconds later when they've stood up to sniff your hand.
 
-The most common mistake is rewarding the wrong thing by accident. If you wait too long during a stay and the puppy barks, then gets the treat, you have just paid for barking.
+It is easy to reward the wrong thing by accident. If you wait too long during a stay and the puppy barks, then gets the treat, you have just paid for barking.
 
 ### 3. Choose rewards that are worth it
 
@@ -84,8 +84,7 @@ You can only reward what your puppy does, so you need a way to make the behavior
 
 ## How to fade the treats
 
-Once your puppy is doing the new behavior correctly 80 to 90 percent of the time, Veterinary Partner advises switching from rewarding every repetition to rewarding some of them. The unpredictability keeps the puppy keen.
-
+Once your puppy is doing the new behavior correctly 80 to 90 percent of the time, Veterinary Partner advises switching from rewarding every repetition to rewarding some of them.
 A simple plan:
 
 1. **New skill:** reward every correct response.
@@ -95,7 +94,7 @@ A simple plan:
 
 ## Positive reinforcement for common puppy problems
 
-The same method handles most everyday puppy behavior. The trick is to decide what you want instead, then pay for that.
+The same method handles most everyday puppy behavior. Decide what you want instead, then pay for that.
 
 | Problem | What to teach instead | What to manage |
 |---|---|---|

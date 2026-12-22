@@ -9,22 +9,22 @@ kicker: "Slow Sunday"
 dek: "Two easy hours that make Monday kinder, and the rest of the day left for doing nothing."
 faqs:
   - q: "What is a Sunday reset?"
-    a: "A short block of time on Sunday spent getting the home, the fridge and the week's plans back in order, plus something that restores you. The point is to start Monday caught up instead of behind."
+    a: "A short block of time on Sunday spent getting the home, the fridge and the week's plans back in order, plus something restful for you, so you start Monday caught up."
   - q: "How long should a Sunday reset take?"
-    a: "About two hours is enough for most people. Split it into a morning hour and an afternoon hour so the rest of the day stays free. If it eats the whole day, you are doing a deep clean, not a reset."
+    a: "About two hours is enough for most people. Split it into a morning hour and an afternoon hour so the rest of the day stays free. If it eats the whole day, you have drifted into a deep clean."
   - q: "What do you do on a reset day?"
     a: "Four things: tidy and do one load of laundry, sort food for the first half of the week, look at the calendar, and do one thing that is only for you. Anything bigger can wait for next Sunday."
   - q: "What should I do for self care on Sunday?"
-    a: "Pick something that feels like rest, not another task: a long walk, a bath, cooking something slow, an hour with a book. Put it in the reset itself so it doesn't get squeezed out."
+    a: "Pick something restful: a long walk, a bath, cooking something slow, an hour with a book. Put it in the reset itself so it doesn't get squeezed out."
   - q: "Is a Saturday reset the same thing?"
     a: "Yes. Same routine, different day. Some people prefer Saturday so Sunday stays completely free. Pick the day you can protect every week."
 ---
 
-A Sunday reset is two easy hours that put your home, your fridge and your week back in order, so Monday starts caught up instead of behind. Do it in two short blocks, one in the morning and one in the afternoon, and keep the rest of the day for doing nothing. The slow version below works better than the marathon clean you see on social media, because you will actually repeat it.
+A Sunday reset is two easy hours that put your home, your fridge and your week back in order, so Monday starts calmer. Do it in two short blocks, one in the morning and one in the afternoon, and keep the rest of the day for doing nothing. It is far shorter than the marathon cleans on social media, so you have a chance of repeating it next week.
 
 ## What is a Sunday reset?
 
-The idea is simple: one weekly session where you catch up on the small jobs that pile up during the week, look ahead, and refill your own tank. Most versions online mix three things, a quick clean, food prep and a plan for the week. We add a fourth, something just for you, because a reset that leaves you tired misses the point.
+It is one weekly session where you catch up on the small jobs that piled up and look ahead at the next seven days. Most versions online mix a quick clean, food prep and a plan for the week. We add a fourth part, something just for you, so you don't finish more tired than you started.
 
 | Part | Time | What it covers |
 |---|---|---|
@@ -43,13 +43,13 @@ Start a load of laundry first, so it runs while you do everything else.
 
 Then do a surface sweep, room by room: anything on a table, counter or chair goes back where it lives. Don't deep clean. Wipe the kitchen counters, empty the bins, and run the vacuum through the rooms you use most.
 
-Every other week, change the sheets. Getting into a fresh bed on Sunday night is half the reason to do any of this. If you're shopping for new ones, our guide to [the best linen sheets](/best-linen-sheets/) ranks them by feel.
+Every other week, change the sheets. If you're shopping for new ones, our guide to [the best linen sheets](/best-linen-sheets/) ranks them by feel.
 
 ### Late morning: food (about 40 minutes)
 
 Look in the fridge before you plan anything. Use what is already there, then write the grocery list around the gaps.
 
-Cook one big thing that covers lunches or dinners until Wednesday: a pot of soup, a tray of roasted vegetables, a batch of grains. Wash greens and store them dry in [glass containers](/go/amazon-glass-meal-prep-containers) so they are ready to grab. That gives Monday to Wednesday a head start. Thursday can fend for itself.
+Cook one big thing that covers lunches or dinners until Wednesday: a pot of soup, a tray of roasted vegetables, a batch of grains. Wash greens and store them dry in [glass containers](/go/amazon-glass-meal-prep-containers) so they are ready to grab. Thursday can fend for itself.
 
 ![Containers of washed greens, roasted vegetables and grains on a kitchen counter](../../assets/posts/sunday-reset/a.jpg)
 
@@ -61,11 +61,11 @@ Sit down with the calendar and a [paper weekly planner](/go/amazon-weekly-planne
 2. Write down three priorities. Only three.
 3. Pay or schedule any bills, and answer the one email you have been avoiding.
 
-Fifteen minutes is enough. If it takes an hour, the week itself is overbooked.
+If this takes an hour, the week itself is overbooked.
 
 ### Evening: you (as long as you like)
 
-Most reset checklists skip this part, and it's the one that makes you want to do it again next week. Choose something that feels like rest, not another task: a long walk before dark, a bath, a slow dinner with a friend, an hour on the sofa with a book, a [blanket](/go/amazon-washable-throw) and a candle. Our guide to [hygge](/hygge-meaning/) has ten small ways to make an evening at home feel like an occasion.
+Most reset checklists skip this part. Take a long walk before dark, run a bath, have a slow dinner with a friend, or spend an hour on the sofa with a book, a [blanket](/go/amazon-washable-throw) and a candle. Our guide to [hygge](/hygge-meaning/) has ten more ideas for the evening.
 
 If the week ahead looks heavy, keep Sunday night quiet. The [Sleep Foundation's sleep hygiene advice](https://www.sleepfoundation.org/sleep-hygiene) starts with a steady sleep schedule, so a late Sunday makes Monday harder than it needs to be.
 
@@ -108,6 +108,6 @@ Copy this into your notes and reuse it every week.
 
 ## Sunday reset vs deep cleaning
 
-A reset is maintenance. A deep clean, the oven, the windows, the back of the closet, is a separate job. Put one deep-clean task on the calendar once a month and keep it out of your weekly reset, or the whole thing starts to feel like a chore you dread.
+A reset is maintenance. Deep cleaning means the oven, the windows and the back of the closet. Put one of those on the calendar each month and keep it out of your weekly reset.
 
 If January has you in the mood for a fuller fresh start, pair the reset with a few [Dry January mocktails](/dry-january-mocktails/) for the evening part.

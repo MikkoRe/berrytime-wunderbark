@@ -6,7 +6,7 @@ calendarDate: 2027-02-02
 category: home
 keyword: low light houseplants
 kicker: "Houseplants"
-dek: "Eight plants that cope with a dim room, where exactly to put them, and why the watering can matters more than the window."
+dek: "Eight plants that cope with a dim room, how many feet from the window each one can go, and why they all want less water than you'd guess."
 faqs:
   - q: "What houseplant needs the least amount of light?"
     a: "The snake plant and the ZZ plant. Illinois Extension says the snake plant will grow in a room with very little natural light, and NC State Extension says the ZZ plant grows in very low light, even under fluorescent office lighting. Both store water, so they also forgive a missed watering."
@@ -22,11 +22,11 @@ faqs:
 
 The best low light houseplants are the snake plant, the ZZ plant and the cast iron plant: all three cope with a dim corner where most plants slowly give up. Close behind are the heartleaf philodendron, parlor palm, Chinese evergreen, peace lily and Boston fern. If you share your home with a cat or a dog, the cast iron plant and the parlor palm are the safest picks of the lot.
 
-Low light still means some light. No plant lives in the dark, so the trick is knowing how dim your spot really is and picking from the right end of the list.
+Low light still means some light. No plant lives in the dark, so check how dim your spot is before you pick.
 
 ## What counts as low light?
 
-[Illinois Extension](https://extension.illinois.edu/houseplants/lighting) measures light in foot-candles and gives a simple rule of thumb. Low light is about 75 foot-candles, which you get:
+[Illinois Extension](https://extension.illinois.edu/houseplants/lighting) measures light in foot-candles and puts low light at about 75 foot-candles, which you get:
 
 - a few feet from a north window
 - 3 to 10 feet from an east or west window
@@ -69,9 +69,9 @@ Trade-off: the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic
 
 ## 3. Cast iron plant: best for homes with pets
 
-The cast iron plant has broad, dark green leaves, and the name is fair: it is one of the toughest plants here. Illinois Extension includes it in its list of plants for low light areas, and the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant) lists it as non-toxic to dogs, cats and horses.
+The cast iron plant has broad, dark green leaves and earns its name as one of the toughest plants here. Illinois Extension includes it in its list of plants for low light areas, and the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant) lists it as non-toxic to dogs, cats and horses.
 
-It suits a floor spot in a dim entry or beside a console table, where it fills space without needing attention.
+Stand it on the floor in a dim entry or beside a console table.
 
 Trade-off: it grows slowly, so buy the size you want. A small one stays small for a long time.
 
@@ -87,7 +87,7 @@ Trade-off: the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic
 
 The parlor palm (also sold as Neanthe Bella palm) brings a feathery, tropical look that the stiff snake and ZZ plants can't. Illinois Extension rates it as a low light plant, and the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm) lists it as non-toxic to dogs and cats.
 
-It suits a bedroom or a reading nook. Pair it with a lamp, some [good candles](/best-candles/) and you have most of the [hygge](/hygge-meaning/) look already.
+It suits a bedroom or a reading nook. Add a lamp and some [good candles](/best-candles/) for the [hygge](/hygge-meaning/) look.
 
 Trade-off: it likes more even moisture than the succulents above, so it is a worse pick if you travel a lot.
 

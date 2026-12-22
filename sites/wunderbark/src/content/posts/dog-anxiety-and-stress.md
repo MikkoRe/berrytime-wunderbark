@@ -18,7 +18,7 @@ faqs:
     a: "If the anxiety is new or sudden, if your dog hurts itself or destroys things, if it affects eating or sleeping, or if it does not improve after a few weeks of consistent work. Vets can rule out pain and prescribe medication when it is needed."
 ---
 
-All dogs feel stress sometimes: a thunderstorm, a vet visit, a new baby. Stress becomes a problem when it is frequent, intense, or stops your dog from enjoying normal life. The good news is that most anxious dogs improve with the right mix of routine, training and, sometimes, medical help.
+All dogs feel stress sometimes: a thunderstorm, a vet visit, a new baby. Stress becomes a problem when it is frequent, intense, or stops your dog from enjoying normal life. Many anxious dogs improve with routine, training and, sometimes, medical help. If your dog's anxiety and stress are new, start with the causes below.
 
 ## Common causes
 
@@ -59,7 +59,7 @@ A covered crate or quiet corner with a bed, away from foot traffic. During storm
 
 ### 4. Gradual practice
 
-This is the part that changes behavior. Expose your dog to a very small version of the trigger, pair it with something great (food, play), and build up slowly over days or weeks.
+Expose your dog to a very small version of the trigger, pair it with something great (food, play), and build up slowly over days or weeks.
 
 For example, with being left alone: step outside for five seconds, come back calmly. Then ten seconds. Then a minute. Stay below the level where your dog panics.
 
@@ -79,7 +79,7 @@ For severe anxiety, medication can lower the panic enough for training to work. 
 
 ## What does not help
 
-- **Punishment.** It adds fear to fear and can turn anxiety into aggression.
+- **Punishment.** It frightens the dog more and can turn anxiety into aggression.
 - **Forcing exposure.** Dragging a scared dog toward the thing it fears usually makes it worse.
 - **Waiting it out.** Most anxiety grows without help.
 

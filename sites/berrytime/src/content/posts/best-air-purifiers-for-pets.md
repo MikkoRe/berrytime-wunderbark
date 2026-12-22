@@ -25,7 +25,7 @@ topPick:
     - "Budget for replacement filters each year"
 ---
 
-A good air purifier pulls floating fur and dander out of the room before it lands on the furniture. If anyone in the house sneezes around the dog, it is one of the most useful things you can buy.
+The best air purifier for pets pulls floating fur and dander out of the room before it lands on the furniture. Put it in the room where your dog spends the most time.
 
 These picks follow lab results published by [RTINGS](https://www.rtings.com/air-purifier/reviews/best/pets), which measures how fast each model clears particles, plus owner reports on noise and filter life.
 
@@ -41,7 +41,7 @@ These picks follow lab results published by [RTINGS](https://www.rtings.com/air-
 
 ### Winix 5530: best for most homes
 
-Three-stage filtration (a washable prefilter, carbon and a HEPA-type filter), solid performance in an average room, and Wi-Fi control. The washable prefilter is the detail that matters with a dog: it catches fur before it clogs the expensive filter. [Check price](/go/amazon-winix-5530).
+Three-stage filtration (a washable prefilter, carbon and a HEPA-type filter), solid performance in an average room, and Wi-Fi control. With a dog, the washable prefilter earns its keep by catching fur before it clogs the expensive filter. [Check price](/go/amazon-winix-5530).
 
 ### Blueair Blue Signature Large: best high-end
 

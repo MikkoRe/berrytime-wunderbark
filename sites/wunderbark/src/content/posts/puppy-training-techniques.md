@@ -17,7 +17,7 @@ faqs:
     a: "Their name, the potty routine and a calm crate. These shape the first weeks at home, and sit follows easily once the puppy knows that paying attention pays."
 ---
 
-The first week home is less about tricks and more about routine. A puppy who knows their name, where to pee and that the crate is safe has the base for everything else.
+In week one, use these puppy training techniques to build a routine; tricks can wait. Start with the puppy's name, where to pee and a crate that feels safe.
 
 ## How every session works
 
@@ -32,13 +32,13 @@ The first week home is less about tricks and more about routine. A puppy who kno
 
 Say the puppy's name once in a happy voice. The second they look at you, say "yes" and give a treat. Repeat ten times. Then try it when they are looking away. By day three, most puppies snap their head round to their name.
 
-Never use the name to scold. It should always mean good things.
+Never use the name to scold.
 
 ![A puppy stepping into an open crate](../../assets/posts/puppy-training-techniques/a.jpg)
 
 ## 2. Crate
 
-The crate should feel like a den, not a jail.
+Make the crate a place the puppy chooses to nap in.
 
 1. Leave the door open and toss treats inside. Let the puppy wander in and out.
 2. Feed meals in the crate.
@@ -78,5 +78,5 @@ Touch an ear, give a treat. Touch a paw, give a treat. Lift a lip, give a treat.
 
 ## The rule that matters most
 
-Everyone in the house uses the same words and the same rules. A puppy allowed on the sofa by one person and scolded by another learns nothing except confusion.
+Everyone in the house uses the same words and the same rules. A puppy allowed on the sofa by one person and scolded by another can't work out the rule.
 

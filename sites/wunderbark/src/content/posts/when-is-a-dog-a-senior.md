@@ -6,7 +6,7 @@ calendarDate: 2026-12-09
 category: health
 keyword: when is a dog considered a senior
 kicker: "Senior years"
-dek: "Size changes the answer by years. Here is a chart, the early signs, and the small changes that keep an older dog comfortable."
+dek: "A giant breed can be a senior at 5, a small dog not until 10. A chart by size, the early signs, and what to change at home."
 quickAnswer: "Most dogs count as seniors in the last quarter of their expected life span. In practice that is around 10 to 12 years for small dogs, 8 to 10 for medium dogs, 6 to 8 for large dogs and 5 to 6 for giant breeds. Twice-yearly vet visits, a lean body weight, daily gentle exercise and grippy floors make the biggest difference."
 health: true
 roots: true
@@ -28,7 +28,7 @@ topPick:
     - "Ask your vet first if your dog takes medication"
 ---
 
-There is no single birthday when a dog becomes a senior. Size is the biggest factor: big dogs age faster than small ones. The [American Animal Hospital Association](https://www.aaha.org/resources/2019-aaha-canine-life-stage-guidelines/) describes the senior stage as the last 25% of a dog's estimated life span, which is why a Great Dane and a Chihuahua reach it years apart.
+When a dog is considered a senior depends mostly on size, because big dogs age faster than small ones. The [American Animal Hospital Association](https://www.aaha.org/resources/2019-aaha-canine-life-stage-guidelines/) describes the senior stage as the last 25% of a dog's estimated life span, which is why a Great Dane and a Chihuahua reach it years apart.
 
 ![Three dogs of different sizes on a lawn](../../assets/posts/when-is-a-dog-a-senior/a.jpg)
 

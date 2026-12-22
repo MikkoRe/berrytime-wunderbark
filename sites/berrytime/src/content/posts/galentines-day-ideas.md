@@ -13,9 +13,9 @@ faqs:
   - q: "When is Galentine's Day?"
     a: "February 13, the day before Valentine's Day. In 2027 it falls on a Saturday, which makes a late brunch or an evening at home easy to schedule."
   - q: "Is Galentine's Day only for single women?"
-    a: "No. It celebrates friendship, so anyone with friends is invited, whatever their relationship status. Plenty of groups include partners, roommates or friends of any gender. The point is the people, not the label."
+    a: "No. It celebrates friendship, so anyone with friends is invited, whatever their relationship status. Plenty of groups include partners, roommates or friends of any gender."
   - q: "What is a thoughtful Galentine's Day gift?"
-    a: "Something small she will use: a candle, a nice lip balm, a bag of good coffee, a printed photo of the two of you. Keep it under the price of the brunch so nobody feels awkward. A handwritten note beats anything you can buy."
+    a: "Something small she will use: a candle, a nice lip balm, a bag of good coffee, a printed photo of the two of you. Keep it under the price of the brunch so nobody feels awkward. Add a handwritten note."
   - q: "What are easy DIY Galentine's Day ideas?"
     a: "Set out supplies for valentine cards or friendship bracelets, and let everyone make one for each person there. Bake one tray of something pink. Print a few photos from the past year and hang them on string with clothespins. None of it takes more than an afternoon to set up."
 ---
@@ -51,7 +51,7 @@ Trade-off: brunch eats the best part of a Saturday. If your friends have kids or
 
 ### 2. A potluck pink dinner
 
-Give the dinner one rule: everyone brings a dish that is a little bit pink. Beet salad, salmon, strawberry anything, a rosé or a hibiscus iced tea. The rule turns a normal potluck into a theme without anyone buying decorations, and it makes the table look planned.
+Give the dinner one rule: everyone brings a dish that is a little bit pink. Beet salad, salmon, strawberry anything, a rosé or a hibiscus iced tea. You get a theme without anyone buying decorations.
 
 Trade-off: potlucks need a nudge to avoid five desserts. Ask people to reply with what they are bringing.
 
@@ -69,7 +69,7 @@ Trade-off: it is quiet. If your group wants to talk more than watch, put on some
 
 Cover a table with paper, put out cardstock, scissors, glue, stickers and a [bead and string kit](/go/amazon-bracelet-kit), and ask everyone to make one valentine or bracelet for each person there. It gives quieter friends something to do with their hands while they talk.
 
-Trade-off: glitter lives forever in rugs. Skip it.
+Trade-off: the cleanup. Skip the glitter, which never leaves a rug.
 
 ![Friends' hands making valentine cards and beaded bracelets at a coffee table with tea and candy hearts](../../assets/posts/galentines-day-ideas/a.jpg)
 
@@ -81,19 +81,19 @@ Trade-off: it works best with similar sizes or tastes. Books and accessories are
 
 ### 6. An at-home spa night
 
-Sheet masks, a foot soak in a big bowl, a good hand cream, a fresh towel for each person and a playlist that is quieter than your usual one. Keep it to four or five people so it feels relaxed, not like a salon queue. If you want an upgrade, our [bath towel guide](/best-bath-towels/) has plush picks that feel like a hotel.
+Sheet masks, a foot soak in a big bowl, a good hand cream, a fresh towel for each person and a playlist that is quieter than your usual one. Keep it to four or five people so nobody queues for the foot bath. Our [bath towel guide](/best-bath-towels/) has plush picks if yours are past it.
 
 Trade-off: it takes a few extra minutes of prep to set up stations. Ask each friend to bring one product to share.
 
 ### 7. A mocktail or wine tasting
 
-Pick a theme (three rosés, three spritzes, three zero-proof drinks), pour small glasses and let everyone vote. A tasting gives the night a shape without a schedule. If part of the group isn't drinking, our [mocktail recipes](/dry-january-mocktails/) work as the whole menu, not a side option.
+Pick a theme (three rosés, three spritzes, three zero-proof drinks), pour small glasses and let everyone vote. If part of the group isn't drinking, serve our [mocktail recipes](/dry-january-mocktails/) to everyone.
 
 Trade-off: it costs more than the other home ideas. Split the bottles, or ask each friend to bring one.
 
 ### 8. An instant photo booth
 
-Hang a sheet or a roll of kraft paper on a wall, add string lights, and leave an [Instax Mini 12](/go/amazon-instax-mini-12) and a stack of film nearby. Everyone takes home a print, and you keep one for the fridge. It is an add-on to any of the other plans, and it does the job of a party favor.
+Hang a sheet or a roll of kraft paper on a wall, add string lights, and leave an [Instax Mini 12](/go/amazon-instax-mini-12) and a stack of film nearby. Everyone takes home a print, and you keep one for the fridge. It works with any of the other plans and saves you buying party favors.
 
 Trade-off: instant film adds up fast. Set a two-shots-each rule.
 
@@ -101,7 +101,7 @@ Trade-off: instant film adds up fast. Set a two-shots-each rule.
 
 ### 9. A pottery, flower or cooking class
 
-A class is a plan someone else has already made. Local pottery studios, florists and cooking schools often run small-group sessions in February, and the Saturday slots fill first, so book two to three weeks ahead. You leave with a mug, a bouquet or a recipe you can repeat at home.
+Let someone else run the evening. Local pottery studios, florists and cooking schools often run small-group sessions in February, and the Saturday slots fill first, so book two to three weeks ahead. You leave with a mug, a bouquet or a recipe you can repeat at home.
 
 Trade-off: it is the priciest idea here. Check the class price before you send the link.
 
@@ -131,7 +131,7 @@ Keep gifts small and matched, so no one feels outspent. A few that land well:
 - **An instant photo** of the two of you, slipped into a card.
 - **A good lip balm or hand cream**, the small luxury that lives in a coat pocket.
 - **A bag of local coffee or loose tea**, bought from a shop she has never tried.
-- **A handwritten note** about one specific thing you love about her. It costs nothing and usually ends up on a fridge.
+- **A handwritten note** about one specific thing you love about her. It costs nothing.
 
 If you are also shopping for a partner, our [Valentine's gifts for her](/valentines-gifts-for-her/) and [Valentine's gifts for him](/valentines-gifts-for-him/) guides cover the bigger-ticket side.
 
@@ -141,4 +141,4 @@ If you are also shopping for a partner, our [Valentine's gifts for her](/valenti
 2. **One week out:** ask for RSVPs and what people are bringing. Post any mailed cards.
 3. **Three days out:** shop for anything that keeps: drinks, craft supplies, film, candles.
 4. **The day before:** buy bread, berries and flowers. Clean the bathroom and clear one table.
-5. **On the day:** set out cups and plates an hour early, light a candle, start the playlist. Then stop planning and enjoy it.
+5. **On the day:** set out cups and plates an hour early, light a candle, start the playlist.

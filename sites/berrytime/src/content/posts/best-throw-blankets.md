@@ -28,9 +28,9 @@ faqs:
     a: "Usually, by hand. Use cold water and a mild soap, rinse without rubbing, and dry it flat away from direct sun. Dry cleaning is the other option. Check the label first."
 ---
 
-The best throw blankets feel good enough to fight over and wash without drama. For most sofas, that is the [Cozy Earth Snuggle Cuddle Blanket](/go/cozy-earth-snuggle-cuddle): silky faux fur, but light enough to use in June. If you want a throw that looks like a sweater, get [Quince's Cotton Fisherman Throw](/go/quince-fisherman-throw). If yours will be washed every week, get the [ChappyWrap Harborview Herringbone](/go/chappywrap-harborview).
+The best throw blankets feel good enough to fight over and still go in the wash. For most sofas, get the [Cozy Earth Snuggle Cuddle Blanket](/go/cozy-earth-snuggle-cuddle): silky faux fur, but light enough to use in June. If you want a throw that looks like a sweater, get [Quince's Cotton Fisherman Throw](/go/quince-fisherman-throw). If yours will be washed every week, get the [ChappyWrap Harborview Herringbone](/go/chappywrap-harborview).
 
-Our picks lean on testing by [Apartment Therapy](https://www.apartmenttherapy.com/best-throw-blankets-2-37703797), whose writer lived with 11 throws over four months, and [Taste of Home](https://www.tasteofhome.com/collection/best-blankets/), whose testers report back after months of washing. Sizes and care rules come from the brands and those two guides, checked in December 2026. Throws go on sale often, so we link to the current listing instead of quoting prices.
+We drew on testing by [Apartment Therapy](https://www.apartmenttherapy.com/best-throw-blankets-2-37703797), whose writer lived with 11 throws over four months, and [Taste of Home](https://www.tasteofhome.com/collection/best-blankets/), whose testers report back after months of washing. Sizes and care rules come from the brands and those two guides, checked in December 2026. Throws go on sale often, so look at the current price before you decide.
 
 ## The best throw blankets at a glance
 
@@ -57,9 +57,9 @@ Trade-off: it can't go in a warm dryer. Cozy Earth says to wash it cold on its o
 
 The [Cotton Fisherman Throw](/go/quince-fisherman-throw) is 100% cotton in a ribbed fisherman knit, 50 x 60 inches. It was Apartment Therapy's budget pick and Taste of Home's best throw. Both testers compared it to a favorite chunky sweater. Taste of Home's still had no pilling after nine months, with a puppy in the house.
 
-This is the one to drape over a plain sofa, because the texture does the decorating.
+Drape it over a plain sofa, where the ribbing shows.
 
-Trade-off: the label says dry clean only. Taste of Home's tester washed hers monthly on a cold, gentle cycle and it held up, but that is your risk to take.
+Trade-off: the label says dry clean only. Taste of Home's tester washed hers monthly on a cold, gentle cycle anyway, and it held up.
 
 ## 3. ChappyWrap Harborview Herringbone: best for heavy use
 
@@ -83,7 +83,7 @@ Quince's [Mongolian Cashmere Throw](/go/quince-cashmere-throw) is 100% cashmere 
 
 Buy it for a reading chair, or for someone who is always cold and hates heavy blankets.
 
-Trade-off: the care. Hand wash it cold and dry it flat, or pay for dry cleaning. Keep it away from claws and hot chocolate.
+Trade-off: you have to hand wash it cold and dry it flat, or pay for dry cleaning. Keep it away from claws and hot chocolate.
 
 ## 6. Better Homes & Gardens Fleece: best cheap throw
 
@@ -107,4 +107,4 @@ Trade-off: it is light. If you like some weight on your lap, it will feel thin, 
 
 Fold it in thirds lengthwise and hang it over one arm for a tidy look. Or hold it by the middle, let it fall, and lay it across a corner. One throw per sofa is plenty, two if the colors are far apart, like cream and cobalt.
 
-Then use it. Light one of our [best candles](/best-candles/), put the phone in another room, and you have most of what [hygge](/hygge-meaning/) means.
+For the rest of the evening, light one of our [best candles](/best-candles/) and borrow an idea from our guide to [hygge](/hygge-meaning/).

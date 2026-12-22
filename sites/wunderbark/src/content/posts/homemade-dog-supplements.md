@@ -22,7 +22,7 @@ faqs:
 
 Homemade dog supplements come in two very different kinds. Food toppers from your kitchen, like pumpkin or plain yogurt, are low risk in small amounts. Homemade vitamin and mineral mixes are high risk, because getting the balance wrong can cause real harm. Top up a complete food with simple foods if you like, but never improvise the vitamins and minerals.
 
-If your dog eats a commercial food labeled complete and balanced, it already gets the vitamins and minerals it needs. Anything you add is extra, and extras have a budget.
+If your dog eats a commercial food labeled complete and balanced, it already gets the vitamins and minerals it needs. Anything you add on top is extra calories.
 
 ## The 10% budget for homemade toppers
 
@@ -63,7 +63,7 @@ If you want omega-3s for skin, coat or joints, a measured fish oil is easier to 
 
 ## If you cook your dog's whole diet
 
-This is where homemade supplements stop being optional. Meat, rice and vegetables alone do not make a complete diet, and adding a bit of everything does not fix it.
+A home-cooked diet needs added vitamins and minerals. Meat, rice and vegetables alone do not make a complete diet, and adding a bit of everything does not fix it.
 
 In a [UC Davis study of 200 home-cooked dog food recipes](https://www.ucdavis.edu/news/homemade-dog-food-recipes-can-be-risky-business-study-finds), 95% fell short on at least one essential nutrient, and more than 83% had several gaps. The most common shortfalls were choline, vitamin D, zinc and vitamin E. Even recipes from books by veterinarians often missed.
 
@@ -72,7 +72,7 @@ Two ways to get it right:
 1. **A board-certified veterinary nutritionist.** They write a recipe for your dog and specify the exact supplement mix. The [American College of Veterinary Nutrition](https://acvn.org/) lists its members.
 2. **A recipe tool built by veterinary nutritionists.** [Balance IT](/go/balance-it) creates home-cooked recipes and pairs them with a vitamin and mineral powder made to complete them, with consults available from board-certified veterinary nutritionists.
 
-If your dog has a sensitive stomach and that is why you want to cook, start with our guide to the [best dog food for sensitive stomach](/best-dog-food-for-sensitive-stomach/) first. A complete food that agrees with your dog is less work and less risk.
+If your dog has a sensitive stomach and that is why you want to cook, start with our guide to the [best dog food for sensitive stomach](/best-dog-food-for-sensitive-stomach/) first. Switching to a complete food that agrees with your dog is less work.
 
 ![An older dog with a gray muzzle eating from a bowl on a kitchen floor](../../assets/posts/homemade-dog-supplements/b.jpg)
 

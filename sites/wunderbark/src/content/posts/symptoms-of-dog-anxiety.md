@@ -26,7 +26,7 @@ Use the list to spot patterns; only a vet can diagnose. For causes and the longe
 
 ## The checklist: symptoms of dog anxiety
 
-Tick what you see, and note when it happens. The pattern matters more than any single sign.
+Tick what you see, and note when it happens. One sign alone means little.
 
 | Where to look | Signs | Notes |
 |---|---|---|
@@ -64,7 +64,7 @@ Clues that point to separation anxiety rather than boredom:
 - It starts within minutes of you leaving.
 - Accidents happen only when the dog is alone, even right after a walk.
 
-A [pet camera](/go/amazon-pet-camera) or an old phone propped on a shelf is the easiest way to see what really happens while you are out.
+A [pet camera](/go/amazon-pet-camera) or an old phone propped on a shelf will show you what happens while you are out.
 
 ## Severe signs: when it is more than a bad day
 
