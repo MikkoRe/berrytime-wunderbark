@@ -92,6 +92,6 @@ Useful during a stomach upset, a diet change or a course of antibiotics. [Purina
 
 ## Before you start
 
-Talk to your vet if your dog takes any medication, has kidney or liver disease, or is due for surgery. Bring the labels with you.
+Talk to your vet if your dog takes any medication, has kidney or liver disease, or is due for surgery. Bring the labels with you. For a high liver value in particular, read our guide to [liver supplements for dogs](/liver-supplements-for-dogs/) first.
 
 Not sure if your dog counts as a senior yet? See [when a dog is considered a senior](/when-is-a-dog-a-senior/).

@@ -42,7 +42,7 @@ A weighted blanket is the most-requested winter comfort buy we see, and for good
 
 ## Knit or bead-filled?
 
-**Knit blankets** (Bearaby, Silk & Snow) get their weight from thick, dense yarn. Air moves through the gaps, so they sleep cooler and they look like a throw, not a medical device. The downside for dog owners: claws catch in big loops. If your dog digs at the sofa before lying down, choose a tighter knit or a bead-filled blanket with a cover.
+**Knit blankets** (Bearaby, Silk & Snow) get their weight from thick, dense yarn. Air moves through the gaps, so they sleep cooler and they look like a [regular throw](/best-throw-blankets/), not a medical device. The downside for dog owners: claws catch in big loops. If your dog digs at the sofa before lying down, choose a tighter knit or a bead-filled blanket with a cover.
 
 **Bead-filled blankets** (Gravity, Luxome, YnM) use small glass beads sewn into a grid of pockets. The weight is more even and they cost less per pound. Most come with a removable duvet-style cover, which is the part that gets dirty. The insert is heavy and awkward to wash, so the cover is what makes or breaks one.
 

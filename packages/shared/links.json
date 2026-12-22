@@ -731,6 +731,39 @@
     },
     "balance-it": {
       "url": "https://balance.it/"
+    },
+    "cozy-earth-snuggle-cuddle": {
+      "url": "https://cozyearth.com/products/snuggle-cuddle-blanket"
+    },
+    "quince-fisherman-throw": {
+      "program": "quince",
+      "url": "https://www.quince.com/home/cotton-knit-throw"
+    },
+    "quince-cashmere-throw": {
+      "program": "quince",
+      "url": "https://www.quince.com/home/cashmere-throw"
+    },
+    "chappywrap-harborview": {
+      "url": "https://chappywrap.com/products/harborview-herringbone-navy-blanket"
+    },
+    "barefoot-dreams-cozychic": {
+      "url": "https://www.barefootdreams.com/products/copy-of-cozychic-throw-all-colors"
+    },
+    "bhg-fleece-throw": {
+      "url": "https://www.walmart.com/search?q=better+homes+gardens+fleece+throw"
+    },
+    "denamarin": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/nutramax-denamarin-s/dp/647302"
+    },
+    "vetriscience-same-liver": {
+      "url": "https://vetriscience.com/products/same-liver-health-for-dogs"
+    },
+    "vetriscience-liver-health": {
+      "url": "https://vetriscience.com/products/liver-health-for-dogs"
+    },
+    "zesty-paws-liver-bites": {
+      "url": "https://zestypaws.com/products/liver-support-supplement-for-dogs-for-dog-liver-function-detox"
     }
   }
 }
