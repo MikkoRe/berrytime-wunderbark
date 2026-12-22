@@ -6,7 +6,7 @@ calendarDate: 2027-01-20
 category: food
 keyword: best dog food for french bulldogs
 kicker: "Frenchies"
-dek: "A flat face, a small frame and a talent for gaining weight. Here is what a Frenchie actually needs from the bowl."
+dek: "Kibble a flat face can pick up, calories that won't pile on weight, and portions worked out for a 22 lb Frenchie."
 quickAnswer: "The best dog food for French Bulldogs is a complete and balanced food with moderate calories, a kibble a flat-faced dog can pick up, and a recipe that suits sensitive skin or stomachs. Royal Canin French Bulldog Adult is the breed-specific pick at 331 kcal per cup. If your Frenchie itches or has loose stools, Purina Pro Plan Sensitive Skin & Stomach Salmon & Rice is the widely stocked alternative. Whatever you choose, weigh portions: extra weight makes breathing harder for this breed."
 topPick:
   name: "Royal Canin French Bulldog Adult"
@@ -31,7 +31,7 @@ faqs:
     a: "Both can be complete and balanced. Dry food is easier to measure and cheaper per calorie. Wet food can tempt a picky Frenchie and adds water. If you mix the two, count the calories from both so portions don't creep up."
 ---
 
-The best dog food for French Bulldogs is a complete and balanced formula with moderate calories, a kibble shape a flat-faced dog can grab, and a recipe that is gentle on skin and digestion. Frenchies are small, fairly laid back and prone to itchy skin and tummy trouble, so the best bag is the one that keeps them lean and comfortable. For most purebred adults, that means Royal Canin French Bulldog Adult or a sensitive skin and stomach formula, fed by weight.
+The best dog food for French Bulldogs is a complete and balanced formula with moderate calories, a kibble shape a flat-faced dog can grab, and a recipe that is gentle on skin and digestion. Frenchies are small, fairly laid back and prone to itchy skin and tummy trouble, so look for a food that keeps them lean. For most purebred adults, that means Royal Canin French Bulldog Adult or a sensitive skin and stomach formula, fed by weight.
 
 ## Best dog food for French Bulldogs, at a glance
 
@@ -43,7 +43,7 @@ The best dog food for French Bulldogs is a complete and balanced formula with mo
 | [Royal Canin French Bulldog Puppy](/go/chewy-royal-canin-french-bulldog-puppy) | 373 kcal | 28% / 18% | Puppies, 8 weeks to 12 months |
 | [Ollie](/go/ollie) | Portioned per dog | Varies by recipe | Picky eaters, fresh-food fans |
 
-Calories and guaranteed analysis come from each brand's product page or label, checked December 2026. Prices change often, so we link to the current listing instead of quoting one.
+Calories and guaranteed analysis come from each brand's product page or label, checked December 2026. For prices, check the listing.
 
 ## What French Bulldogs need from their food
 
@@ -51,7 +51,7 @@ The AKC breed standard caps an adult French Bulldog at [28 pounds](https://www.a
 
 **A short, flat jaw.** Frenchies are brachycephalic, the term for flat-faced breeds. [PetMD notes](https://www.petmd.com/dog/general-health/french-bulldog-health-issues) that the shape comes with narrow nostrils and a small windpipe. It also makes it harder to scoop up small, round kibble, which is why Royal Canin designs a breed-specific piece.
 
-**Breathing that suffers with extra weight.** A [2017 University of Cambridge study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181928) of 604 pugs, French Bulldogs and Bulldogs found that thicker necks raised the odds of brachycephalic obstructive airway syndrome (BOAS) in Frenchies, and the authors describe obesity as a robust risk factor for BOAS. Keeping a Frenchie lean is one of the few things an owner fully controls.
+**Breathing that suffers with extra weight.** A [2017 University of Cambridge study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181928) of 604 pugs, French Bulldogs and Bulldogs found that thicker necks raised the odds of brachycephalic obstructive airway syndrome (BOAS) in Frenchies, and the authors describe obesity as a robust risk factor for BOAS. Portion size is in your hands, so start there.
 
 **Sensitive skin.** PetMD lists sensitive skin and a genetic predisposition to allergies among the breed's most common problems. Most itchy dogs react to things in the environment rather than food, but a fish-based food with omega-3s is a sensible base for an itchy Frenchie.
 
@@ -87,11 +87,11 @@ Trade-off: it is only for puppies. Switch to an adult food around the first birt
 
 Fresh food is a good match for a small dog: a Frenchie eats little enough that the daily cost stays manageable, and pre-portioned packs remove the guesswork that leads to weight gain. [Ollie](/go/ollie) and similar services size each pack to your dog's calorie needs. Our [fresh dog food delivery comparison](/fresh-dog-food-delivery/) covers how the main services differ and what drives the price.
 
-Trade-off: it costs more per calorie than kibble and needs freezer space. Using it as a topper on one of the foods above is a common middle ground; just reduce the kibble to match.
+Trade-off: it costs more per calorie than kibble and needs freezer space. You can also use it as a topper on one of the foods above and reduce the kibble to match.
 
 ## How much to feed a French Bulldog
 
-Frenchies are easy to overfeed because a few extra bites matter in a small body. Start with the math, then adjust by eye.
+Frenchies are easy to overfeed. Start with the math, then adjust by eye.
 
 ![A person weighing kibble on a kitchen scale while a fit cream French Bulldog watches](../../assets/posts/best-dog-food-for-french-bulldogs/b.jpg)
 
@@ -110,7 +110,7 @@ Frenchies are easy to overfeed because a few extra bites matter in a small body.
 - **Split the day's food into two or three meals.** Smaller meals are easier on a small stomach.
 - **Feed calmly after walks.** Wait until breathing has settled after exercise or a warm day before putting the bowl down.
 
-If your Frenchie scratches year-round, read our guide to the [best dog food for skin allergies](/best-dog-food-for-skin-allergies/) before you switch: a true food allergy needs a vet-guided elimination trial, not a new bag from the store.
+If your Frenchie scratches year-round, read our guide to the [best dog food for skin allergies](/best-dog-food-for-skin-allergies/) before you switch. A true food allergy needs a vet-guided elimination trial.
 
 ## See a vet if
 

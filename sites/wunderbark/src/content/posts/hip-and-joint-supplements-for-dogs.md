@@ -6,7 +6,7 @@ calendarDate: 2027-01-04
 category: health
 keyword: hip and joint supplements for dogs
 kicker: "Stiff hips"
-dek: "What the evidence says about each type of joint supplement, which products are worth a look, and why a lean dog beats any chew."
+dek: "What the evidence says about each type of joint supplement, which products are worth a look, and why weight loss comes first for a heavy dog."
 quickAnswer: "The hip and joint supplements for dogs with the best evidence are omega-3 fish oil, glucosamine and chondroitin blends such as Dasuquin, and green-lipped mussel. A daily chew that supports joints alongside other aging needs is an easy add-on. Choose products with an NASC seal and dose by your dog's weight, and see your vet first if your dog is limping: supplements support joints, they don't replace pain treatment."
 health: true
 roots: true
@@ -34,7 +34,7 @@ topPick:
 
 The hip and joint supplements for dogs worth your money are the ones with research behind them: omega-3 fish oil first, then a glucosamine and chondroitin blend, then green-lipped mussel. A daily chew that supports joints together with immune health and digestion is a practical extra for middle-aged and older dogs. None of them replaces a vet visit if your dog is limping, and none works as well as keeping your dog lean.
 
-Cornell's College of Veterinary Medicine has a clear summary of the research on [joint supplements for dogs](https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/how-joint-supplements-can-help-orthopedic-conditions). We lean on it throughout.
+Most of the evidence below comes from Cornell's College of Veterinary Medicine and its summary of the research on [joint supplements for dogs](https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/how-joint-supplements-can-help-orthopedic-conditions).
 
 ## Hip and joint supplements for dogs, at a glance
 
@@ -63,7 +63,7 @@ Joint stiffness rarely arrives alone. By the time a dog slows down on the stairs
 
 Fish oil is the joint supplement with the most support in the research, according to Cornell's sports medicine team, and its dosing is well studied. Cornell also notes it may help lower the dose of anti-inflammatory drugs a dog needs.
 
-Give it as its own product. Cornell points out that soft chews usually hold very little omega-3, because the oil breaks the chew down. Dose by EPA and DHA per pound, not by the volume of oil: our [fish oil guide](/fish-oil-for-dogs/) has a chart by weight.
+Give it as its own product. Cornell points out that soft chews usually hold very little omega-3, because the oil breaks the chew down. Dose by EPA and DHA per pound: our [fish oil guide](/fish-oil-for-dogs/) has a chart by weight.
 
 [Nordic Naturals Omega-3 Pet](/go/amazon-nordic-naturals-pet) and [Grizzly Salmon Plus](/go/chewy-grizzly-salmon) are easy to dose.
 
@@ -90,7 +90,6 @@ Extract of New Zealand green-lipped mussel (listed as *Perna canaliculus*) works
 
 ## Hip dysplasia vs arthritis: why it matters
 
-People use the terms interchangeably, but they are different problems.
 
 - **Arthritis** is gradual wear of the cartilage at the ends of bones. Supplements have the most to offer here, ideally started early.
 - **Hip dysplasia** is an inherited loose hip joint that wears down over time. Cornell notes studies are split on whether supplements help, and treatment centers on weight control, exercise, physical therapy, medication and sometimes surgery.
@@ -114,7 +113,7 @@ More home changes for aging dogs are in [when is a dog a senior](/when-is-a-dog-
 - **Check amounts per serving.** Skip "proprietary blends" that hide how much of each ingredient you're getting.
 - **Never use human products blind.** Some contain xylitol, which is toxic to dogs.
 - **Store them out of reach.** Chews taste good, and a dog that eats a whole tub can overdose.
-- **Give it time.** Judge a joint supplement over several weeks, not days, and ask your vet to recheck your dog's movement.
+- **Give it time.** Judge a joint supplement over several weeks, and ask your vet to recheck your dog's movement.
 
 ## See a vet if
 

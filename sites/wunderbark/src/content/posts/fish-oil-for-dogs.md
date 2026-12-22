@@ -6,7 +6,7 @@ calendarDate: 2026-12-16
 category: food
 keyword: fish oil for dogs
 kicker: "Omega-3"
-dek: "What it helps, how much to give by weight, and how to read a label so you pay for EPA and DHA, not filler oil."
+dek: "What it helps, how much to give by weight, and how to read a label so you know how much EPA and DHA you are paying for."
 quickAnswer: "Fish oil gives dogs EPA and DHA, omega-3 fats that support skin, coat, joints and a normal inflammatory response. A common general-support amount is about 50 to 75 mg of combined EPA and DHA per kilogram of body weight per day, roughly 20 to 35 mg per pound. Start lower, add it with food, and ask your vet before giving higher amounts or if your dog takes blood thinners."
 health: true
 faqs:
@@ -18,7 +18,7 @@ faqs:
     a: "The common ones are fishy breath, loose stool and an upset stomach, usually from starting too high. Very high doses can affect blood clotting and add a lot of calories. Start low and build up over a week or two."
 ---
 
-Fish oil is one of the few supplements most vets are comfortable recommending for healthy dogs. The value is in two omega-3 fats, EPA and DHA. Everything about choosing and dosing fish oil comes back to how much of those two you are actually giving.
+Fish oil is one of the few supplements most vets are comfortable recommending for healthy dogs. The value of fish oil for dogs is in two omega-3 fats, EPA and DHA, so choose and dose it by how much of those two you are giving.
 
 ## What fish oil does
 

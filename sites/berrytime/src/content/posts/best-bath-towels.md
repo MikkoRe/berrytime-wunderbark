@@ -6,7 +6,7 @@ calendarDate: 2027-01-26
 category: home
 keyword: best bath towels
 kicker: "Bathroom"
-dek: "Six bath towels sorted by feel, from bathrobe-heavy to light and fast-drying, and the one number on the label worth reading."
+dek: "Six bath towels sorted by feel, from bathrobe-heavy to light and fast-drying, with the GSM of each one and what it does to drying time."
 topPick:
   name: "Brooklinen Super-Plush Turkish Cotton Bath Towels"
   link: brooklinen-super-plush-towels
@@ -29,7 +29,7 @@ faqs:
 
 The best bath towels for most people are [Brooklinen's Super-Plush Turkish Cotton Bath Towels](/go/brooklinen-super-plush-towels): thick enough to feel like a hotel, and recently reworked to dry faster. If you want something lighter, [Brooklinen's waffle towel](/go/brooklinen-waffle-towels) dries in a damp bathroom, and [Target's Threshold Spa Plush](/go/target-threshold-spa-plush) gets you a plump towel for very little money.
 
-We ranked these by feel, because that is what you notice at 7 a.m. with wet hair. Our picks lean on testing by [Architectural Digest](https://www.architecturaldigest.com/story/best-bath-towels-reviewed), [Apartment Therapy](https://www.apartmenttherapy.com/best-bath-towels-guide-37696488), [Forbes Vetted](https://www.forbes.com/sites/forbes-personal-shopper/article/best-bath-towel/), [Consumer Reports](https://www.consumerreports.org/home-garden/best-bath-towels-a6957471138/) and [Wirecutter](https://www.nytimes.com/wirecutter/reviews/best-bath-towel/), plus each brand's own specs. Towels go on sale constantly, so we link to the current listing instead of quoting prices.
+The order is by feel, the thing you notice at 7 a.m. with wet hair. It draws on testing by [Architectural Digest](https://www.architecturaldigest.com/story/best-bath-towels-reviewed), [Apartment Therapy](https://www.apartmenttherapy.com/best-bath-towels-guide-37696488), [Forbes Vetted](https://www.forbes.com/sites/forbes-personal-shopper/article/best-bath-towel/), [Consumer Reports](https://www.consumerreports.org/home-garden/best-bath-towels-a6957471138/) and [Wirecutter](https://www.nytimes.com/wirecutter/reviews/best-bath-towel/), plus each brand's own specs. Towels go on sale constantly, so check the listing for today's price.
 
 ## The best bath towels at a glance
 
@@ -47,10 +47,10 @@ We ranked these by feel, because that is what you notice at 7 a.m. with wet hair
 GSM means grams per square meter: how much cotton is packed into the towel. Matouk's [towel terminology guide](https://www.matouk.com/blogs/journal/a-guide-to-towel-terminology) puts its own range at 550 to 700, which is a fair map of the good middle.
 
 - **Under 400 GSM:** light, thin, quick to dry. Think waffle and Turkish peshtemal styles.
-- **500 to 700 GSM:** the sweet spot. Soft, absorbent, dries overnight on a rail.
+- **500 to 700 GSM:** soft and absorbent, and dries overnight on a rail.
 - **Over 700 GSM:** heavy and plush, the hotel wrap. Slower to dry.
 
-Heavier isn't automatically better. Consumer Reports found Brooklinen's Super-Plush very soft but slow to dry, and Boll & Branch's Plush among the slowest to dry in its tests. If your bathroom has no window, that matters more than softness.
+Heavier isn't automatically better. Consumer Reports found Brooklinen's Super-Plush very soft but slow to dry, and Boll & Branch's Plush among the slowest to dry in its tests. In a bathroom with no window, pick the faster-drying towel.
 
 ![Close-up of a hand pressing into a thick cream bath towel beside a lighter yellow waffle towel](../../assets/posts/best-bath-towels/a.jpg)
 
@@ -76,7 +76,7 @@ Apartment Therapy's top pick overall, the [Boll & Branch Plush Bath Towel](/go/b
 
 It suits a wedding registry, a housewarming, or anyone who cares that the cotton is organic.
 
-Trade-off: Consumer Reports called it the priciest towel in its tests and among the slowest to dry. You are paying for feel and fiber, not speed.
+Trade-off: Consumer Reports called it the priciest towel in its tests and among the slowest to dry.
 
 ## 4. Matouk Milagro: soft without the bulk
 
@@ -113,6 +113,6 @@ Trade-off: it doesn't give you the thick, wrapped feel. If that is the point of 
 
 ![Folded bath towels in white, cobalt and yellow on a washing machine in a sunny laundry nook](../../assets/posts/best-bath-towels/b.jpg)
 
-Follow each brand's care label. Hang towels open on a rail instead of bunched on a hook, so they dry fully between showers. Keep one old towel by the door for muddy paws and rainy-day dog walks, so the good ones stay good.
+Follow each brand's care label. Hang towels open on a rail instead of bunched on a hook, so they dry fully between showers. Keep one old towel by the door for muddy paws and rainy-day dog walks.
 
-A fresh set of towels is also the easiest win in a [Sunday reset](/sunday-reset/). If you are upgrading the bedroom too, our [best linen sheets](/best-linen-sheets/) ranking uses the same feel-first approach, and a stack of thick towels is about as [hygge](/hygge-meaning/) as a bathroom gets.
+Swapping in fresh towels takes two minutes of a [Sunday reset](/sunday-reset/). If you are upgrading the bedroom too, our [best linen sheets](/best-linen-sheets/) are also ranked by feel, and our guide to [hygge](/hygge-meaning/) covers the candles and low light.

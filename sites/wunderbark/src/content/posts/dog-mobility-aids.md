@@ -33,7 +33,7 @@ faqs:
 
 The dog mobility aids that help an older dog most are the simple ones: rugs or runners on slippery floors, a support harness with handles, and a ramp or steps for the bed, sofa and car. Add toe grips, a raised food bowl and a firm bed as needed. Wheelchairs and braces help some dogs walk again, but a vet or rehab vet should pick and fit them.
 
-We built this list from two sources worth reading in full: the AKC's guide to [mobility devices for dogs](https://www.akc.org/expert-advice/health/mobility-devices-for-dogs/), which draws on a certified canine rehabilitation vet, and [Canine Arthritis Resources and Education](https://caninearthritis.org/article/assistive-devices/) (CARE), a nonprofit focused on dogs with arthritis. If your dog has slowed down suddenly, start with a vet visit: our guide on [how to tell if your dog is in pain](/how-to-tell-if-dog-is-in-pain/) covers the signs.
+We built this list from two sources: the AKC's guide to [mobility devices for dogs](https://www.akc.org/expert-advice/health/mobility-devices-for-dogs/), which draws on a certified canine rehabilitation vet, and [Canine Arthritis Resources and Education](https://caninearthritis.org/article/assistive-devices/) (CARE), a nonprofit focused on dogs with arthritis. If your dog has slowed down suddenly, start with a vet visit: our guide on [how to tell if your dog is in pain](/how-to-tell-if-dog-is-in-pain/) covers the signs.
 
 ## Dog mobility aids at a glance
 
@@ -51,7 +51,7 @@ We built this list from two sources worth reading in full: the AKC's guide to [m
 
 ## 1. Rugs and runners: the fix that helps most
 
-CARE says laying down rugs, runners and non-slip flooring "might be one of the most effective things you can do" for a dog with arthritis. Dogs with stiff joints struggle to stand up on hardwood or tile, and a slip can turn a stiff day into an injury.
+CARE says laying down rugs, runners and non-slip flooring "might be one of the most effective things you can do" for a dog with arthritis. Dogs with stiff joints struggle to stand up on hardwood or tile, and a slip can injure them.
 
 Cover the routes your dog uses every day: bed to water bowl, sofa to back door, the spot where it gets up in the morning. CARE likes carpet or rugs on a non-slip pad, yoga mats or gym floor tiles. A [washable runner](/go/amazon-rug-runner) suits a hallway, and an [extra-thick yoga mat](/go/amazon-yoga-mat) works as a landing pad by the bed.
 
@@ -68,7 +68,7 @@ CARE calls the [Help 'Em Up Harness](/go/help-em-up-harness) "the best tool out 
 
 ## 3. A sling: short-term help with the back end
 
-A sling goes under the belly so you can steady the back end. CARE recommends one for dogs recovering from surgery or needing help on stairs, and names the [Ginger Lead](/go/ginger-lead-sling). The point, CARE says, is a safety net and gentle support, not carrying all the weight.
+A sling goes under the belly so you can steady the back end. CARE recommends one for dogs recovering from surgery or needing help on stairs, and names the [Ginger Lead](/go/ginger-lead-sling). CARE describes it as a safety net and gentle support. Your dog should still carry most of its own weight.
 
 A rolled bath towel works in a pinch. For weeks of use, a proper sling is easier on your back and your dog's belly.
 

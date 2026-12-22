@@ -24,9 +24,7 @@ topPick:
     - "NASC-approved facility, every batch third-party tested"
 ---
 
-Dog people are easy to buy for if you watch what they do all day. They walk in the dark, they clean fur off everything, they worry about the dog getting older, and they buy treats on autopilot. Gift into those habits and the present gets used for years.
-
-Prices change daily, so we link to the current listing rather than quoting a number.
+Dog people are easy to buy for if you watch what they do all day. They walk in the dark, they clean fur off everything, they worry about the dog getting older, and they buy treats on autopilot. The best gifts for dog lovers fit one of those habits.
 
 ## For the dog (that the owner will love)
 
@@ -90,13 +88,13 @@ For the person who checks their phone mid-walk. [Shop touchscreen gloves](/go/am
 
 ### 14. A poop bag holder that clips on
 
-Cheap, small, used twice a day. [Shop bag holders](/go/amazon-poop-bag-holder).
+It is cheap and gets used twice a day. [Shop bag holders](/go/amazon-poop-bag-holder).
 
 ## For a home that survives the dog
 
 ### 15. A washable rug
 
-[Ruggable](/go/ruggable) rugs have a machine-washable top layer, which is the whole point in a home with muddy paws. We cover more options in our [pet-friendly rugs guide](/pet-friendly-rugs/).
+[Ruggable](/go/ruggable) rugs have a machine-washable top layer for muddy-paw weeks. We cover more options in our [pet-friendly rugs guide](/pet-friendly-rugs/).
 
 ### 16. A fur remover for the sofa
 
@@ -116,7 +114,7 @@ Every dog home needs one for accidents. [Nature's Miracle](/go/amazon-natures-mi
 
 ### 20. A boot tray by the door
 
-A rubber tray for wet boots and a towel for wet paws. Small gift, daily use. [Shop boot trays](/go/amazon-boot-tray).
+A rubber tray for wet boots and a towel for wet paws. [Shop boot trays](/go/amazon-boot-tray).
 
 ### 21. A pet camera
 
@@ -158,14 +156,14 @@ A night at a dog-friendly hotel or a cabin rental. Check the pet fee and weight 
 
 ### 30. A good dog book
 
-*Inside of a Dog* by Alexandra Horowitz explains how dogs see, smell and think. Easy to read, hard to forget. [Shop the book](/go/amazon-inside-of-a-dog).
+*Inside of a Dog* by Alexandra Horowitz explains how dogs see, smell and think. [Shop the book](/go/amazon-inside-of-a-dog).
 
 ### 31. A gift card for a groomer or dog walker
 
-The most practical gift on this list. Time is the thing dog owners are short of.
+An hour of someone else walking or washing the dog is an hour back for the owner.
 
 ## How to choose
 
 - **Ask the dog's size** before buying anything that fits or doses by weight: coats, beds, chews, harnesses.
 - **Washable beats pretty.** In a home with a dog, anything that cannot go in the machine will not last.
-- **Daily use wins.** A gift used twice a day for a year beats a nice thing used once.
+- **Pick for daily use.** Leashes, bag holders and mugs go out on every walk.

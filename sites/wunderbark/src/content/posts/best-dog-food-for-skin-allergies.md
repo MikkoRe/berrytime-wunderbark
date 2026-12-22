@@ -6,8 +6,8 @@ calendarDate: 2027-01-01
 category: food
 keyword: best dog food for skin allergies
 kicker: "Itchy skin"
-dek: "Many itchy dogs don't need a fancy new kibble. Some need a strict eight-week food test. Here is how to tell which one is yours."
-quickAnswer: "If your vet suspects a true food allergy, the best dog food for skin allergies is a prescription hydrolyzed diet, such as Purina Pro Plan Veterinary Diets HA, Hill's Prescription Diet z/d or Royal Canin Hydrolyzed Protein, fed alone for about eight weeks. If the itch is seasonal or environmental, a food can't cure it, but a fish-based skin and stomach formula with omega-3s, like Pro Plan Sensitive Skin & Stomach Salmon & Rice, is a sensible everyday base. Start with your vet, not the pet store aisle."
+dek: "Many itchy dogs don't need a new kibble. Some need a strict eight-week food test, and the clues are in the season, the gut and the fleas."
+quickAnswer: "If your vet suspects a true food allergy, the best dog food for skin allergies is a prescription hydrolyzed diet, such as Purina Pro Plan Veterinary Diets HA, Hill's Prescription Diet z/d or Royal Canin Hydrolyzed Protein, fed alone for about eight weeks. If the itch is seasonal or environmental, a food can't cure it, but a fish-based skin and stomach formula with omega-3s, like Pro Plan Sensitive Skin & Stomach Salmon & Rice, is a sensible everyday base. Ask your vet which one you are dealing with before you buy."
 health: true
 topPick:
   name: "Purina Pro Plan Veterinary Diets HA Hydrolyzed"
@@ -26,12 +26,12 @@ faqs:
   - q: "Do eggs help dogs with itchy skin?"
     a: "Eggs add protein and some fat, but there is no good evidence they relieve itchy skin, and egg is itself a reported allergen in some dogs. Don't add eggs, or anything else, during an elimination diet trial."
   - q: "Is grain-free dog food better for skin allergies?"
-    a: "Not as a rule. Animal proteins like beef, dairy and chicken are reported far more often than grains. Pick a diet by its protein source, not by whether it is grain-free."
+    a: "Not as a rule. Animal proteins like beef, dairy and chicken are reported far more often than grains. Pick a diet by its protein source."
   - q: "How long does it take for a new food to help itchy skin?"
     a: "Give it about eight weeks. Veterinary dermatology handouts plan elimination trials around that length. Judging a new food after a week or two can mislead you."
 ---
 
-The best dog food for skin allergies depends on what is causing the itch. If it is a true food allergy, a prescription hydrolyzed diet fed strictly for about eight weeks is the gold standard. If it is environmental, which is more common, food helps around the edges but won't fix it. Work out which one you are dealing with before you spend money on a new bag.
+The best dog food for skin allergies depends on what is causing the itch. If it is a true food allergy, a prescription hydrolyzed diet fed strictly for about eight weeks is the gold standard. If it is environmental, which is more common, food helps around the edges but won't fix it. A vet can help you work out which one you are dealing with.
 
 ## Best dog food for skin allergies, at a glance
 
@@ -42,7 +42,7 @@ The best dog food for skin allergies depends on what is causing the itch. If it 
 | [Royal Canin Veterinary Diet Hydrolyzed Protein or Ultamino](/go/chewy-royal-canin-hp) | Hydrolyzed protein | Dogs who failed another trial | Yes |
 | [Purina Pro Plan Sensitive Skin & Stomach Salmon & Rice](/go/chewy-pro-plan-sensitive-skin-salmon) | Fish-based everyday food | Seasonal itch, no confirmed food allergy | No |
 
-Prices change often and prescription diets vary by clinic, so we don't print them here.
+Prescription diet prices vary by clinic, so ask yours for a quote.
 
 ## Is it really a food allergy?
 
@@ -54,7 +54,7 @@ Itchy skin in dogs has three common causes: fleas, environmental allergies (poll
 
 ![A dog scratching behind its ear with a hind paw on a sunny lawn](../../assets/posts/best-dog-food-for-skin-allergies/a.jpg)
 
-NC State's veterinary hospital calls an elimination diet trial the most reliable way to diagnose a food allergy. That trial is the subject of the next two sections.
+NC State's veterinary hospital calls an elimination diet trial the most reliable way to diagnose a food allergy.
 
 ## What ingredient in dog food causes skin allergies?
 
@@ -115,7 +115,7 @@ Trade-off: it is not an elimination diet. It contains several ingredients and is
 
 ### What about limited ingredient and fresh foods?
 
-Over-the-counter "limited ingredient" foods with duck, venison or rabbit can work for some dogs, but NC State points out two problems for trials: cross-contamination in regular plants, and cross-reactions between similar proteins. Use them as an everyday food after your vet has an answer, not as the test.
+Over-the-counter "limited ingredient" foods with duck, venison or rabbit can work for some dogs, but NC State points out two problems for trials: cross-contamination in regular plants, and cross-reactions between similar proteins. Wait until your vet has an answer, then use them as an everyday food.
 
 The same goes for [fresh dog food delivery](/fresh-dog-food-delivery/). Fresh recipes are fine for many allergic dogs once you know the trigger, but they usually mix several proteins and toppers, so they make a messy trial.
 

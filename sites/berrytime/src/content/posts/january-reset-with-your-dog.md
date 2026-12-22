@@ -14,11 +14,11 @@ faqs:
     a: "Most healthy adult dogs do well with two or three walks a day, even in winter. Shorten walks in deep cold, use a coat for short-haired or small dogs, and wipe paws after salted sidewalks."
 ---
 
-New Year resolutions fail because they arrive all at once. A reset works better as four small weeks, and having a dog helps: they hold you to a walk in a way no app can.
+A January reset is easier as four small weeks than as one long list on January 1. Having a dog helps, because a dog will stand by the door until you walk it.
 
 ## Week 1: Walk
 
-Add ten minutes to one walk a day. That is it.
+Add ten minutes to one walk a day.
 
 - Pick the walk that is easiest to stretch, usually the morning one.
 - Planning a weekend away to mark the new year? These [dog-friendly getaways](/dog-friendly-getaways/) work from New York, LA and Chicago.
@@ -46,7 +46,7 @@ Switching to [pet-safe cleaning products](/pet-safe-cleaning-products/) makes th
 - Screens off in the bedroom; the dog can stay.
 - Try a [weighted blanket](/best-weighted-blankets/) if you sleep restlessly.
 
-Dogs are creatures of routine. A steadier evening helps them settle too.
+A steadier evening helps the dog settle too.
 
 ## Week 4: Check-ins
 
@@ -59,4 +59,4 @@ January is a good month for small admin that keeps the year calm:
 
 ## A drink to end the month
 
-If you are doing Dry January, we have [mocktails worth making](/dry-january-mocktails/) that do not taste like a compromise.
+If you are doing Dry January, we have [mocktails worth making](/dry-january-mocktails/) that go easy on the sugar.

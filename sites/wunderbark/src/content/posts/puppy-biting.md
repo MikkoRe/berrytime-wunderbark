@@ -17,11 +17,11 @@ faqs:
     a: "Usually because they are overtired. Puppies need 18 to 20 hours of sleep a day. The evening 'zoomies' and biting often mean it is time for a nap in the crate."
 ---
 
-Puppies explore the world with their mouths, and they play by biting each other. Your hands are just the nearest thing. The goal is not to stop mouthing overnight. It is to teach the puppy how soft a human is, and what to bite instead.
+Puppy biting is how puppies explore and how they play with each other, and your hands are the nearest thing. It won't stop overnight. You are teaching the puppy how soft a human is, and what to bite instead.
 
 ## Why puppies bite
 
-- **Play.** Littermates wrestle with their mouths. That is how they play.
+- **Play.** Littermates wrestle with their mouths.
 - **Teething.** From about 3 to 6 months, adult teeth push through and chewing feels good.
 - **Overtiredness.** A puppy who has missed a nap gets bitey, just like a toddler gets cranky.
 - **Attention.** If biting makes you squeal and move, it is a great game.
@@ -70,4 +70,4 @@ Most puppy biting is play. Talk to a trainer or your vet if:
 
 ## Next step
 
-Biting gets easier once the puppy has a routine. Our guide to [puppy training techniques for week one](/puppy-training-techniques/) and the [puppy potty schedule](/puppy-potty-schedule/) cover the basics that make everything else calmer. For the method behind all of it, see [positive reinforcement puppy training, explained](/positive-reinforcement-puppy-training/).
+Biting gets easier once the puppy has a routine. Our guide to [puppy training techniques for week one](/puppy-training-techniques/) and the [puppy potty schedule](/puppy-potty-schedule/) cover the basics. For the method behind all of it, see [positive reinforcement puppy training, explained](/positive-reinforcement-puppy-training/).

@@ -16,7 +16,7 @@ faqs:
     a: "A light mist of one part liquid fabric softener to about ten parts water loosens static so hair releases more easily. Test on a hidden spot first and skip it on leather and velvet."
 ---
 
-Fur clings to upholstery because of friction and static. Every method below works by beating one or the other. Start with the fastest and go down the list only if your fabric needs it.
+To get dog hair off the couch, you have to beat friction or static, the two things that hold fur to upholstery. Start with the fastest method and go down the list only if your fabric needs it.
 
 ## 1. A damp rubber glove (2 minutes)
 
@@ -26,13 +26,13 @@ A **rubber broom** or squeegee does the same thing faster on big sectionals.
 
 ## 2. A reusable fur roller (1 minute)
 
-Rollers like the [ChomChom](/go/amazon-chomchom) trap hair in a chamber as you roll back and forth. No sticky sheets to buy. Great for a quick pass before guests arrive.
+Rollers like the [ChomChom](/go/amazon-chomchom) trap hair in a chamber as you roll back and forth, so there are no sticky sheets to buy. Use one for a quick pass before guests arrive.
 
 ![A handheld vacuum tool on a sofa seat](../../assets/posts/how-to-get-dog-hair-off-couch/a.jpg)
 
 ## 3. The vacuum's upholstery tool (5 minutes)
 
-A motorized mini brush pulls fur out of the weave, not just off the top. Most cordless stick vacuums include one. Go slowly and work against the nap.
+A motorized mini brush pulls fur out of the weave. Most cordless stick vacuums include one. Go slowly and work against the nap.
 
 If you are vacuuming fur every day, a robot vacuum keeps floors under control so the couch is the only job. See [the best robot vacuums for pet hair](/best-robot-vacuum-for-pet-hair/).
 

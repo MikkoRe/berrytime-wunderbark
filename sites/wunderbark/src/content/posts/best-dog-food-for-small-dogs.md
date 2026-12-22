@@ -6,7 +6,7 @@ calendarDate: 2027-01-08
 category: food
 keyword: best dog food for small dogs
 kicker: "Small dogs"
-dek: "Small dogs burn more calories per pound than big ones and have less room in the bowl. Here is what that means for the bag you buy."
+dek: "Small dogs burn more calories per pound than big ones and have smaller stomachs. Five foods compared by calories per cup, with the feeding math for a 10 lb dog."
 quickAnswer: "The best dog food for small dogs is a complete and balanced small-breed formula with bite-sized kibble and more calories per cup, from a brand that does feeding trials. Purina Pro Plan Small Breed, Hill's Science Diet Adult Small & Mini and Royal Canin Small Adult are the safe, widely stocked picks. Because small-breed foods are calorie-dense, weigh portions and check your dog's waistline every few weeks."
 topPick:
   name: "Purina Pro Plan Adult Small Breed Chicken & Rice"
@@ -31,7 +31,7 @@ faqs:
     a: "Both can be complete and balanced. Dry food is cheaper per calorie and easier to measure. Wet food can help picky eaters and adds water. Many owners mix them; just count the calories from both."
 ---
 
-The best dog food for small dogs is a complete and balanced small-breed formula with bite-sized kibble and more calories per cup, made by a company that runs feeding trials. Small dogs burn more energy per pound than big dogs and have small stomachs, so every bite needs to count. The trade-off is that calorie-dense food makes it easy to overfeed, so the scale matters as much as the bag.
+The best dog food for small dogs is a complete and balanced small-breed formula with bite-sized kibble and more calories per cup, made by a company that runs feeding trials. Small dogs burn more energy per pound than big dogs and have small stomachs, so they need more calories in less food. Calorie-dense food is also easy to overfeed, so weigh every portion.
 
 ## Best dog food for small dogs, at a glance
 
@@ -43,11 +43,11 @@ The best dog food for small dogs is a complete and balanced small-breed formula 
 | [Wellness Complete Health Small Breed Turkey & Oatmeal](/go/chewy-wellness-small-breed) | 413 kcal | Deboned turkey | Owners who want no corn, wheat or soy |
 | [The Farmer's Dog](/go/farmers-dog) | Portioned per dog | Varies by recipe | Picky eaters, fresh-food fans |
 
-Calories come from each brand's product page or retail label listing, checked December 2026. Prices move often, so we link to the current listing instead.
+Calories come from each brand's product page or retail label listing, checked December 2026. Prices are on each listing.
 
 ## Why small dogs need different food
 
-VCA calls a dog small or toy if it weighs up to 20 lb (9 kg) as an adult. Three things set these dogs apart at the bowl.
+VCA calls a dog small or toy if it weighs up to 20 lb (9 kg) as an adult. These dogs differ from big ones in energy use, stomach size and teeth.
 
 **They burn more per pound.** Vets estimate a dog's resting energy needs with the formula 70 × (body weight in kg)^0.75, explained in [Today's Veterinary Nurse](https://todaysveterinarynurse.com/nutrition/veterinary-nutrition-math/). Run the math and a 10 lb (4.5 kg) dog needs about 218 kcal a day at rest, roughly 22 kcal per pound. A 60 lb (27 kg) dog needs about 834 kcal, roughly 14 kcal per pound. The small dog needs about half again as many calories for each pound of body.
 
@@ -75,7 +75,7 @@ Trade-off: it contains wheat, corn and soybean meal. That is fine for most dogs,
 
 [Royal Canin Small Adult](/go/chewy-royal-canin-small-adult) has 359 kcal per cup, 25% protein and 14% fat minimum, per [Royal Canin's page](https://www.royalcanin.com/us/dogs/products/retail-products/small-adult-3001). The brand pitches it at helping small dogs hold an ideal weight, and the moderate calorie count backs that up. It also includes prebiotics for digestion.
 
-Trade-off: corn is the first ingredient and chicken by-product meal the second. Both are legitimate nutrient sources, but owners who read labels for meat first may prefer Pro Plan or Hill's. Its AAFCO statement is the formulated kind, not a feeding trial.
+Trade-off: corn is the first ingredient and chicken by-product meal the second. Both are legitimate nutrient sources, but owners who read labels for meat first may prefer Pro Plan or Hill's. Its AAFCO statement is the "formulated to meet" kind, with no feeding trial behind it.
 
 ### 4. Wellness Complete Health Small Breed Turkey & Oatmeal
 
@@ -87,13 +87,13 @@ Trade-off: it contains chicken meal and salmon, so it is not a pick for a dog wi
 
 Fresh food suits small dogs better than most: a 10 lb dog eats so little that the daily cost stays reasonable. [The Farmer's Dog](/go/farmers-dog) and similar services send pre-portioned packs sized to your dog's calorie needs, which removes the measuring guesswork. Our [fresh dog food delivery comparison](/fresh-dog-food-delivery/) covers how the main services differ and price out.
 
-Trade-off: it needs fridge space and costs more per calorie than kibble. Using it as a topper on one of the kibbles above is a common middle ground.
+Trade-off: it needs fridge space and costs more per calorie than kibble. To cut the cost, use it as a topper on one of the kibbles above.
 
 ## How much to feed a small dog
 
 ![A person weighing a small portion of kibble on a kitchen scale while a small terrier watches](../../assets/posts/best-dog-food-for-small-dogs/b.jpg)
 
-Small dogs are easy to overfeed, because the difference between enough and too much is a few kibbles. VCA's advice:
+For a small dog, the difference between enough and too much is a few kibbles. VCA's advice:
 
 1. **Start with the bag's chart, then adjust.** Labels often overestimate what a dog needs. Hill's chart, for example, suggests about 1 cup a day for a 10 lb adult; a sedentary dog may need less.
 2. **Weigh it.** VCA recommends a digital kitchen scale over cups, which vary even when the same person scoops.
@@ -112,7 +112,7 @@ Very small puppies also have a specific risk. Veterinary Partner notes that [toy
 - **AAFCO statement.** Look for "complete and balanced" for adult maintenance (or growth for puppies). "Animal feeding tests using AAFCO procedures" means the food went through a feeding trial; "formulated to meet" means it was built to the nutrient profile on paper. Both are acceptable, per VCA.
 - **Calories per cup.** Required on the label. Use it to compare foods and to set portions.
 - **Weight range.** Many small-breed formulas name a top weight, such as under 20 or 25 lb.
-- **Ingredient order.** Ingredients are listed by weight before cooking. A named meat first is nice, but the AAFCO statement and the company's nutrition expertise matter more.
+- **Ingredient order.** Ingredients are listed by weight before cooking. Check the AAFCO statement and the company's nutrition expertise before you weigh up which meat comes first.
 
 ## See a vet if
 

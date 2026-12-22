@@ -44,7 +44,7 @@ The best dog food for sensitive stomach trouble is a complete and balanced formu
 | [Blue Buffalo True Solutions Digestive Care](/go/chewy-blue-digestive-care) | 394 kcal | Chicken | Owners who want a natural-style recipe |
 | [Prescription GI diets](/go/chewy-gi-prescription-diets) | Varies | Varies | Diagnosed GI disease, with your vet |
 
-Calories come from each brand's label or product page, checked December 2026. Prices change often, so we link to the current listing instead.
+Calories come from each brand's label or product page, checked December 2026. We leave prices to the listings.
 
 ## What makes a food good for a sensitive stomach
 
@@ -53,7 +53,7 @@ A dog with a "sensitive stomach" usually has loose stools, gas, an occasional vo
 - **Highly digestible.** More of the food is absorbed, so less reaches the colon to cause loose stools.
 - **Moderate or low fat.** Dogs with chronic pancreatitis or other long-running GI disease tolerate lower-fat food better.
 - **Added fiber.** Some GI problems respond to fiber, which can help normalize how fast food moves through the gut. Prebiotic fibers such as chicory root feed the gut's own bacteria.
-- **Complete and balanced.** Look for the AAFCO statement on the bag. A food that passed feeding trials has been fed to real dogs, not only built on paper.
+- **Complete and balanced.** Look for the AAFCO statement on the bag. A food that passed feeding trials has been fed to real dogs.
 
 ![A person mixing two kinds of kibble in a ceramic bowl next to a kitchen scale and a food diary](../../assets/posts/best-dog-food-for-sensitive-stomach/a.jpg)
 
@@ -79,7 +79,7 @@ Trade-off: if chicken is a suspected trigger for your dog, pick the salmon-based
 
 It suits a medium dog that gains weight easily, or an owner whose main complaint is soft stools.
 
-Trade-off: the stool-quality figure comes from Royal Canin's own testing, not an independent study. The size-specific sizing also means it fits fewer dogs than a one-size formula.
+Trade-off: the stool-quality figure comes from Royal Canin's own testing. The formula is also only for medium dogs, so small and giant breeds need a different one.
 
 ### 4. Blue Buffalo True Solutions Digestive Care
 
@@ -93,7 +93,7 @@ Trade-off: like Hill's, it is chicken-based. Blue Buffalo says it was formulated
 
 If your dog has been diagnosed with pancreatitis, inflammatory bowel disease or chronic diarrhea, the answer is a [veterinary therapeutic GI diet](/go/chewy-gi-prescription-diets), such as Hill's Prescription Diet i/d, Purina Pro Plan Veterinary Diets EN or Royal Canin Gastrointestinal. VCA notes these diets are complete, clinically tested and come in versions that are highly digestible, low fat, high fiber or hypoallergenic, matched to the cause. Royal Canin's [Gastrointestinal Low Fat](https://www.royalcanin.com/us/dogs/products/vet-products/gastrointestinal-low-fat-3932), for example, has 247 kcal per cup.
 
-Trade-off: you need a vet's approval to order them, and they cost more. They are worth it when the problem is medical.
+Trade-off: you need a vet's approval to order them, and they cost more.
 
 ## Why chicken and rice isn't the long-term fix
 
@@ -111,7 +111,7 @@ A sudden change can upset any gut, and a sensitive one more so.
 2. **Split meals.** VCA suggests smaller, more frequent meals during an upset, such as four small meals instead of two.
 3. **Drop the extras.** No table scraps or new treats while you assess the food.
 4. **Keep a diary.** Note what your dog ate, how much was left and what the stool looked like. VCA recommends weighing food on a kitchen scale.
-5. **Give it time.** Judge a new food after a few weeks of steady feeding, not after one bad day.
+5. **Give it time.** Judge a new food after a few weeks of steady feeding.
 
 Small dogs need extra care with portions, because a few extra kibbles add up fast. Our guide to the [best dog food for small dogs](/best-dog-food-for-small-dogs/) covers the math.
 
@@ -123,4 +123,4 @@ Small dogs need extra care with portions, because a few extra kibbles add up fas
 - Your dog is losing weight, or the "sensitive stomach" keeps coming back after every food change.
 - Your dog is a young puppy, a senior or has other health problems. Call sooner rather than later.
 
-A vet can check for parasites, food allergy, pancreatitis and other causes that no shelf food will fix.
+A vet can check for parasites, food allergy, pancreatitis and other causes.

@@ -16,7 +16,7 @@ faqs:
     a: "An enzyme cleaner. Enzymes break down the compounds in urine that cause odor, which stops a dog from returning to the same spot. Regular cleaners can mask the smell for you but not for the dog."
 ---
 
-"Pet safe" on a label has no legal definition. What matters is the ingredients, how much is left on a surface once it dries, and whether your dog will lick it. Here is what to use where.
+To judge pet-safe cleaning products, look at the ingredients, how much is left on a surface once it dries, and whether your dog will lick it. Don't rely on "pet safe" printed on the label.
 
 ## The rules that matter more than the brand
 
@@ -24,13 +24,13 @@ faqs:
 2. **Rinse floors where the dog eats and sleeps.** A quick pass with plain water removes residue.
 3. **Store products high or behind a latch.** Dogs chew bottles.
 4. **Never mix bleach with ammonia or vinegar.** The fumes are dangerous for everyone in the house.
-5. **Go easy on essential oils.** Concentrated tea tree, pine and some others are toxic to dogs. A scented spray is not worth it.
+5. **Go easy on essential oils.** Concentrated tea tree, pine and some others are toxic to dogs. Skip scented sprays.
 
 ![A mop on a clean kitchen floor with a dog waiting](../../assets/posts/pet-safe-cleaning-products/a.jpg)
 
 ## Floors
 
-- **Hardwood:** a pH-neutral wood floor cleaner like [Bona Hardwood Floor Cleaner](/go/amazon-bona-hardwood). Damp, not wet.
+- **Hardwood:** a pH-neutral wood floor cleaner like [Bona Hardwood Floor Cleaner](/go/amazon-bona-hardwood), on a mop that is barely damp.
 - **Tile and vinyl:** a plant-based all-purpose cleaner, diluted as the label says, or warm water with a little dish soap.
 - **Rugs:** vacuum often; spot clean with an enzyme cleaner. Washable rugs make life easier: see [pet-friendly rugs](/pet-friendly-rugs/).
 
@@ -41,7 +41,7 @@ faqs:
 
 ## Accidents
 
-This is the job that needs a specific product.
+Use an enzyme cleaner here. An ordinary spray can leave a smell the dog still finds.
 
 | Product | Why |
 |---|---|
@@ -69,4 +69,4 @@ Close the toilet lid if you use bowl tablets or cleaners. Many dogs drink from t
 
 Keep a list of products you use near the cabinet, and if your dog ever gets into one, call your vet or the [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control) at (888) 426-4435 (a fee may apply).
 
-For fur rather than grime, see [how to get dog hair off the couch](/how-to-get-dog-hair-off-couch/) and our [air purifier guide](/best-air-purifiers-for-pets/).
+For fur, see [how to get dog hair off the couch](/how-to-get-dog-hair-off-couch/) and our [air purifier guide](/best-air-purifiers-for-pets/).

@@ -17,7 +17,7 @@ faqs:
     a: "For young puppies, a single late-night trip is common. Set an alarm at first, then stretch the time as they start sleeping through without accidents."
 ---
 
-Potty training is a timing game. Take the puppy out before they need to go, reward them when they go outside, and accidents become rare fast.
+A puppy potty schedule works by timing. Take the puppy out before they need to go and reward them when they go outside, and you will have fewer accidents to clean.
 
 ## How long can a puppy hold it?
 
@@ -29,7 +29,7 @@ Potty training is a timing game. Take the puppy out before they need to go, rewa
 | 4 to 6 months | 4 to 6 hours | Every 3 to 4 hours |
 | 6 months and up | 6 to 8 hours | Every 4 to 6 hours |
 
-Always add trips after waking, eating, drinking and play. Those triggers matter more than the clock.
+Always add trips after waking, eating, drinking and play, whatever the clock says.
 
 ## Printable daily schedule (8 to 12 weeks)
 
@@ -70,7 +70,7 @@ If nothing happens in five minutes, go back in, put the puppy in the crate or ke
 
 ## Accidents
 
-- **Do not scold.** It teaches puppies to hide when they go, not to go outside.
+- **Do not scold.** It teaches puppies to hide when they go.
 - **Interrupt calmly** if you catch them mid-pee, and carry them out.
 - **Clean with an enzyme cleaner** like [Nature's Miracle](/go/amazon-natures-miracle). Regular cleaners leave a scent that draws the puppy back.
 - **Shrink the space.** Too much freedom too soon is the most common cause of accidents. Use a crate, playpen or baby gates until the puppy is reliable.

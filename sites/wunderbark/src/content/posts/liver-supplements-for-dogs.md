@@ -7,7 +7,7 @@ category: health
 keyword: liver supplements for dogs
 health: true
 kicker: "Liver, explained"
-dek: "SAMe and milk thistle are the two ingredients that matter. Here is what each one does, how good the evidence is, and why a blood test comes first."
+dek: "SAMe and milk thistle have the best case, and even that is thin. Four products compared, and the blood test to get first."
 quickAnswer: "The two ingredients to look for are SAMe and milk thistle (silymarin or silybin), which come combined in tablets such as Denamarin. They support liver cells under strain, but research in dogs is limited and they do not replace a diagnosis. Get bloodwork first, because the right plan depends on why the liver is struggling."
 topPick:
   name: "Nutramax Denamarin"
@@ -43,11 +43,11 @@ Liver supplements for dogs mostly come down to two ingredients: SAMe and milk th
 | [VetriScience Liver Health](/go/vetriscience-liver-health) | Milk thistle, NAC, amino acids | Soft chew |
 | [Zesty Paws Liver Support Bites](/go/zesty-paws-liver-bites) | Milk thistle, turmeric, choline, NAC | Soft chew |
 
-Ingredients come from each brand's product page, checked December 2026. Prices change, so we link to the listing instead.
+Ingredients come from each brand's product page, checked December 2026. Each link goes to the live listing.
 
 ## Do liver supplements work in dogs?
 
-They may help, with modest expectations. Here is what the veterinary sources say about each ingredient.
+They may help, but keep expectations modest. This is what the veterinary sources say about each ingredient.
 
 | Ingredient | What it does | How good is the evidence |
 |---|---|---|
@@ -66,7 +66,7 @@ For the two together, [VCA](https://vcahospitals.com/know-your-pet/sadenosylmeth
 
 ![A vet gently feeling the belly of a golden mixed-breed dog on an exam table while its owner stands close](../../assets/posts/liver-supplements-for-dogs/a.jpg)
 
-"High liver enzymes" is a clue, not a diagnosis. [VCA's guide to liver testing](https://vcahospitals.com/know-your-pet/liver-disease---testing) starts with three screening tests:
+"High liver enzymes" can have many causes. [VCA's guide to liver testing](https://vcahospitals.com/know-your-pet/liver-disease---testing) starts with three screening tests:
 
 - **Complete blood count:** looks at red cells, white cells and platelets.
 - **Biochemistry profile:** includes ALT, which leaks into the blood when liver cells are damaged, and ALP, which rises when bile flow is blocked.
@@ -110,7 +110,7 @@ Trade-off: they contain chicken, so skip them if your dog reacts to it. The "det
 2. **Give SAMe on an empty stomach.** VCA says one hour before food or two hours after. Don't crush or split coated tablets.
 3. **Change one thing at a time.** Then you can tell what helped.
 4. **Keep a log.** Note appetite, energy, vomiting and thirst. Effects can take a few weeks.
-5. **Recheck the blood.** Repeat tests show whether the plan is working. Your dog's mood can't.
+5. **Recheck the blood.** Repeat tests show whether the plan is working.
 
 Vomiting, diarrhea or a poor appetite can be side effects. If they appear, stop and call your vet.
 

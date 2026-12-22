@@ -15,13 +15,13 @@ faqs:
     a: "Comfort and access: an orthopedic bed, non-slip rugs or toe grips, a ramp for the car or sofa, and a raised feeder for large dogs."
 ---
 
-Dog people do not need another paw-print mug. They want things that make the walk, the mess and the worry a bit easier. Here is what to get, by the kind of dog person on your list.
+Skip the paw-print mug. The best gifts for dog lovers make the walk, the mess or the worry a bit easier. These are grouped by the kind of dog person on your list.
 
 ## For a new puppy owner
 
-- **[Puppy teething toys](/go/amazon-puppy-teething-toys).** Puppies chew everything; give them something legal. See our [puppy biting fix](/puppy-biting/).
+- **[Puppy teething toys](/go/amazon-puppy-teething-toys).** Puppies chew everything, so give them something allowed. See our [puppy biting fix](/puppy-biting/).
 - **[KONG Puppy](/go/amazon-kong-puppy).** Stuff it, freeze it, buy ten quiet minutes.
-- **[Nature's Miracle enzyme cleaner](/go/amazon-natures-miracle).** They will need it. Trust us.
+- **[Nature's Miracle enzyme cleaner](/go/amazon-natures-miracle).** For the accidents of the first few months.
 - **[A treat pouch](/go/amazon-treat-pouch).** Training happens all day in the first months.
 - **A puppy class gift card** from a local trainer who uses reward-based methods.
 
@@ -33,7 +33,7 @@ Dog people do not need another paw-print mug. They want things that make the wal
 - **[A dog ramp](/go/amazon-dog-ramp)** for the car or sofa. Saves joints and backs, the dog's and the owner's.
 - **[Non-slip toe grips or dog socks](/go/amazon-toe-grips)** for slippery floors.
 - **[A raised feeder](/go/amazon-raised-feeder)** for large dogs who struggle to bend.
-- **A professional photo session.** Owners of older dogs treasure these.
+- **A professional photo session.** Book it for a time of day when the dog is rested.
 
 ![A dog in a harness on a hiking trail](../../assets/posts/gifts-for-dog-lovers/a.jpg)
 
@@ -54,7 +54,7 @@ Dog people do not need another paw-print mug. They want things that make the wal
 ## For the dog who has everything
 
 - **[BarkBox](/go/barkbox)**, a monthly box of themed toys and treats. Super Chewer boxes for toy destroyers.
-- **[A puzzle feeder](/go/amazon-outward-hound-puzzle)** to slow down fast eaters and tire out busy brains.
+- **[A puzzle feeder](/go/amazon-outward-hound-puzzle)** to slow down fast eaters.
 - **A custom portrait** from an independent artist.
 
 ## Gift tips

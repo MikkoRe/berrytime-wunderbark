@@ -16,11 +16,11 @@ faqs:
     a: "For entryways, kitchens and any room where a dog eats, sleeps or comes in wet, yes. Being able to put the top layer in the washer after an accident changes how you feel about having a rug at all."
 ---
 
-A rug in a home with a dog has three jobs: hide dirt between cleanings, release fur when you vacuum, and survive the occasional accident. Most rugs manage one of those. Here is what handles all three.
+A rug in a home with a dog has three jobs: hide dirt between cleanings, release fur when you vacuum, and survive the occasional accident. Most rugs manage one of those. Pet-friendly rugs that handle all three fall into four types: washable, flatweave, wool and indoor-outdoor.
 
 ## Washable rugs
 
-The best answer for entryways, kitchens, and wherever the dog sleeps. Two-piece washable rugs have a thin top layer that peels off a non-slip pad and goes in a standard washer.
+Put these in entryways, kitchens, and wherever the dog sleeps. Two-piece washable rugs have a thin top layer that peels off a non-slip pad and goes in a standard washer.
 
 - **[Ruggable](/go/ruggable)** is the best-known two-piece system and comes in a huge range of patterns and sizes. Larger sizes may need a big-drum or commercial washer, so check before buying an 8x10.
 - **[Washable rugs on Amazon](/go/amazon-washable-rug)** are cheaper one-piece options with a rubber or latex back. Fine for a mudroom; check the backing does not crumble after a few washes.
@@ -45,7 +45,7 @@ Wool is naturally slow to stain, holds less odor than many synthetics, and hides
 
 ## Indoor-outdoor polypropylene
 
-Made for patios, which is exactly why they work indoors with a dog. You can hose them down outside. They feel firmer underfoot, so put them where durability matters more than softness: back doors, under the dog's bowls, a puppy's room.
+These are made for patios, so you can take them outside and hose them down. They feel firmer underfoot, so put them by the back door, under the dog's bowls or in a puppy's room.
 
 [Shop indoor-outdoor rugs](/go/amazon-indoor-outdoor-rug)
 
@@ -64,6 +64,6 @@ Made for patios, which is exactly why they work indoors with a dog. You can hose
 - Patterned, mid-tone colors
 - A washable top layer, or a fiber you can spot clean (wool, polypropylene)
 - A non-slip pad underneath, so an older dog does not slide on hard floors
-- Size the rug so the dog's usual landing spot is on it, not half on it
+- Size the rug so it covers the dog's usual landing spot
 
-Fur on the rug is the easy part. For the sofa, see [how to get dog hair off the couch](/how-to-get-dog-hair-off-couch/).
+For fur on the sofa, see [how to get dog hair off the couch](/how-to-get-dog-hair-off-couch/).

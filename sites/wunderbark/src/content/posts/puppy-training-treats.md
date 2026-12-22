@@ -33,7 +33,7 @@ faqs:
 
 The best puppy training treats are tiny, soft and smelly enough that your puppy works for the next one. For everyday practice at home, [Zuke's Mini Naturals](/go/chewy-zukes-mini-naturals) are an easy pick at 2 kcal a piece. For the hard moments, like coming when called with a squirrel in view, keep a high-value treat such as freeze-dried liver or plain cooked chicken in a separate pocket.
 
-A treat does its job when it is small and arrives the instant the puppy gets it right. If you haven't set up a marker word yet, our guide to [positive reinforcement puppy training](/positive-reinforcement-puppy-training/) covers it first.
+Hand it over the instant the puppy gets it right. If you haven't set up a marker word yet, our guide to [positive reinforcement puppy training](/positive-reinforcement-puppy-training/) covers it first.
 
 ## Best puppy training treats at a glance
 
@@ -45,11 +45,11 @@ A treat does its job when it is small and arrives the instant the puppy gets it 
 | [Stewart Freeze-Dried Beef Liver](/go/chewy-stewart-beef-liver) | Single ingredient | About 114 kcal per oz | High-value moments |
 | Plain cooked chicken | Real food | Depends on size | High-value moments, free |
 
-Calories come from each product's listing on Chewy or the brand's own page, checked today. Prices change often, so we link to the current listing instead of quoting them.
+Calories come from each product's listing on Chewy or the brand's own page, checked December 2026. Prices are on the listings.
 
 ## What makes a good puppy training treat?
 
-You'll hand out dozens of treats in a session, so the treat matters more than it looks. Four things count:
+You'll hand out dozens of treats in a session, so check four things:
 
 - **Tiny.** [Veterinary Partner](https://veterinarypartner.vin.com/default.aspx?pid=19239&catId=326031&id=9843348) suggests treats as small as a lentil or split pea for small dogs. Bigger dogs can have a little more, but nobody needs a whole biscuit.
 - **Soft.** A soft treat disappears in one bite. A crunchy biscuit takes chewing, the puppy loses focus, and crumbs end up on the floor.
@@ -90,7 +90,7 @@ Trade-off: freeze-dried pieces can crumble in a pocket. A [treat pouch](/go/amaz
 
 [Pet Botanics Training Rewards](/go/chewy-pet-botanics-training-rewards) list pork liver as the first ingredient, with bacon further down. The regular size is 3 kcal per treat on Chewy's listing, and a mini size is also sold for smaller mouths.
 
-They suit puppies who ignore milder treats. The smell does a lot of the work.
+They suit puppies who ignore milder treats.
 
 Trade-off: the ingredient list is long, with sugar and molasses, so they are not the pick if you want a short label.
 
@@ -116,7 +116,7 @@ Avoid anything with onion, garlic, grapes, raisins, xylitol or chocolate, which 
 
 ## How many treats can a puppy have a day?
 
-[WSAVA](https://wsava.org/calorie-calculator/) says treats should not exceed 10% of a dog's total daily calories. The math is simple:
+[WSAVA](https://wsava.org/calorie-calculator/) says treats should not exceed 10% of a dog's total daily calories. To work it out:
 
 1. Find your puppy's daily calories from the food bag or your vet.
 2. Take 10%. A puppy eating 600 kcal a day has 60 kcal for treats.

@@ -6,7 +6,7 @@ calendarDate: 2026-12-25
 category: food
 keyword: fresh dog food delivery
 kicker: "Fresh food"
-dek: "What you get from each service, why two dogs pay wildly different daily prices, and how to work out your own number."
+dek: "What you get from each service, why a 70 lb dog costs several times more to feed than a 20 lb one, and how to work out your own price per day."
 quickAnswer: "Fresh dog food services price by your dog's calorie needs, so a 20 lb dog may cost a few dollars a day and a 70 lb dog several times that. The Farmer's Dog, Ollie, Nom Nom, Spot & Tango and JustFoodForDogs all make balanced, cooked meals; they differ in recipes, packaging and flexibility. Get a quote from two services for your dog's weight, divide the box price by the days it covers, and consider fresh food as a topper to cut the cost."
 faqs:
   - q: "Is fresh dog food worth the money?"
@@ -17,11 +17,11 @@ faqs:
     a: "Over 7 to 10 days. Start with about a quarter fresh and three quarters old food, and increase the fresh portion every few days. Go slower if stools get loose."
 ---
 
-Fresh dog food arrives frozen or chilled in pre-portioned packs: cooked meat, vegetables and added vitamins and minerals. The services are similar on paper, so price per day and convenience usually decide it.
+With fresh dog food delivery, meals arrive frozen or chilled in pre-portioned packs: cooked meat, vegetables and added vitamins and minerals. The services are similar on paper, so price per day and convenience usually decide it.
 
 ## How pricing works
 
-Every service asks for your dog's weight, age, activity and body condition, then calculates daily calories. Your price is calories times the cost of the recipe. That means:
+Every service asks for your dog's weight, age, activity and body condition, then calculates daily calories. Your price is calories times the cost of the recipe:
 
 - **Bigger dogs cost much more.** A 70 lb dog eats roughly three times the calories of a 20 lb dog.
 - **Recipe matters.** Beef and lamb usually cost more than chicken or turkey.
@@ -34,7 +34,7 @@ Every service asks for your dog's weight, age, activity and body condition, then
 2. Take the regular box price (after any intro offer ends).
 3. Divide by the number of days the box covers.
 
-That number is the only fair comparison. Quotes change with your dog's details and current promotions, so we do not print a single price here.
+Compare the services on that number. Quotes change with your dog's details and current promotions, so we do not print a single price here.
 
 ![An insulated delivery box on a doorstep](../../assets/posts/fresh-dog-food-delivery/a.jpg)
 
@@ -50,7 +50,7 @@ That number is the only fair comparison. Quotes change with your dog's details a
 
 ### The Farmer's Dog
 
-The best-known service. Ordering is simple and packs are portioned for your dog. Good if you want the least thought possible.
+The best-known service. Ordering is simple and packs are portioned for your dog, so there is nothing to measure.
 
 ### Ollie
 
@@ -70,7 +70,7 @@ Sold online and in some retail stores, so you can buy without a subscription. Al
 
 ## How to save
 
-- **Use fresh as a topper.** Even 25% fresh on top of a quality kibble makes most dogs very happy.
+- **Use fresh as a topper.** Try 25% fresh on top of a quality kibble.
 - **Pick poultry recipes.** They usually cost less.
 - **Set the right body condition.** Overweight dogs on fresh food should be fed for their ideal weight, which lowers both price and weight.
 - **Check freezer space** before ordering a big box. Some services ship two to four weeks of food at a time.
