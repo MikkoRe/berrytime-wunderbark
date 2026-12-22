@@ -1,13 +1,13 @@
 ---
 name: maintenance
-description: Weekly hands-off maintenance for Berrytime and Wunderbark. Updates vendored skills (no-ai-slop, Impeccable) and npm packages safely, audits the week's autopublish runs, checks site health and Higgsfield credits, fixes what it can. Load when the Sunday maintenance run starts or when asked to run it by hand.
+description: Weekly hands-off maintenance for Berrytime and Wunderbark. Updates vendored skills (Impeccable, Roots AI-tells copy) and npm packages safely, audits the week's autopublish runs, checks site health and Higgsfield credits, fixes what it can. Load when the Sunday maintenance run starts or when asked to run it by hand.
 ---
 
 # Weekly maintenance run
 
 Mikko wants zero maintenance work. This run keeps the tooling current, makes sure the publishing runs follow the rules, and fixes problems itself. It contacts Mikko only for the items under "Needs Mikko". Everything else is fixed and logged silently.
 
-Load as needed: `autopublish`, `site-writing`, `site-seo`, `publishing`, `affiliate-ops`, the voice skills, `no-ai-slop`, `impeccable`.
+Load as needed: `autopublish`, `site-writing`, `site-seo`, `publishing`, `affiliate-ops`, the voice skills, `ai-tells`, `impeccable`.
 
 ## Hard limits (never cross)
 
@@ -26,7 +26,6 @@ Load as needed: `autopublish`, `site-writing`, `site-seo`, `publishing`, `affili
 
 | Skill | Upstream | Paths copied | Pin note |
 |---|---|---|---|
-| no-ai-slop | https://github.com/petergyang/no-ai-slop | `skills/no-ai-slop/SKILL.md`, `skills/no-ai-slop/eval.md`, `LICENSE` | `.claude/skills/no-ai-slop/VENDORED.md` |
 | Impeccable | https://github.com/pbakaus/impeccable | `plugin/skills/impeccable/` -> `.claude/skills/impeccable/`, `plugin/agents/` -> `.claude/agents/`, `LICENSE`, `NOTICE.md` | `.claude/skills/impeccable/VENDORED.md` |
 
 For each:
@@ -34,17 +33,18 @@ For each:
 1. `git ls-remote <upstream> HEAD`. If the hash starts with the pinned commit, nothing to do.
 2. Otherwise `git clone --filter=blob:none <upstream> /tmp/up-<name>` and `git -C /tmp/up-<name> diff <pinned>..HEAD -- <paths>`. Read the whole diff. Also read the upstream changelog or release notes if present.
 3. **Conflict check.** Keep the pin and log why if any of these is true:
-   - License changed away from MIT (no-ai-slop) or Apache 2.0 (Impeccable).
+   - License changed away from Apache 2.0.
    - The change adds hooks, install steps, telemetry, network calls or scripts that run on their own.
-   - The change would make writers break a house rule in a way our overrides in `site-writing` ("Final edit pass: no-ai-slop") do not already cover: em dashes, asking the user questions, rewriting title/description/slug/H2/keyword fields, cutting or rewording Roots entries, `/go/` links, disclosures, vet guidance or sourced facts.
    - The vendored layout changed so much that the copy paths above no longer exist.
-   If the only issue is that our override text in `site-writing` or `autopublish` needs a matching tweak (a renamed mode or section), make that tweak and adopt. That is maintenance, not a strategy change.
 4. **Adopt.** Copy the paths over the vendored copy (keep our `VENDORED.md`), then re-test:
-   - no-ai-slop: run it in Detect mode on the newest post of each site. The findings must not ask for anything the house overrides forbid. Then run Edit mode on one paragraph and check `npm run check:copy` still passes on the result (discard the edit afterwards).
    - Impeccable: `npm run build`, then `.claude/skills/impeccable/scripts/impeccable detect sites/<site>/dist/<newest-slug>/index.html` for one post per site. The command must run; compare findings with the last log entry. New findings on unchanged pages are noise from the new version, not regressions; note them.
    - `npm run check:copy` must pass (it skips the Impeccable folder; upstream text with dashes is fine there).
 5. Update `VENDORED.md`: new short hash, date, one line on what changed.
 6. If adoption fails the re-test, revert to the pinned files and log why.
+
+### 1b. AI-tells copy: sync with the Roots catalog
+
+`.claude/skills/ai-tells/ai-tells.md` is an adapted copy of `roots:skills/content/writing` `references/ai-tells.md` (Roots Skills catalog, read-only). Follow the Sync steps in `.claude/skills/ai-tells/SOURCE.md`: compare the catalog revision with the pinned one, carry new or changed rules over with the listed adaptations, keep the old copy and log why if a change would break a house rule. Then `npm run check:copy`. If the Roots Skills connector is unavailable, keep the copy and log it (not a "Needs Mikko" item unless it fails 3 weeks running).
 
 ## 2. npm packages
 
@@ -85,7 +85,7 @@ For each:
 
 ## 6. Log and ship
 
-1. Append one entry to `docs/maintenance-log.md` (newest at top): date (UTC), upstream status per skill (pin kept or adopted, why), npm changes, audit findings and fixes, live check result, Higgsfield balance and weeks left, credits used this run.
+1. Append one entry to `docs/maintenance-log.md` (newest at top): date (UTC), upstream status per skill and the AI-tells catalog revision (kept or synced, why), npm changes, audit findings and fixes, live check result, Higgsfield balance and weeks left, credits used this run.
 2. `npm run check:copy`, `npm run build`, `node scripts/audit.mjs --dist`. Commit `Maintenance <YYYY-MM-DD>: <short summary>` and push `main`. Confirm the deploy as in step 4.2.
 
 ## 7. Report
@@ -97,7 +97,7 @@ End the run with a summary. If nothing needs Mikko, the summary's first line is 
 - Higgsfield credits under about 2.5 weeks.
 - A connector signed out (Notion, OpenSEO, Higgsfield, Firecrawl, Cloudflare) or git push denied.
 - The publishing scheduled task disabled, or failing 2 or more runs in a row for a cause you could not fix.
-- An upstream skill update held back for a reason that needs his call (license change, a change to how writing rules work).
+- An upstream skill update held back for a reason that needs his call (license change, a change to how writing rules work), including a Roots AI-tells change that conflicts with a house rule.
 - A security fix that needs a major upgrade you could not ship.
 - Anything that would cross a hard limit above.
 

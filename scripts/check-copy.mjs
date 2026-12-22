@@ -23,7 +23,7 @@ roots.forEach((r) => { try { walk(r); } catch {} });
 
 let bad = 0;
 for (const f of files) {
-  if (f.endsWith('check-copy.mjs') || f.includes('skills/impeccable/')) continue; // vendored, upstream text
+  if (f.endsWith('check-copy.mjs') || f.includes('skills/impeccable/') || f.includes('skills/ai-tells/')) continue; // vendored, upstream text; ai-tells quotes the banned patterns
   readFileSync(f, 'utf8').split('\n').forEach((line, i) => {
     const other = f.startsWith('sites/berrytime/') ? /wunderbark/i : f.startsWith('sites/wunderbark/') ? /berrytime/i : null;
     if (other && other.test(line)) { bad++; console.log(`${f}:${i + 1}  mentions the other site: ${line.trim().slice(0, 120)}`); }
