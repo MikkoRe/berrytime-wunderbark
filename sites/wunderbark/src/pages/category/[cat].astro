@@ -1,6 +1,8 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
+import { dogOf } from '../../lib/images';
 import { CATEGORIES, type CategoryKey } from '../../site.config';
 import { allPosts, type Post } from '../../lib/posts';
 export async function getStaticPaths() {
@@ -11,8 +13,14 @@ export async function getStaticPaths() {
 }
 const { cat, list } = Astro.props as { cat: CategoryKey; list: Post[] };
 const c = CATEGORIES[cat];
+const dog = dogOf(cat);
 ---
 <Base title={c.label} description={c.blurb}>
-  <div class="wrap page-head"><h1>{c.label}</h1><p>{c.blurb}</p></div>
-  <section class="section"><div class="wrap grid grid--3">{list.map((p) => <PostCard post={p} />)}</div></section>
+  <header class={`cat-head c-${cat}`}>
+    <div class="wrap">
+      <div class="cat-text"><h1>{c.label}</h1><p>{c.blurb}</p></div>
+      {dog && <Image class="cat-dog" src={dog} alt="" widths={[320, 640]} sizes="320px" loading="eager" />}
+    </div>
+  </header>
+  <section class="section"><div class="wrap grid">{list.map((p) => <PostCard post={p} tag={false} />)}</div></section>
 </Base>

@@ -2,9 +2,8 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { Image } from 'astro:assets';
-import Cover from '../components/Cover.astro';
-import { homeHero } from '../lib/images';
-import { SITE, CATEGORIES } from '../site.config';
+import { dogOf, heroOf } from '../lib/images';
+import { SITE, CATEGORIES, type CategoryKey } from '../site.config';
 import { allPosts } from '../lib/posts';
 const posts = await allPosts();
 const lead = posts.find((p) => p.data.featured) ?? posts.find((p) => p.data.category === 'health') ?? posts[0];
@@ -16,29 +15,42 @@ const questions = [
   ['How much fish oil for my dog?', 'fish-oil-for-dogs'],
   ['Why won\'t my puppy stop biting?', 'puppy-biting'],
 ].filter(([, id]) => posts.some((p) => p.id === id));
-const photo = homeHero();
+const leadPhoto = heroOf(lead.id);
+const heroDog = dogOf('home');
+const fresh = rest.slice(0, 5);
+// One panel per category: newest guides not already shown above, then the way to all of them.
+const aisles = (['food', 'health', 'training', 'behavior', 'gear'] as CategoryKey[])
+  .map((key) => {
+    const all = posts.filter((p) => p.data.category === key);
+    const unseen = all.filter((p) => p.id !== lead.id && !fresh.includes(p));
+    return { key, count: all.length, picks: (unseen.length ? unseen : all).slice(0, 3), dog: dogOf(key) };
+  })
+  .filter((a) => a.count > 0);
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
 ---
 <Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
-  <h1 class="skip">{SITE.name}: {SITE.tagline}</h1>
   <section class="hero">
     <div class="wrap">
-      <a class="hero-card" href={`/${lead.id}/`}>
-        <div class="hero-text">
-          <h2 class="h1">{lead.data.title}</h2>
-          <p>{lead.data.dek}</p>
-          <span class="btn">Read the guide <span aria-hidden="true">→</span></span>
+      <div class="hero-text">
+        <div>
+          <h1>{SITE.tagline}</h1>
+          <p class="hero-sub">{SITE.description}</p>
         </div>
-        {photo
-          ? <Image class="hero-cover hero-photo" src={photo.src} alt={photo.alt} widths={[640, 1000, 1400]} sizes="(max-width: 900px) 100vw, 600px" loading="eager" fetchpriority="high" />
-          : <Cover id={lead.id} cat={lead.data.category} word={lead.data.kicker} class="hero-cover" />}
-      </a>
+        <a class="lead" href={`/${lead.id}/`}>
+          {leadPhoto && <Image class="lead-img" src={leadPhoto.src} alt="" widths={[232, 348]} sizes="116px" loading="eager" />}
+          <div>
+            <h2 class="lead-title">{lead.data.title}</h2>
+            <span class="lead-go">Read the guide</span>
+          </div>
+        </a>
+      </div>
+      {heroDog && <Image class="hero-dog" src={heroDog} alt="A scruffy dog in a red bandana leaping to catch a tennis ball" widths={[480, 760, 1100, 1400]} sizes="(max-width: 860px) 100vw, 660px" loading="eager" fetchpriority="high" />}
     </div>
   </section>
-  <section class="section">
+  <section class="ask">
     <div class="wrap">
       <h2 class="section-title">What's on your mind?</h2>
-      <div class="chips">
+      <div class="bubbles">
         {questions.map(([q, id]) => <a href={`/${id}/`}>{q}</a>)}
       </div>
     </div>
@@ -46,15 +58,30 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
   <section class="section">
     <div class="wrap">
       <h2 class="section-title">New on Wunderbark</h2>
-      <div class="grid grid--3">{rest.map((p) => <PostCard post={p} />)}</div>
+      <div class="fresh">{fresh.map((p, i) => <PostCard post={p} sizes={i ? '(max-width: 960px) 50vw, 280px' : '(max-width: 960px) 50vw, 590px'} />)}</div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Pick a topic</h2>
+      <div class="aisles">
+        {aisles.map((a, i) => (
+          <div class:list={['aisle', `c-${a.key}`, i < 2 && 'aisle--wide']}>
+            <div class="aisle-text">
+              <h3>{CATEGORIES[a.key].label}</h3>
+              <ul>{a.picks.map((p) => <li><a href={`/${p.id}/`}>{p.data.title}</a></li>)}</ul>
+              <a class="aisle-all" href={`/category/${a.key}/`}>All {CATEGORIES[a.key].label.toLowerCase()} guides</a>
+            </div>
+            {a.dog && <Image class="aisle-dog" src={a.dog} alt="" widths={[320, 640]} sizes="300px" />}
+          </div>
+        ))}
+      </div>
     </div>
   </section>
   <section class="section">
-    <div class="wrap">
-      <div class="panel">
-        <h2 class="section-title" style="margin-bottom:10px">Answers first, then the detail</h2>
-        <p style="margin:0;max-width:760px">Every guide opens with a short answer you can act on today. Below it: the reasons, the research we read, and when to call your vet. <a href="/how-we-research/">How we research</a>.</p>
-      </div>
+    <div class="wrap promise">
+      <h2 class="section-title">Answers first, then the detail</h2>
+      <p>Every guide opens with a short answer you can act on today. Below it: the reasons, the research we read, and when to call your vet. <a href="/how-we-research/">How we research</a>.</p>
     </div>
   </section>
 </Base>
