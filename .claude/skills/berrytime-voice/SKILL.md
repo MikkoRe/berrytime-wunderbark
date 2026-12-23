@@ -27,4 +27,4 @@ Reader: US millennial, 28 to 42, good income, owns a dog, cares how the home loo
 ## Photos
 
 - Outside Pets, most photos have no dog. A dog may appear in at most 1 of a post's 3 photos, only where it feels natural and cozy, never as the subject (Mikko 2026-12-06). Pets posts may show dogs freely. Homepage hero: no dog.
-- Style: daylight, white or pale rooms, cobalt and butter-yellow props, plus one berry note (pink tulips, raspberries, a rose cushion) so photos sit well on the pink and lilac pages.
+- Style: "natural but clean", as set out under "Photo style" in the `autopublish` skill, section 4 (Mikko 2026-12-23). Always end prompts with the fixed Berrytime style text there. At most one color accent per photo (cobalt, butter yellow or a berry note), and vary it between posts.
