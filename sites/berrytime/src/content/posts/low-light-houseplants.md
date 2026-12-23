@@ -136,4 +136,4 @@ These are everyday nursery plants, so a local garden center is the easiest place
 
 ## Plants that need more light than you think
 
-A few popular plants want more light than a dim room can give. Illinois Extension rates fiddle leaf fig and rubber plant as medium, and jade plant, ponytail palm and English ivy as high or bright. Save those for a south or west window.
+A few popular plants want more light than a dim room can give. Illinois Extension rates fiddle leaf fig and rubber plant as medium, and jade plant, ponytail palm and English ivy as high or bright. Save those for a south or west window. A holiday cactus sits in between: our [Christmas cactus care](/christmas-cactus-care/) guide covers where to put one.
