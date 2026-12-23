@@ -34,18 +34,18 @@ Keep sessions to about five minutes. Use treats the size of a pea, and take them
 
 ## 10 easy dog tricks, in order
 
-| Trick | What to teach first | How long it takes |
+| Trick | Before you start | How long it takes |
 |---|---|---|
-| Touch | Nothing first | A day or two |
-| Spin | Nothing first | A few days |
-| Shake | Sit first | A few days |
-| Find it | Nothing first | A day |
-| Chin rest | Touch first | About a week |
-| Bow | Nothing first | About a week |
-| Crawl | Down first | About a week |
-| Play dead | Down first | One to two weeks |
-| Roll over | Down first | One to two weeks |
-| Tidy up | Drop it first | Two weeks or more |
+| Touch | Start from scratch | A day or two |
+| Spin | Start from scratch | A few days |
+| Shake | Teach "sit" first | A few days |
+| Find it | Start from scratch | A day |
+| Chin rest | Teach "touch" first | About a week |
+| Bow | Start from scratch | About a week |
+| Crawl | Teach "down" first | About a week |
+| Play dead | Teach "down" first | One to two weeks |
+| Roll over | Teach "down" first | One to two weeks |
+| Tidy up | Teach "drop it" first | Two weeks or more |
 
 Times are rough. Some dogs do three in an evening.
 
