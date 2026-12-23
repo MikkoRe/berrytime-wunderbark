@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import { CATEGORIES, type CategoryKey } from '../../site.config';
-import { allPosts, issueNumbers, type Post } from '../../lib/posts';
+import { allPosts, type Post } from '../../lib/posts';
 export async function getStaticPaths() {
   const posts = await allPosts();
   return (Object.keys(CATEGORIES) as CategoryKey[])
@@ -10,10 +10,9 @@ export async function getStaticPaths() {
     .filter((x) => x.props.list.length > 0);
 }
 const { cat, list } = Astro.props as { cat: CategoryKey; list: Post[] };
-const nos = issueNumbers(await allPosts());
 const c = CATEGORIES[cat];
 ---
-<Base title={c.label} description={c.blurb}>
-  <div class="wrap page-head"><h1>{c.label}</h1><p>{c.blurb}</p></div>
-  <section class="section"><div class="wrap grid">{list.map((p) => <PostCard post={p} no={nos.get(p.id)!} />)}</div></section>
+<Base title={c.label} description={c.blurb} cat={cat}>
+  <div class="field page-head"><div class="wrap"><h1>{c.label}</h1><p>{c.blurb}</p></div></div>
+  <section class="section"><div class="wrap grid">{list.map((p) => <PostCard post={p} label={false} />)}</div></section>
 </Base>

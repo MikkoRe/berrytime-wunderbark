@@ -12,5 +12,5 @@ const photo = isRootsLink(pick.link) ? rootsPhoto : undefined;
   <p class="pick-name">{pick.name}</p>
   <p class="pick-for"><span>Best for</span> {pick.bestFor}</p>
   {!compact && <ul class="pick-facts">{pick.facts.map((f) => <li>{f}</li>)}</ul>}
-  <a class="pick-cta" href={`/go/${pick.link}`}>See it at {pick.retailer} <span aria-hidden="true">↗</span></a>
+  <a class="pick-cta" href={`/go/${pick.link}`}>See it at {pick.retailer} <span class="ico ico--out" aria-hidden="true"></span></a>
 </aside>

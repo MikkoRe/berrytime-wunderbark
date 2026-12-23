@@ -7,6 +7,6 @@ const cats = Object.entries(CATEGORIES).filter(([k]) => used.has(k as any));
 ---
 <Page title="This page went for a walk" description="This page does not exist." noindex>
   <p>We could not find that page. It may have moved, or the link had a typo.</p>
-  <p>Try the <a href="/">latest issues</a>, or one of the sections:</p>
+  <p>Try the <a href="/">latest stories</a>, or one of the sections:</p>
   <ul>{cats.map(([k, c]) => <li><a href={`/category/${k}/`}>{c.label}</a></li>)}</ul>
 </Page>

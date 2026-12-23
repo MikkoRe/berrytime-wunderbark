@@ -4,7 +4,7 @@ Two content sites in one Astro monorepo, hosted on Cloudflare Pages.
 
 | Site | Folder | Design | Domain |
 |---|---|---|---|
-| Berrytime (lifestyle) | `sites/berrytime` | Pop Almanac | berrytime.com |
+| Berrytime (lifestyle) | `sites/berrytime` | Scalloped Table | berrytime.com |
 | Wunderbark (dogs) | `sites/wunderbark` | Fetch | wunderbark.com |
 
 Shared code: `packages/shared` (affiliate link rewriting, `links.json`).
