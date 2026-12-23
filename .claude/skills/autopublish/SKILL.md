@@ -52,10 +52,22 @@ Order is fixed: our writing rules (step 3), then the AI-tell pass, then SEO. Do 
 
 ## 4. Images (Higgsfield)
 
-- 3 per post: `hero.jpg` (16:9 or 3:2), `a.jpg`, `b.jpg`. Match the site's existing photo style (look at 2 existing heroes first). No text, logos or real brand packaging in images. Real Roots product photo only from `src/assets/roots/`.
+- 3 per post: `hero.jpg` (16:9 or 3:2), `a.jpg`, `b.jpg`. Follow "Photo style" below, not the look of older posts. No text, logos or real brand packaging in images. Real Roots product photo only from `src/assets/roots/`.
 - Berrytime dog rule (Mikko 2026-12-06): outside the Pets category, most photos have no dog. A dog may appear in at most 1 of a post's 3 photos, and only where it feels natural and adds coziness (a dog asleep on a sofa in a home post). Never a dog in every photo, never the dog as the subject. Pets posts may show dogs freely. Wunderbark is unaffected. Write this into each Berrytime prompt explicitly ("no dog" or "a dog resting in the background").
-- Generate with Higgsfield `generate_image_batch`, model `gpt_image_2_6`, quality high, 2k. Budget about 6 credits per post. Wait with `jobs_wait`.
-- Download with curl (this environment allows `d8j0ntlcm91z4.cloudfront.net`). Resize to max 1800 px wide, JPEG quality about 84, under 400 KB (Pillow is fine).
+- Photo style, "natural but clean" (Mikko 2026-12-23, both sites, new articles only; older photos stay): it should look like a good photo someone took at home, not a styled shoot.
+  - Light: ordinary daylight, bright enough to feel pleasant. No golden hour, sunbeams or dappled light. No gloom either.
+  - Setting: a real, lived-in, clean home. One or two everyday things left out (a mug, shoes, a leash). No dirt, stains, crumbs, peeling paint or worn-out furniture.
+  - Framing: candid and slightly off-center, some things cut off by the edge.
+  - Props: few, and not color-matched. At most one color accent per photo, and vary it between posts.
+  - Dogs: natural fur and relaxed posture, not posed for the camera.
+  - Keep printed matter (magazines, book spines, labels) out of the prompt; it comes out as garbled text.
+  - Prompt = scene first, then the site's fixed style text, word for word. Only the scene changes between images, so all photos on a site look like one magazine. Never name a real magazine, photographer or brand in a prompt.
+  - Scene: "[subject and action] in [clean, lived-in place], [one or two everyday details]." Add the dog rule for Berrytime.
+  - Berrytime style text: "Style: editorial photograph for a mainstream American home and lifestyle magazine. Bright, even, soft daylight from a large window, airy and fresh. White and pale walls, clear true-to-life colors, one cheerful color accent. Tidy but lived-in, simple composition with open space, eye-level, 50mm lens, gentle background blur, realistic textures. No golden light, no text or logos." For outdoor scenes, swap the window and wall wording for "Bright, even, soft daylight outdoors" and keep the rest.
+  - Wunderbark style text: "Style: candid documentary photograph for a dog owners' magazine. Soft ordinary daylight, natural colors. Clean, well-kept, lived-in setting. Dog at its own eye level, relaxed, natural fur, 35mm lens, off-center framing, realistic textures. No golden light, no dirt, no text or logos."
+  - Look at every image before using it. Regenerate once if it has garbled text, wrong anatomy, dirt or gloom.
+- Generate with Higgsfield `generate_image_batch`, model `nano_banana_2`, resolution `2k`, aspect_ratio `3:2`, `use_unlim: false`. 2 credits per image, about 6 per post. Wait with `jobs_wait`. Credits only through the connector: never drive Higgsfield's website, its Unlimited plan bans automated use.
+- Download with curl (this environment allows `d8j0ntlcm91z4.cloudfront.net`). Resize to max 1800 px wide, JPEG quality about 84, under 400 KB (Pillow is fine). Keep the AI label when saving: the PNG may carry an XMP tag ("Made with Google AI"), so pass it on with `im.save(out, quality=84, **({"xmp": x} if (x := src.info.get("xmp")) else {}))`, where `src` is the opened PNG.
 - Paths: `sites/<site>/src/assets/posts/<slug>/hero.jpg` (picked up by `src/lib/images.ts`), in-body as `![alt](../../assets/posts/<slug>/a.jpg)`. Alt text for the hero in `src/lib/image-alts.json`.
 - If the download is blocked (proxy 403), publish without images: CSS covers stand in. Log it in the Notion row Notes as `images pending` and carry on.
 
