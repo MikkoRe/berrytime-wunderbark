@@ -116,6 +116,8 @@ Biting has its own step-by-step method in our guide to [puppy biting](/puppy-bit
 - **Moving too fast.** If your puppy gets it wrong twice in a row, make it easier.
 - **Training a scared puppy.** If your puppy shows ears back, a tucked tail or stops taking treats, stop and make the situation easier. Our [guide to dog anxiety and stress](/dog-anxiety-and-stress/) covers the signs.
 
+Once the basics hold, these [easy dog tricks](/easy-dog-tricks/) use the same method and are more fun to show off.
+
 ## When to get help
 
 Most puppy training is well within reach of a patient owner. Talk to your vet or a reward-based trainer if your puppy growls, snaps or freezes when handled, guards food or toys, panics when left alone, or seems fearful of people or places. AVSAB suggests looking for trainers with credentials from programs such as the Karen Pryor Academy, the Academy for Dog Trainers or Fear Free, and steering clear of anyone who talks about "dominance" or being the "alpha".

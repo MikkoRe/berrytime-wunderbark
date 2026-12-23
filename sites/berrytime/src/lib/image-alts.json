@@ -162,5 +162,30 @@
   "hero": "A half undecorated Christmas tree beside an open box of ornaments and a coil of lights",
   "a": "String lights wrapped around cardboard beside glass ornaments in an egg carton",
   "b": "A bare Christmas tree lying at a snowy curb in front of a brick house"
+ },
+ "new-years-eve-dinner-ideas": {
+  "hero": "A small table set for New Year's Eve with candles, sliced steak, salad and bread by a window at dusk",
+  "a": "Cheese fondue with bread, potatoes, apples and broccoli for dipping",
+  "b": "Seared scallops with lemon and parsley in a cast iron skillet beside a bowl of linguine"
+ },
+ "new-years-good-luck-food": {
+  "hero": "Black-eyed peas with rice and ham, collard greens and cornbread on a yellow linen cloth with pink tulips",
+  "a": "Two glass coupes of green grapes on a marble windowsill at dusk",
+  "b": "Lentils with slices of pork sausage and parsley in a white bowl"
+ },
+ "new-years-eve-outfits": {
+  "hero": "A person in a dark blue velvet blazer, cream silk camisole and dark jeans holding a coupe glass",
+  "a": "A satin midi skirt, ivory sweater, block heels and a raspberry clutch laid out on a bed",
+  "b": "A black slip dress, a sequin skirt, a camel coat and a blue satin shirt on a wooden rail"
+ },
+ "vision-board-ideas": {
+  "hero": "A cork vision board with pinned photos of a kitchen, a beach path, running shoes, soup and books",
+  "a": "Hands cutting pictures from magazines at a table with coffee and raspberries",
+  "b": "An open blank notebook and pencil on a windowsill beside a framed mountain photo"
+ },
+ "declutter-checklist": {
+  "hero": "A half-emptied hallway closet with coats, folded sweaters and three open boxes on the floor",
+  "a": "A kitchen drawer being sorted, with duplicate utensils set aside on a yellow towel",
+  "b": "A person in a blue coat carrying a donation box and a full tote out of the front door"
  }
 }

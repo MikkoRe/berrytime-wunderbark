@@ -282,3 +282,27 @@ a:hover > .ph img { transform: scale(1.035); }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   @view-transition { navigation: none; }
 }
+
+/* New Year campaign: homepage feature and /new-year/ */
+.new-year { --field: var(--ink); --deep: var(--pink); color: #fff; }
+.new-year .card, .new-year .shelf-head { --deep: var(--pink); }
+.new-year .shelf-all { color: var(--pink); }
+.new-year :focus-visible { outline-color: var(--pink); }
+.lead + .new-year { padding-top: 84px; }
+.evening, .weeks { margin: 0; padding: 0; list-style: none; }
+.evening { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
+.evening b { display: block; margin-bottom: 6px; font: 400 32px/1.1 var(--display); color: var(--berry); }
+.evening span { font-size: 19px; line-height: 1.45; }
+.weeks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+.weeks li { display: flex; flex-direction: column; }
+.weeks h3 { margin: 0 0 8px; font-size: 27px; line-height: 1.15; }
+.weeks p { margin: 0 0 8px; font-size: 18px; line-height: 1.5; }
+.weeks a { display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; font-weight: 700; color: var(--berry); text-decoration: underline 1.5px; text-underline-offset: 4px; }
+@media (max-width: 860px) {
+  .lead + .new-year { padding-top: 60px; }
+  .evening { grid-template-columns: 1fr; gap: 16px; }
+  .evening li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: baseline; }
+  .evening b { margin: 0; font-size: 23px; }
+  .evening span { font-size: 18px; }
+  .weeks { grid-template-columns: 1fr; gap: 22px; }
+}

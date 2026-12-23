@@ -7,10 +7,12 @@ import { heroOf } from '../lib/images';
 import { SITE, CATEGORIES, type CategoryKey } from '../site.config';
 import { allPosts, leadPost } from '../lib/posts';
 import { thisMonth } from '../lib/months';
+import { newYearIsOn, newYearPicks } from '../lib/new-year';
 const posts = await allPosts();
-const lead = leadPost(posts);
+const newYear = newYearIsOn() ? newYearPicks(posts).lead : [];
+const lead = leadPost(posts.filter((p) => !newYear.includes(p)));
 const photo = heroOf(lead.id);
-const rest = posts.filter((p) => p.id !== lead.id);
+const rest = posts.filter((p) => p.id !== lead.id && !newYear.includes(p));
 const [first, ...list] = rest.slice(0, 5);
 // Each post appears once: shelves show the newest three not already above.
 const shown = new Set([lead, first, ...list].filter(Boolean).map((p) => p.id));
@@ -37,6 +39,17 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
       </div>
     </a>
   </section>
+  {newYear.length > 0 && (
+    <section class="section field new-year shelf">
+      <div class="wrap">
+        <div class="shelf-head">
+          <h2 class="section-title">New Year, at home</h2>
+          <a class="shelf-all" href="/new-year/">See the whole plan</a>
+        </div>
+        <div class="grid">{newYear.map((p) => <PostCard post={p} label={false} />)}</div>
+      </div>
+    </section>
+  )}
   {first && (
     <section class="section">
       <div class="wrap">

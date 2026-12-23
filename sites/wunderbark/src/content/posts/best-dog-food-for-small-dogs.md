@@ -49,7 +49,7 @@ Calories come from each brand's product page or retail label listing, checked De
 
 VCA calls a dog small or toy if it weighs up to 20 lb (9 kg) as an adult. These dogs differ from big ones in energy use, stomach size and teeth.
 
-**They burn more per pound.** Vets estimate a dog's resting energy needs with the formula 70 × (body weight in kg)^0.75, explained in [Today's Veterinary Nurse](https://todaysveterinarynurse.com/nutrition/veterinary-nutrition-math/). Run the math and a 10 lb (4.5 kg) dog needs about 218 kcal a day at rest, roughly 22 kcal per pound. A 60 lb (27 kg) dog needs about 834 kcal, roughly 14 kcal per pound. The small dog needs about half again as many calories for each pound of body.
+**They burn more per pound.** Vets estimate a dog's resting energy needs with the formula 70 × (body weight in kg)^0.75, explained in [Today's Veterinary Nurse](https://todaysveterinarynurse.com/nutrition/veterinary-nutrition-math/). Run the math and a 10 lb (4.5 kg) dog needs about 218 kcal a day at rest, roughly 22 kcal per pound. A 60 lb (27 kg) dog needs about 834 kcal, roughly 14 kcal per pound. (For a dog who needs to slim down, use the numbers in our [dog weight loss plan](/dog-weight-loss/).) The small dog needs about half again as many calories for each pound of body.
 
 **They have small stomachs.** [VCA's guide to toy and small dog nutrition](https://vcahospitals.com/know-your-pet/nutritional-considerations-for-toy-and-small-dogs) says these dogs need nutrient-dense food so they can eat enough calories without a big meal. That is why small-breed formulas are usually higher in fat and calories per cup.
 
