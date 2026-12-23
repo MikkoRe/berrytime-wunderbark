@@ -109,5 +109,30 @@
   "hero": "A black and tan German Shepherd lying on a sunny porch beside a bowl of kibble",
   "a": "A German Shepherd eating from a slow feeder bowl placed flat on the floor",
   "b": "A young German Shepherd puppy with one floppy ear standing beside an adult Shepherd in a field"
+ },
+ "dogs-and-fireworks": {
+  "hero": "A brown and white dog on a sky-blue blanket taking a treat from its owner in a lamplit room with closed curtains",
+  "a": "A person in a marigold jacket walking a small dog on a leash in low afternoon sun",
+  "b": "A beagle resting in an open crate with a sky-blue blanket draped over it and a fan nearby"
+ },
+ "how-cold-is-too-cold-for-dogs": {
+  "hero": "A short-haired tan dog in a sky-blue winter coat lifting a paw on a snowy path",
+  "a": "Hands wiping a dog's snowy paw with a sky-blue towel in an entryway",
+  "b": "A thick-coated dog in the snow while its owner calls from an open back door"
+ },
+ "dog-weight-loss": {
+  "hero": "A yellow Labrador watching its owner weigh kibble in a sky-blue bowl on a kitchen scale",
+  "a": "Hands resting on the sides of a chocolate Labrador's chest to feel for the ribs",
+  "b": "Small bowls of green beans, carrot coins and cucumber with a dog's nose at the counter edge"
+ },
+ "easy-dog-tricks": {
+  "hero": "A scruffy black and white dog giving its paw to its owner on a living room floor",
+  "a": "A corgi turning in a circle to follow a treat on a wooden floor",
+  "b": "A golden retriever touching its nose to an open palm in a hallway"
+ },
+ "how-often-should-a-dog-go-to-the-vet": {
+  "hero": "A spaniel mix having its heart checked with a stethoscope while its owner rests a hand on its shoulder",
+  "a": "A small puppy with a sky-blue leash sitting beside its owner in a waiting room",
+  "b": "An older dog resting its head in its owner's lap while they write notes at a kitchen table"
  }
 }

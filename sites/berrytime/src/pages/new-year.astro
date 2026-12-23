@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { allPosts } from '../lib/posts';
+import { newYearPicks } from '../lib/new-year';
+const { eve, january } = newYearPicks(await allPosts());
+const evening = [
+  ['Noon', 'Set the table, salt the steak and put the drinks in the fridge.'],
+  ['6:30', 'Get dressed, even if nobody but you will see it.'],
+  ['8:00', 'Sit down to dinner with your phone in another room.'],
+  ['10:00', 'Play one record or one round of cards. Skip the countdown shows until eleven.'],
+  ['11:30', 'Bring out something small to eat and count 12 grapes into each glass.'],
+  ['Midnight', 'Open the window for a minute and let the old year out.'],
+];
+const weeks = [
+  ['Clear', 'One drawer a day, starting in the bathroom.', '/declutter-checklist/', 'Use the checklist'],
+  ['Choose', 'Three things you want this year, with a next step for each.', '/vision-board-ideas/', 'Make a board'],
+  ['Slow down', 'Two quiet hours on Sunday that set up the whole week.', '/sunday-reset/', 'Try the Sunday reset'],
+  ['Get cozy', 'Candles, a good throw and an early night, twice this week.', '/hygge-meaning/', 'Read about hygge'],
+];
+---
+<Base title="New Year at Home: The Night and the Month After" description="A New Year plan for people who like being home: an easy evening on the 31st, a lucky lunch on January 1 and four small weeks to start the year.">
+  <div class="field page-head"><div class="wrap"><h1>New Year, at home</h1><p>An easy night on the 31st, a lucky lunch on the 1st, and four small weeks after that.</p></div></div>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">The evening, hour by hour</h2>
+      <ol class="evening">{evening.map(([time, text]) => <li><b>{time}</b><span>{text}</span></li>)}</ol>
+    </div>
+  </section>
+  <section class="section field new-year">
+    <div class="wrap">
+      <h2 class="section-title">For the 31st and the 1st</h2>
+      <div class="grid">{eve.map((p) => <PostCard post={p} label={false} />)}</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">January in four small weeks</h2>
+      <ol class="weeks">{weeks.map(([name, text, href, cta]) => <li><h3>{name}</h3><p>{text}</p><a href={href}>{cta}</a></li>)}</ol>
+    </div>
+  </section>
+  <section class="section field" data-cat="home">
+    <div class="wrap">
+      <h2 class="section-title">For the rest of January</h2>
+      <div class="grid">{january.map((p) => <PostCard post={p} label={false} />)}</div>
+    </div>
+  </section>
+</Base>

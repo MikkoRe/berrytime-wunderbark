@@ -1,13 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
+import BallDrop from '../components/BallDrop.astro';
 import { Image } from 'astro:assets';
 import { dogOf, heroOf } from '../lib/images';
 import { SITE, CATEGORIES, type CategoryKey } from '../site.config';
 import { allPosts } from '../lib/posts';
+import { newYearIsOn, newYearPicks } from '../lib/new-year';
 const posts = await allPosts();
-const lead = posts.find((p) => p.data.featured) ?? posts.find((p) => p.data.category === 'health') ?? posts[0];
-const rest = posts.filter((p) => p.id !== lead.id);
+const newYear = newYearIsOn() ? newYearPicks(posts).lead : [];
+const lead = posts.find((p) => p.data.featured) ?? posts.find((p) => p.data.category === 'health' && !newYear.includes(p)) ?? posts[0];
+const rest = posts.filter((p) => p.id !== lead.id && !newYear.includes(p));
 // The questions people actually type, mapped to the guide that answers them.
 const questions = [
   ['When is my dog a senior?', 'when-is-a-dog-a-senior'],
@@ -47,6 +50,21 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SI
       {heroDog && <Image class="hero-dog" src={heroDog} alt="A scruffy dog in a red bandana leaping to catch a tennis ball" widths={[480, 760, 1100, 1400]} sizes="(max-width: 860px) 100vw, 660px" loading="eager" fetchpriority="high" />}
     </div>
   </section>
+  {newYear.length > 0 && (
+    <section class="new-year">
+      <div class="wrap">
+        <div class="ny-head">
+          <div class="ny-text">
+            <h2>New Year with your dog</h2>
+            <p>A calm night on the 31st, then four small promises that are easy to keep.</p>
+            <a class="ny-go" href="/new-year/">See the New Year plan</a>
+          </div>
+          <BallDrop />
+        </div>
+        <div class="grid">{newYear.map((p) => <PostCard post={p} />)}</div>
+      </div>
+    </section>
+  )}
   <section class="ask">
     <div class="wrap">
       <h2 class="section-title">What's on your mind?</h2>

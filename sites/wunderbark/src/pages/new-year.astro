@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import BallDrop from '../components/BallDrop.astro';
+import { allPosts } from '../lib/posts';
+import { newYearPicks } from '../lib/new-year';
+const { eve, january } = newYearPicks(await allPosts());
+const tonight = [
+  'Take the long walk in the afternoon, on a leash, before the first fireworks.',
+  'Close the curtains and set up a bed in an inner room with the TV or a fan on.',
+  'Put guests\' bags, glasses and party snacks where your dog can\'t reach them.',
+  'Give a treat after each bang, and stay close if your dog wants company.',
+  'Keep the leash on for the last toilet trip, even in a fenced yard.',
+];
+const resolutions = [
+  ['Book the checkup', 'Once a year for most adults and twice for seniors. It takes one phone call.', '/how-often-should-a-dog-go-to-the-vet/', 'See the schedule'],
+  ['Weigh the food', 'A kitchen scale beats a scoop, and your dog will never know.', '/dog-weight-loss/', 'Do the math'],
+  ['Teach one new trick', 'Five minutes a day. Start with a nose touch.', '/easy-dog-tricks/', 'Pick a trick'],
+  ['Learn the quiet signs of pain', 'Sleeping more and skipping the stairs can both mean something hurts.', '/how-to-tell-if-dog-is-in-pain/', 'Know the signs'],
+];
+---
+<Base title="New Year With Your Dog: A Calm Night, a Good Year" description="A New Year plan for dog owners: five steps for a calm New Year's Eve with fireworks outside, then four small resolutions you and your dog can keep.">
+  <header class="cat-head new-year">
+    <div class="wrap">
+      <div class="cat-text"><h1>New Year with your dog</h1><p>A calm night on the 31st, then four small promises that are easy to keep.</p></div>
+      <BallDrop />
+    </div>
+  </header>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">New Year's Eve in five steps</h2>
+      <ol class="steps">{tonight.map((t) => <li>{t}</li>)}</ol>
+      <div class="grid">{eve.map((p) => <PostCard post={p} />)}</div>
+    </div>
+  </section>
+  <section class="ask resolutions">
+    <div class="wrap">
+      <h2 class="section-title">Four resolutions you can keep</h2>
+      <ul>{resolutions.map(([name, text, href, cta]) => <li><h3>{name}</h3><p>{text}</p><a href={href}>{cta}</a></li>)}</ul>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2 class="section-title">Start with these</h2>
+      <div class="grid">{january.map((p) => <PostCard post={p} />)}</div>
+    </div>
+  </section>
+</Base>

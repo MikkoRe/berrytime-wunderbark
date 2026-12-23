@@ -55,7 +55,7 @@ A tired dog is calmer, and sniffing is especially settling. Let at least one wal
 
 ### 3. A safe spot
 
-A covered crate or quiet corner with a bed, away from foot traffic. During storms or fireworks, this is where your dog goes, with the curtains closed and some background noise.
+A covered crate or quiet corner with a bed, away from foot traffic. During storms or fireworks, this is where your dog goes, with the curtains closed and some background noise. For the big nights, follow our [plan for dogs and fireworks](/dogs-and-fireworks/).
 
 ### 4. Gradual practice
 

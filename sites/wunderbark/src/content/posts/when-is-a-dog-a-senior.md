@@ -41,7 +41,7 @@ When a dog is considered a senior depends mostly on size, because big dogs age f
 | Large | 51 to 90 lb | 6 to 8 years | 10 to 12 years |
 | Giant | Over 90 lb | 5 to 6 years | 7 to 10 years |
 
-These are rough ranges. Breed, genetics and health matter. Your vet can tell you where your own dog sits.
+These are rough ranges. Breed, genetics and health matter. Your vet can tell you where your own dog sits, and here is [how often a dog should go to the vet](/how-often-should-a-dog-go-to-the-vet/) at each stage.
 
 ## The early signs of aging
 

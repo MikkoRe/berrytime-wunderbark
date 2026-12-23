@@ -102,6 +102,7 @@ Copy this into your notes and reuse it every week.
 
 - **Same time, every week.** A reset you do whenever you feel like it becomes one you never do. Put it in the calendar like a meeting.
 - **Lower the bar.** Some Sundays you will only do the laundry and the fridge. That still counts.
+- **Clear one spot.** If the tidying never ends, there's too much stuff. Take one room a week from our [declutter checklist](/declutter-checklist/).
 - **Make it pleasant.** Music or a podcast on, a good coffee, the windows open if the weather allows. If you have a dog, the morning walk is a natural starting line.
 - **Stop at the timer.** The jobs will always expand to fill the day. Leave the rest for next week.
 - **Skip the aesthetic.** You don't need matching bins or a labelled pantry to get the laundry done.

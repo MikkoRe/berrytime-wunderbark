@@ -88,4 +88,4 @@ Shake the first three with ice, strain into a highball, top with soda. Smoky and
 
 Keep the grapes, raisins, xylitol-sweetened syrups and chocolate garnishes off low coffee tables. They are toxic to dogs, and a curious nose finds party snacks fast.
 
-Doing the full month? Pair it with our [January reset](/january-reset-with-your-dog/).
+Still planning the 31st? Here are our [New Year's Eve dinner ideas](/new-years-eve-dinner-ideas/). Doing the full month? Pair it with our [January reset](/january-reset-with-your-dog/).
