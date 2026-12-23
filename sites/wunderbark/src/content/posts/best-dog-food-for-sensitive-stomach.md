@@ -109,7 +109,7 @@ A sudden change can upset any gut, and a sensitive one more so.
 
 1. **Go slow.** Purina advises 7 to 10 days and Hill's 7. Each day feed a little less of the old food and a little more of the new.
 2. **Split meals.** VCA suggests smaller, more frequent meals during an upset, such as four small meals instead of two.
-3. **Drop the extras.** No table scraps or new treats while you assess the food.
+3. **Drop the extras.** No table scraps or new treats while you assess the food. At the holidays that includes [ham](/can-dogs-eat-ham/) and [turkey](/can-dogs-eat-turkey/).
 4. **Keep a diary.** Note what your dog ate, how much was left and what the stool looked like. VCA recommends weighing food on a kitchen scale.
 5. **Give it time.** Judge a new food after a few weeks of steady feeding.
 

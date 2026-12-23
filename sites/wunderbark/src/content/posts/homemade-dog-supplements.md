@@ -59,7 +59,7 @@ If you want omega-3s for skin, coat or joints, a measured fish oil is easier to 
 
 **Guessed calcium.** Ground eggshell is a popular DIY calcium source, and it can be part of a balanced recipe. Too little calcium in a meat-heavy diet, or too much for a growing puppy, both cause problems. Use it only in the amount a balanced recipe specifies.
 
-**Grapes and raisins.** Sometimes tossed in as "fruit." The ASPCA lists them as a risk for kidney damage in dogs.
+**Grapes and raisins.** Sometimes tossed in as "fruit." The ASPCA lists them as a risk for kidney damage in dogs. [Plain cranberries](/can-dogs-eat-cranberries/) are a safer berry, and check any [gingerbread](/can-dogs-eat-gingerbread/) for raisins.
 
 ## If you cook your dog's whole diet
 

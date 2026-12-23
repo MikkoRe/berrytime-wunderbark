@@ -112,7 +112,7 @@ You don't need to buy anything for the top tier:
 - **Cheese.** A tiny cube is plenty. Some dogs don't handle dairy well, so start small.
 - **Part of the puppy's dinner.** The cheapest option for easy skills. Measure the day's kibble in the morning and train out of that.
 
-Avoid anything with onion, garlic, grapes, raisins, xylitol or chocolate, which are toxic to dogs.
+Avoid anything with onion, garlic, grapes, raisins, xylitol or chocolate, which are toxic to dogs. If yours got into some, see what to do when a [dog ate chocolate](/dog-ate-chocolate/) or [peppermint candy](/can-dogs-have-peppermint/).
 
 ## How many treats can a puppy have a day?
 

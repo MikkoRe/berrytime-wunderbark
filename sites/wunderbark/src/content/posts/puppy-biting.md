@@ -52,7 +52,7 @@ Puppies need 18 to 20 hours of sleep a day. If biting ramps up, it is usually na
 
 ### 5. Give the teeth a job
 
-Frozen chew toys, a stuffed [KONG Puppy](/go/amazon-kong-puppy) or a lick mat give teething gums relief and use up energy.
+Puppies also chew houseplants and tree branches in December, so read up on [poinsettias](/are-poinsettias-poisonous-to-dogs/) and [Christmas trees](/are-christmas-trees-toxic-to-dogs/). Frozen chew toys, a stuffed [KONG Puppy](/go/amazon-kong-puppy) or a lick mat give teething gums relief and use up energy.
 
 ## What not to do
 
