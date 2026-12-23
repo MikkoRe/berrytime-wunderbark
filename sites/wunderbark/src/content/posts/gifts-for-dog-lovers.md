@@ -55,7 +55,7 @@ Skip the paw-print mug. The best gifts for dog lovers make the walk, the mess or
 
 - **[BarkBox](/go/barkbox)**, a monthly box of themed toys and treats. Super Chewer boxes for toy destroyers.
 - **[A puzzle feeder](/go/amazon-outward-hound-puzzle)** to slow down fast eaters.
-- **A custom portrait** from an independent artist.
+- **A custom portrait** from an independent artist, or a framed photo you took yourself. Our tips for [dog Christmas photos](/dog-christmas-photos/) work with a phone.
 
 ## Gift tips
 

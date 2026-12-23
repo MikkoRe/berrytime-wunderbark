@@ -19,6 +19,8 @@ faqs:
 
 In week one, use these puppy training techniques to build a routine; tricks can wait. Start with the puppy's name, where to pee and a crate that feels safe.
 
+Bringing a puppy home over the holidays? Our [Christmas puppy plan](/christmas-puppy/) covers visitors, the first night and cold potty trips.
+
 ## How every session works
 
 - **Short.** Three to five minutes, five or six times a day.
