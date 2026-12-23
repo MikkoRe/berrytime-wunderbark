@@ -31,8 +31,8 @@ The sites are independent-looking. Roots Pet is one option among several, never 
 6. Benefits language only: "supports". No disease claims, no "cures", "treats", "prevents", "heals". Never call an ingredient an "active".
 7. Only facts from `references/roots-facts.md`. If you need a fact that is not there, leave it out and flag it.
 8. Link `/go/roots-lv`. The build adds UTM (campaign = slug) and `rel="sponsored nofollow noopener"`.
-9. Set `roots: true` in frontmatter so the post shows the disclosure line once one is set in `site.config.ts`.
-10. No Roots ownership disclosure (Mikko, 2026-12-04 13:30 UTC, risk accepted). See `docs/decisions.md` for the FTC risk. Do not add any wording that implies independence ("we are not paid", "unbiased", "independent review") on a post with Roots.
+9. Set `roots: true` in frontmatter so Roots posts can be counted and found.
+10. The Roots relationship is disclosed in the site footer (`SITE.sisterBrandLine`, Mikko 2026-12-23, see `docs/decisions.md`). Never remove that line, and don't add a second one inside posts. Do not add any wording that implies independence ("we are not paid", "unbiased", "independent review") on a post with Roots.
 
 ## Article structure
 

@@ -8,8 +8,10 @@ export const SITE = {
   affiliateLine: 'We may earn a commission when you buy through links on this site.',
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',
   // Shown on posts with frontmatter roots: true. Empty string = no line.
-  // Decided 2026-12-04: no Roots disclosure (FTC 16 CFR 465.6 risk accepted), see docs/decisions.md.
+  // Left empty: the disclosure is the footer line below, see docs/decisions.md.
   rootsLine: '',
+  // Site-wide footer line (Mikko, 2026-12-23). Do not remove while any post recommends Roots Pet.
+  sisterBrandLine: 'Roots Pet is a sister brand of Berrytime.',
 };
 
 export const CATEGORIES = {

@@ -9,8 +9,10 @@ export const SITE = {
   postAffiliateLine: 'This article contains affiliate links. We may earn a commission at no extra cost to you.',
   healthLine: 'General information, not a diagnosis. If something seems wrong with your dog, call your vet.',
   // Shown on posts with frontmatter roots: true. Empty string = no line.
-  // Decided 2026-12-04: no Roots disclosure (FTC 16 CFR 465.6 risk accepted), see docs/decisions.md.
+  // Left empty: the disclosure is the footer line below, see docs/decisions.md.
   rootsLine: '',
+  // Site-wide footer line (Mikko, 2026-12-23). Do not remove while any post recommends Roots Pet.
+  sisterBrandLine: 'Roots Pet is a sister brand of Wunderbark.',
 };
 
 export const CATEGORIES = {

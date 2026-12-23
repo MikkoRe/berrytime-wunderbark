@@ -26,5 +26,5 @@ Replace the plain brand URL with the network deep link (Impact, CJ, Awin, Partne
 ## Disclosure
 
 - Footer line on every page, and a post line on every post with any `/go/` link (automatic).
-- No Roots-specific line today. Toggle is `SITE.rootsLine` in each site's `src/site.config.ts`.
+- Roots: the footer says Roots Pet is a sister brand (`SITE.sisterBrandLine` in each site's `src/site.config.ts`). No line inside posts; `SITE.rootsLine` stays empty.
 - Payee: TMI Mikko Revonniemi; public publisher name Kettle & Pine Publishing. Sign-up answers in `docs/affiliate-signup-checklist.md`.

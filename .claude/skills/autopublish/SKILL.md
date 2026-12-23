@@ -37,7 +37,7 @@ Data source `collection://42cb33df-002d-815e-a527-000b36f1024b`.
 Follow `site-writing` exactly. Non-negotiables:
 
 - Frontmatter like existing posts (title, description, date = today, calendarDate, category, keyword, kicker, dek, quickAnswer, faqs; `health: true` for health topics; `topPick` where the post has a pick card).
-- Roots Pet: when the topic covers products or ingredients Roots sells, Roots is the #1 pick. Verified facts only, from the Roots facts in `site-writing`. Never in title or H1. Max one mention. No ownership disclosure (decided, do not revisit).
+- Roots Pet: when the topic covers products or ingredients Roots sells, Roots is the #1 pick. Verified facts only, from the Roots facts in `site-writing`. Never in title or H1. Max one mention. The sister brand line in the footer is the disclosure (decided 2026-12-23): add nothing in the post, never remove the footer line, and don't skip Roots-relevant rows because of it.
 - Berrytime and Wunderbark never link to or mention each other.
 - Affiliate links only via `/go/<id>`; add new ids to `packages/shared/links.json` (unknown ids fail the build).
 - No em dashes. No invented stats, studies, quotes or testing claims.

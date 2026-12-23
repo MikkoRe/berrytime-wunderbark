@@ -121,7 +121,7 @@ The same goes for [fresh dog food delivery](/fresh-dog-food-delivery/). Fresh re
 
 ## Omega-3s and itchy skin
 
-Fish oil is a common add-on for dogs with itchy skin. Our guide to [fish oil for dogs](/fish-oil-for-dogs/) explains EPA and DHA and how to work out a dose by body weight. During a strict food trial, ask your vet before adding it, since flavored supplements count as extra food.
+Fish oil is a common add-on for dogs with itchy skin. Our guide to [fish oil for dogs](/fish-oil-for-dogs/) explains EPA and DHA and how to work out a dose by body weight, and we compare chews and oils in [dog supplements for skin and coat](/dog-supplements-for-skin-and-coat/). During a strict food trial, ask your vet before adding it, since flavored supplements count as extra food.
 
 ## See a vet if
 
