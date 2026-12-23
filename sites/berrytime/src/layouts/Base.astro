@@ -1,12 +1,12 @@
 ---
-import '@fontsource-variable/bricolage-grotesque/opsz.css';
-import '@fontsource-variable/source-serif-4/opsz.css';
-import '@fontsource-variable/source-serif-4/opsz-italic.css';
+import '@fontsource/yeseva-one/latin.css';
+import '@fontsource-variable/hanken-grotesk/wght.css';
+import displayFont from '@fontsource/yeseva-one/files/yeseva-one-latin-400-normal.woff2?url';
 import '../styles/theme.css';
 import { SITE, CATEGORIES } from '../site.config';
 import { allPosts } from '../lib/posts';
-interface Props { title: string; description: string; type?: 'website' | 'article'; jsonld?: object[]; noindex?: boolean }
-const { title, description, type = 'website', jsonld = [], noindex = false } = Astro.props;
+interface Props { title: string; description: string; type?: 'website' | 'article'; jsonld?: object[]; noindex?: boolean; cat?: string }
+const { title, description, type = 'website', jsonld = [], noindex = false, cat } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE.url).toString();
 const fullTitle = title === SITE.name ? `${SITE.name}: ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const posts = await allPosts();
@@ -29,27 +29,28 @@ const path = Astro.url.pathname;
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
-<body>
+<body data-cat={cat}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/">berrytime<span>.</span></a>
+      <a class="logo" href="/">berrytime</a>
       <p class="strap">{SITE.tagline}</p>
       <nav class="nav" aria-label="Sections">
-        {nav.filter(([k]) => k !== 'gifts').map(([k, c]) => <a href={`/category/${k}/`} aria-current={path.startsWith(`/category/${k}/`) ? 'page' : undefined}>{c.label}</a>)}
-        <a class="nav-cta" href="/category/gifts/">Gift guides</a>
+        {nav.map(([k, c]) => <a href={`/category/${k}/`} data-cat={k} aria-current={path.startsWith(`/category/${k}/`) ? 'page' : undefined}>{c.label}</a>)}
       </nav>
     </div>
   </header>
   <main id="main"><slot /></main>
   <footer class="site-footer">
     <div class="wrap">
-      <a class="logo" href="/">berrytime<span>.</span></a>
+      <a class="logo" href="/">berrytime</a>
       <nav aria-label="Footer">
         <a href="/about/">About</a>
         <a href="/how-we-pick/">How we pick</a>

@@ -1,10 +1,6 @@
 ---
-import { catCover, pad } from '../lib/posts';
-interface Props { cat: string; word: string; no: number; class?: string }
-const { cat, word, no, class: cls = '' } = Astro.props;
-const c = catCover(cat);
+// Stand-in for posts published without a photo: the kicker on the section color.
+interface Props { cat: string; word: string }
+const { cat, word } = Astro.props;
 ---
-<div class={`cover ${cls}`} style={`--cbg:${c.bg};--cfg:${c.fg}`} aria-hidden="true">
-  <span class="cover-no">No.&nbsp;{pad(no)}</span>
-  <span class="cover-word">{word}</span>
-</div>
+<div class="cover" data-cat={cat} aria-hidden="true">{word}</div>
