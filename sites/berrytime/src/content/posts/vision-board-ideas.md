@@ -59,7 +59,7 @@ So for every picture of the ending, add one of the doing: the running shoes as w
 
 ## Five formats, from tidy to messy
 
-- **Cork board.** The best one for changing your mind. Pins move, glue doesn't.
+- **Cork board.** Good for people who change their minds, because you can move a pin.
 - **One page in a notebook.** Private and quick, and it travels with you.
 - **Phone wallpaper.** A grid of four photos you'll see many times a day. Change it each season so you don't stop noticing it.
 - **The inside of a cupboard door.** Good for renters and people who don't want to explain it to guests.

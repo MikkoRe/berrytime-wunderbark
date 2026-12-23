@@ -111,4 +111,4 @@ For gifts, the present did its job the day you got it. You can pass it on.
 
 Put the donation box in the car the same day. Call ahead about furniture and electronics, since many charities no longer take them, and give away only what you'd hand to a friend. Ask for a receipt if you itemize.
 
-Then leave one shelf empty on purpose. Next week, spend ten minutes of your [Sunday reset](/sunday-reset/) walking through with a basket, and the house will still look like this in March.
+Then leave one shelf empty on purpose. Next week, spend ten minutes of your [Sunday reset](/sunday-reset/) walking through with a basket, and put back whatever has wandered.

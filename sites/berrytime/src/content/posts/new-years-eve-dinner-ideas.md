@@ -18,7 +18,7 @@ faqs:
     a: "Dessert, dips, salad dressing, soup and chili can all be made on December 30. Slice bread, wash greens and chill drinks in the morning. Leave only the steak, scallops or pasta for the evening."
 ---
 
-The best New Year's Eve dinner ideas have one good thing in the pan and everything else done by six. Steak for two, a pot of fondue, a potato bar for a crowd: choose by how many people are coming and how late you want to be cooking.
+Everyone is hungry by seven and midnight is five hours off. These New Year's Eve dinner ideas keep one good thing in the pan and get everything else done by six, so you can sit down with your guests. Choose by how many people are coming and how late you want to be cooking.
 
 ## Pick your menu
 

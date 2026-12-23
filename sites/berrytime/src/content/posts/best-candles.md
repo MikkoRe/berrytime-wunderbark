@@ -111,4 +111,4 @@ Every brand above prints much the same care advice:
 - **Keep it out of drafts and away from pets and kids.** Jo Malone and Public Goods both print that on the label. A coffee table at tail height is the wrong spot.
 - **Put it out with a snuffer or the lid,** and stop when about 1/4 inch of wax is left.
 
-A candle is the easiest piece of [hygge](/hygge-meaning/) you can buy, and lighting one is a good last step in a [Sunday reset](/sunday-reset/). If it's a gift, pair it with a stack of thick [bath towels](/best-bath-towels/).
+A candle is the easiest piece of [hygge](/hygge-meaning/) you can buy, and lighting one is a good last step in a [Sunday reset](/sunday-reset/). If it's a gift, see [how to wrap a present](/how-to-wrap-a-present/) without a box, or pair it with a stack of thick [bath towels](/best-bath-towels/).

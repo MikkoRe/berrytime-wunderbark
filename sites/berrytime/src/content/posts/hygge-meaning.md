@@ -51,14 +51,14 @@ Pick two or three for this week.
 
 1. **Turn off the big light.** Use lamps at eye level or lower, and a few candles. Unscented [beeswax candles](/go/amazon-beeswax-candles) burn slowly and won't fight with dinner. For the rest of the evening, our [best candles](/best-candles/) are sorted by scent.
 2. **Keep one blanket where you sit.** Leave a [washable throw](/go/amazon-washable-throw) on the sofa, or pick one from our [best throw blankets](/best-throw-blankets/). If you want the heavier, hug-like version, our guide to [weighted blankets for winter couch nights](/best-weighted-blankets/) covers which ones look good left out.
-3. **Cook something slow.** Soup, a stew, a loaf of bread, a tray of cinnamon buns. The house smells good for hours, and people stay for seconds. Cooking together is also the best of our [Valentine's gifts for him](/valentines-gifts-for-him/).
+3. **Cook something slow.** Soup, a stew, a loaf of bread, a tray of cinnamon buns. The house smells good for hours, and people stay for seconds. On a night with no cooking, a [simmer pot](/simmer-pot-recipes/) does the smelling-good part. Cooking together is also the best of our [Valentine's gifts for him](/valentines-gifts-for-him/).
 4. **Invite three people, not twelve.** Hygge is small. A table of four is easier to relax at than a party.
 5. **Make phones boring.** A basket by the door, or just a shared rule that nobody checks anything until dessert is done.
 6. **Make a nook.** One chair by a window, a side table, a lamp, a cushion. A spot you go to on purpose. A plant helps, and our [low light houseplants](/low-light-houseplants/) cope even if the nook is far from the glass.
 7. **Put on warm socks.** Thick [wool socks](/go/amazon-wool-socks) make a cold floor bearable.
 8. **Have a drink worth holding.** Tea, mulled cider, cocoa, or one of our [Dry January mocktails](/dry-january-mocktails/) if you are taking a month off.
 9. **Go outside first.** A cold walk makes coming home feel better.
-10. **Leave a little mess.** Books on the table, a half-done puzzle, a board game left out. A slow [Sunday reset](/sunday-reset/) earlier in the day keeps it from tipping into chaos.
+10. **Leave a little mess.** Books on the table, a half-done puzzle, a board game left out, or one of these [family games](/christmas-games-for-family/) in December. A slow [Sunday reset](/sunday-reset/) earlier in the day keeps it from tipping into chaos.
 
 ![A reading nook by a snowy window with wool socks, a book and a cinnamon bun](../../assets/posts/hygge-meaning/b.jpg)
 

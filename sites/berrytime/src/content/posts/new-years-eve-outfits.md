@@ -18,7 +18,7 @@ faqs:
     a: "Thermals first, then the outfit, then a long wool or down coat, a hat, gloves and boots with grip. You will stand still for a long time, which is much colder than walking."
 ---
 
-The best New Year's Eve outfits start with the room. A house party, a restaurant and a cold sidewalk ask for different clothes, and most regrets on the night come from shoes or from being freezing. Decide where you'll be at midnight, then add one thing that shines.
+Work out where you'll be at midnight before you open the closet. New Year's Eve outfits for a house party, a restaurant and a cold sidewalk have little in common, and most regrets on the night come from shoes or from being freezing. Once the place is settled, add one thing that shines.
 
 ## New Year's Eve outfits by plan
 

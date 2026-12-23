@@ -805,6 +805,46 @@
     "chewy-hills-perfect-weight-joint-large-breed": {
       "program": "chewy",
       "url": "https://www.chewy.com/s?query=hills+science+diet+perfect+weight+joint+support+large+breed"
+    },
+    "amazon-double-sided-tape": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=double+sided+gift+wrap+tape"
+    },
+    "amazon-kraft-paper-roll": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=kraft+wrapping+paper+roll"
+    },
+    "amazon-satin-ribbon": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=satin+gift+ribbon"
+    },
+    "amazon-cinnamon-sticks": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=whole+cinnamon+sticks"
+    },
+    "amazon-enamel-saucepan": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=enamel+saucepan"
+    },
+    "amazon-instant-read-thermometer": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=instant+read+meat+thermometer"
+    },
+    "amazon-blank-cards": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=blank+cards+and+envelopes"
+    },
+    "amazon-christmas-light-reel": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=christmas+light+storage+reel"
+    },
+    "amazon-ornament-storage": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=christmas+ornament+storage+box"
+    },
+    "amazon-tree-removal-bag": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=christmas+tree+removal+bag"
     }
   }
 }
