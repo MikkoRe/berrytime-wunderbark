@@ -1,63 +1,82 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import { Image } from 'astro:assets';
 import Cover from '../components/Cover.astro';
-import { homeHero } from '../lib/images';
-import { SITE, CATEGORIES } from '../site.config';
-import { allPosts, issueNumbers } from '../lib/posts';
+import { Image } from 'astro:assets';
+import { heroOf } from '../lib/images';
+import { SITE, CATEGORIES, type CategoryKey } from '../site.config';
+import { allPosts, leadPost } from '../lib/posts';
+import { thisMonth } from '../lib/months';
 const posts = await allPosts();
-const nos = issueNumbers(posts);
-const lead = posts.find((p) => p.data.featured) ?? posts[0];
+const lead = leadPost(posts);
+const photo = heroOf(lead.id);
 const rest = posts.filter((p) => p.id !== lead.id);
-const photo = homeHero();
-const tiles = [
-  { href: '/category/home/', small: 'For rooms that work', big: 'At home', cls: 'cobalt' },
-  { href: '/category/feel-good/', small: 'For a better week', big: 'Small rituals', cls: 'mist' },
-  { href: '/category/gifts/', small: 'For everyone on the list', big: 'Gifts that get used', cls: 'ink' },
-  { href: '/how-we-pick/', small: 'How we pick', big: 'Buy it once', cls: '' },
-];
+const [first, ...list] = rest.slice(0, 5);
+// Each post appears once: shelves show the newest three not already above.
+const shown = new Set([lead, first, ...list].filter(Boolean).map((p) => p.id));
+const SHELF_ORDER: CategoryKey[] = ['home', 'feel-good', 'gifts', 'go', 'wear', 'pets'];
+const shelves = SHELF_ORDER
+  .map((cat) => ({ cat, ...CATEGORIES[cat], posts: rest.filter((p) => p.data.category === cat && !shown.has(p.id)).slice(0, 3) }))
+  .filter((s) => s.posts.length > 0);
+const month = thisMonth();
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description }];
 ---
 <Base title={SITE.name} description={SITE.description} jsonld={jsonld}>
   <h1 class="skip">{SITE.name}: {SITE.tagline}</h1>
-  {lead && (
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <a class="hero-text" href={`/${lead.id}/`}>
-          <h2 class="h1"><mark class="swipe">{lead.data.title}</mark></h2>
-          <p class="dek">{lead.data.dek}</p>
-          <span class="hero-go">Read issue No. {String(nos.get(lead.id)).padStart(2, '0')} <span aria-hidden="true">→</span></span>
-        </a>
+  <section class="field lead">
+    <a class="wrap lead-grid" href={`/${lead.id}/`}>
+      <div>
+        <h2>{lead.data.title}</h2>
+        <p class="dek">{lead.data.dek}</p>
+        <span class="btn">Read the story <span class="ico ico--arrow" aria-hidden="true"></span></span>
+      </div>
+      <div class="ph scallop" style={`view-transition-name: p-${lead.id}`}>
         {photo
-          ? <Image class="hero-cover hero-photo" src={photo.src} alt={photo.alt} widths={[640, 1000, 1400]} sizes="(max-width: 900px) 100vw, 640px" loading="eager" fetchpriority="high" />
-          : <Cover cat={lead.data.category} word={lead.data.kicker} no={nos.get(lead.id)!} class="hero-cover" />}
+          ? <Image src={photo.src} alt={photo.alt} widths={[480, 800, 1200]} sizes="(max-width: 860px) 100vw, 620px" loading="eager" fetchpriority="high" />
+          : <Cover cat={lead.data.category} word={lead.data.kicker} />}
+      </div>
+    </a>
+  </section>
+  {first && (
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">Fresh this week</h2>
+        <div class="fresh">
+          <PostCard post={first} variant="big" />
+          <div class="fresh-list">{list.map((p) => <PostCard post={p} variant="row" />)}</div>
+        </div>
       </div>
     </section>
   )}
-  <section class="section">
+  {shelves.map((s, i) => (
+    <Fragment>
+      <section class:list={['section shelf', i % 2 === 0 && 'field']} data-cat={s.cat}>
+        <div class="wrap">
+          <div class="shelf-head">
+            <h2 class="section-title">{s.label}</h2>
+            <p>{s.blurb}</p>
+            <a class="shelf-all" href={`/category/${s.cat}/`}>See all<span class="sr"> in {s.label}</span></a>
+          </div>
+          <div class="grid">{s.posts.map((p) => <PostCard post={p} label={false} />)}</div>
+        </div>
+      </section>
+      {i === 1 && (
+        <section class="section field month" aria-labelledby="month-h">
+          <div class="wrap">
+            <h2 class="section-title" id="month-h">Four small things for {month.name}</h2>
+            <ul>{month.tips.map((t) => <li>{t}</li>)}</ul>
+          </div>
+        </section>
+      )}
+    </Fragment>
+  ))}
+  <section class="section field">
     <div class="wrap">
-      <h2 class="section-title">Start here</h2>
-      <div class="tiles">
-        {tiles.map((t) => <a class={`tile ${t.cls}`} href={t.href}><span>{t.small}</span><span>{t.big}</span></a>)}
+      <div class="method">
+        <h2 class="section-title">How we pick</h2>
+        <div><p>Every product in our guides earns its place on four things: fit for the job, what real owners report, published testing, and price against life span.</p>
+        <p><a href="/how-we-pick/">Read how we choose</a></p></div>
       </div>
-    </div>
-  </section>
-  <section class="section" style="padding-top:0">
-    <div class="wrap split">
-      <div class="main">
-        <h2 class="section-title">Fresh this week</h2>
-        <div class="grid">{rest.map((p) => <PostCard post={p} no={nos.get(p.id)!} />)}</div>
-      </div>
-      <aside class="almanac" aria-labelledby="almanac-h">
-        <h2 id="almanac-h">This week in December</h2>
-        <ol>
-          <li><b>1</b><span>Swap to flannel sheets before the first hard frost.</span></li>
-          <li><b>2</b><span>Rinse boots after salted sidewalks; salt cracks leather.</span></li>
-          <li><b>3</b><span>Batch cook a soup for the freezer.</span></li>
-          <li><b>4</b><span>Check shipping cutoffs before you order gifts.</span></li>
-        </ol>
-      </aside>
     </div>
   </section>
 </Base>

@@ -6,7 +6,7 @@ import PickCard from '../components/PickCard.astro';
 import { Image } from 'astro:assets';
 import { heroOf } from '../lib/images';
 import { SITE, CATEGORIES } from '../site.config';
-import { allPosts, fmtDate, readingTime, hasAffiliate, issueNumbers, pad, type Post } from '../lib/posts';
+import { allPosts, fmtDate, readingTime, hasAffiliate, type Post } from '../lib/posts';
 
 export async function getStaticPaths() {
   const posts = await allPosts();
@@ -18,8 +18,6 @@ const d = post.data;
 const hero = heroOf(post.id);
 const cat = CATEGORIES[d.category];
 const toc = headings.filter((h) => h.depth === 2);
-const nos = issueNumbers(posts);
-const no = nos.get(post.id)!;
 const url = new URL(`/${post.id}/`, SITE.url).toString();
 const related = posts.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
 const jsonld: object[] = [
@@ -40,33 +38,34 @@ const jsonld: object[] = [
 ];
 if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
 ---
-<Base title={d.title} description={d.description} type="article" jsonld={jsonld}>
-  <header class="article-hero">
-    <div class="wrap">
-      <p class="crumbs"><a href="/">Berrytime</a> / <a href={`/category/${d.category}/`}>{cat.label}</a> / <span>No. {pad(no)}</span></p>
-      <h1><mark class="swipe">{d.title}</mark></h1>
-      <p class="dek">{d.dek}</p>
+<Base title={d.title} description={d.description} type="article" jsonld={jsonld} cat={d.category}>
+  <header class="field article-head">
+    <div class="wrap lead-grid">
+      <div>
+        <p class="crumbs"><a href={`/category/${d.category}/`}>{cat.label}</a></p>
+        <h1>{d.title}</h1>
+        <p class="dek">{d.dek}</p>
+        <ul class="meta">
+          <li>By <a href="/about/">{SITE.author}</a></li>
+          <li><time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time></li>
+          <li>{readingTime(post.body)} min read</li>
+        </ul>
+      </div>
+      {hero && <div class="ph scallop" style={`view-transition-name: p-${post.id}`}><Image src={hero.src} alt={hero.alt} widths={[480, 800, 1200]} sizes="(max-width: 860px) 100vw, 580px" loading="eager" fetchpriority="high" /></div>}
     </div>
   </header>
-  {hero && <figure class="wrap article-photo"><Image src={hero.src} alt={hero.alt} widths={[700, 1100, 1600]} sizes="(max-width: 1320px) 100vw, 1320px" loading="eager" fetchpriority="high" /></figure>}
-  <div class="wrap article-layout">
-    <aside class="rail">
-      <p class="rail-no" aria-hidden="true">No.<b>{pad(no)}</b></p>
-      <ul class="meta">
-        <li>By <a href="/about/">{SITE.author}</a></li>
-        <li><time datetime={d.date.toISOString()}>{fmtDate(d.date)}</time></li>
-        <li>{readingTime(post.body)} min read</li>
-      </ul>
-      {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine} <a href="/disclosure/">How this works</a>.</p>}
-      {d.roots && SITE.rootsLine && <p class="disclose">{SITE.rootsLine}</p>}
-      {toc.length > 2 && (
+  <div class:list={['wrap article-layout', toc.length <= 2 && 'no-toc']}>
+    {toc.length > 2 && (
+      <aside class="rail">
         <nav class="toc toc--rail" aria-label="Jump to">
-          <h2>In this issue</h2>
+          <h2>In this story</h2>
           <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
         </nav>
-      )}
-    </aside>
+      </aside>
+    )}
     <article class="prose">
+      {hasAffiliate(post.body) && <p class="disclose">{SITE.postAffiliateLine} <a href="/disclosure/">How this works</a>.</p>}
+      {d.roots && SITE.rootsLine && <p class="disclose">{SITE.rootsLine}</p>}
       {d.topPick && <PickCard pick={d.topPick} />}
       {toc.length > 2 && (
         <details class="toc toc--inline">
@@ -91,8 +90,8 @@ if (d.faqs.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQ
   </div>
   <section class="section related">
     <div class="wrap">
-      <h2 class="section-title">More issues</h2>
-      <div class="grid">{related.map((p) => <PostCard post={p} no={nos.get(p.id)!} />)}</div>
+      <h2 class="section-title">Keep reading</h2>
+      <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
     </div>
   </section>
 <script>

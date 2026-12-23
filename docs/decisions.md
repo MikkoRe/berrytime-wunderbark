@@ -24,3 +24,8 @@ The FTC rule on consumer reviews and testimonials (16 CFR Part 465, in force sin
 
 - Affiliate payee: TMI Mikko Revonniemi. Public name on both sites: Kettle & Pine Publishing (footer, privacy, contact).
 - Publishing: 1 post per site per weekday via the scheduled autopublish run (`.claude/skills/autopublish`).
+
+## 2026-12-23: Berrytime redesign
+
+- Mikko asked for a more joyful read, a better color scheme and a closer fit with lifestyle readers. "Scalloped Table" replaces "Pop Almanac": berry pink, raspberry and plum, one color per section, Yeseva One and Hanken Grotesk, scalloped edges. Rules in the `berrytime-voice` skill.
+- Issue numbers are gone, the homepage lead changes with each new post, and the monthly tips follow the calendar.

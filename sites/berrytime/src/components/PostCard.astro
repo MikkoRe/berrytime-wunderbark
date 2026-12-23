@@ -4,17 +4,20 @@ import Cover from './Cover.astro';
 import { heroOf } from '../lib/images';
 import { CATEGORIES } from '../site.config';
 import type { Post } from '../lib/posts';
-interface Props { post: Post; no: number }
-const hero = heroOf(Astro.props.post.id);
-const { post, no } = Astro.props;
+// big = feature with dek and scalloped photo, row = thumbnail beside the title.
+interface Props { post: Post; variant?: 'big' | 'row'; label?: boolean }
+const { post, variant, label = true } = Astro.props;
+const hero = heroOf(post.id);
+const sizes = { big: '(max-width: 860px) 100vw, 640px', row: '132px', card: '(max-width: 860px) 74vw, 390px' }[variant ?? 'card'];
+const widths = { big: [480, 800, 1280], row: [160, 320, 480], card: [360, 600, 800] }[variant ?? 'card'];
 ---
-<a class="card" href={`/${post.id}/`}>
-  {hero
-    ? <Image class="card-img" src={hero.src} alt="" widths={[480, 800]} sizes="(max-width: 700px) 100vw, 400px" />
-    : <Cover cat={post.data.category} word={post.data.kicker} no={no} />}
-  <div class="card-body">
-    {hero && <p class="card-no">No. {String(no).padStart(2, '0')}</p>}
+<a class:list={['card', variant && `card--${variant}`]} href={`/${post.id}/`} data-cat={post.data.category}>
+  <span class:list={['ph', variant === 'big' && 'scallop']} style={`view-transition-name: p-${post.id}`}>
+    {hero ? <Image src={hero.src} alt="" widths={widths} sizes={sizes} /> : <Cover cat={post.data.category} word={post.data.kicker} />}
+  </span>
+  <div>
     <h3>{post.data.title}</h3>
-    <p class="card-meta">{CATEGORIES[post.data.category].label}</p>
+    {variant === 'big' && <p class="card-dek">{post.data.dek}</p>}
+    {label && <p class="card-meta">{CATEGORIES[post.data.category].label}</p>}
   </div>
 </a>
