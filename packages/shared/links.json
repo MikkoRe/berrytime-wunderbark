@@ -764,6 +764,47 @@
     },
     "zesty-paws-liver-bites": {
       "url": "https://zestypaws.com/products/liver-support-supplement-for-dogs-for-dog-liver-function-detox"
+    },
+    "barefoot-dreams-cozychic-robe": {
+      "url": "https://www.barefootdreams.com/products/cozychic-adult-robe"
+    },
+    "brooklinen-super-plush-robe": {
+      "program": "brooklinen",
+      "url": "https://www.brooklinen.com/products/super-plush-robe"
+    },
+    "quince-waffle-robe": {
+      "program": "quince",
+      "url": "https://www.quince.com/home/waffle-robe"
+    },
+    "eberjey-gisele-robe": {
+      "url": "https://eberjey.com/collections/robes"
+    },
+    "llbean-wicked-plush-robe": {
+      "url": "https://www.llbean.com/llb/shop/123523?page=womens-wicked-plush-robe-misses-regular"
+    },
+    "amazon-essentials-waffle-robe": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/B07Y2JMGGL"
+    },
+    "chewy-royal-canin-german-shepherd-adult": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+german+shepherd+adult+dry+dog+food"
+    },
+    "chewy-royal-canin-german-shepherd-puppy": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=royal+canin+german+shepherd+puppy+dry+dog+food"
+    },
+    "chewy-pro-plan-large-breed": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=purina+pro+plan+adult+large+breed+chicken+rice"
+    },
+    "chewy-hills-sensitive-large-breed": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=hills+science+diet+sensitive+stomach+skin+large+breed"
+    },
+    "chewy-hills-perfect-weight-joint-large-breed": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=hills+science+diet+perfect+weight+joint+support+large+breed"
     }
   }
 }

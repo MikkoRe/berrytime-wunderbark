@@ -115,4 +115,4 @@ Trade-off: it doesn't give you the thick, wrapped feel. If that is the point of 
 
 Follow each brand's care label. Hang towels open on a rail instead of bunched on a hook, so they dry fully between showers. Keep one old towel by the door for muddy paws and rainy-day dog walks.
 
-Swapping in fresh towels takes two minutes of a [Sunday reset](/sunday-reset/). If you are upgrading the bedroom too, our [best linen sheets](/best-linen-sheets/) are also ranked by feel, and our guide to [hygge](/hygge-meaning/) covers the candles and low light.
+If you would rather wear your towel, see our [best robes for women](/best-robes-for-women/). Swapping in fresh towels takes two minutes of a [Sunday reset](/sunday-reset/). If you are upgrading the bedroom too, our [best linen sheets](/best-linen-sheets/) are also ranked by feel, and our guide to [hygge](/hygge-meaning/) covers the candles and low light.

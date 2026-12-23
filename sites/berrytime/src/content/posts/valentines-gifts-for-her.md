@@ -72,7 +72,7 @@ Trade-off: if she loves the smell and feel of paper, skip it and buy the three b
 
 ### 4. A waffle robe
 
-The [Parachute Waffle Robe](/go/parachute-waffle-robe) is a lightweight robe in long-staple Turkish cotton with a textured waffle weave. It dries fast and is light enough for spring.
+The [Parachute Waffle Robe](/go/parachute-waffle-robe) is a lightweight robe in long-staple Turkish cotton with a textured waffle weave. It dries fast and is light enough for spring. If she is always cold, one of the plush picks in our guide to the [best robes for women](/best-robes-for-women/) will suit her better.
 
 Trade-off: it won't keep her warm on cold nights. If that is what she wants, look for fleece instead.
 

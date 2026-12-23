@@ -123,4 +123,4 @@ Small dogs need extra care with portions, because a few extra kibbles add up fas
 - Your dog is losing weight, or the "sensitive stomach" keeps coming back after every food change.
 - Your dog is a young puppy, a senior or has other health problems. Call sooner rather than later.
 
-A vet can check for parasites, food allergy, pancreatitis and other causes.
+A vet can check for parasites, food allergy, pancreatitis and other causes. German Shepherds have an extra suspect, a pancreas problem called EPI, which we cover in the [best dog food for German Shepherds](/best-dog-food-for-german-shepherds/).
