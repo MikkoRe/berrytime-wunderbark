@@ -1,20 +1,17 @@
 ---
-import { catCover } from '../lib/posts';
 interface Props { id: string; cat: string; word: string; class?: string }
 const { id, cat, word, class: cls = '' } = Astro.props;
-const c = catCover(cat);
-// A dashed walk route that differs per post: same family, never identical.
+// A bouncing ball whose path differs per post: same family, never identical.
 let h = 0;
 for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
 const r = (n: number) => ((h >>> n) & 63) / 63;
-const y0 = 150 + r(0) * 40, y1 = 60 + r(6) * 60, y2 = 130 + r(12) * 50, y3 = 40 + r(18) * 50;
-const sunX = 300 + r(24) * 60, sunY = 50 + r(3) * 30;
-const d = `M-10 ${y0.toFixed(0)} C 70 ${y1.toFixed(0)}, 140 ${y2.toFixed(0)}, 210 ${((y1 + y2) / 2).toFixed(0)} S 330 ${y3.toFixed(0)}, 410 ${(y3 + 30).toFixed(0)}`;
+const a = 90 + r(0) * 50, b = 220 + r(6) * 40, top = 20 + r(12) * 40;
+const d = `M-10 ${top.toFixed(0)} Q ${(a * 0.7).toFixed(0)} ${top.toFixed(0)}, ${a.toFixed(0)} 150 Q ${((a + b) / 2).toFixed(0)} ${(top - 10).toFixed(0)}, ${b.toFixed(0)} 150 Q ${((b + 350) / 2).toFixed(0)} 60, 350 90`;
 ---
-<div class={`cover ${cls}`} style={`--cbg:${c.bg};--cfg:${c.fg}`} aria-hidden="true">
-  <svg class="cover-art" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">
-    <circle cx={sunX.toFixed(0)} cy={sunY.toFixed(0)} r="34" class="sun" />
-    <path d={d} class="route" />
+<div class={`cover c-${cat} ${cls}`} aria-hidden="true">
+  <svg class="cover-art" viewBox="0 0 400 266" preserveAspectRatio="xMidYMid slice">
+    <path d={d} />
+    <circle cx="350" cy="90" r="24" fill="#E2F04A" stroke="#14204A" stroke-width="3" />
   </svg>
   <span class="cover-word">{word}</span>
 </div>

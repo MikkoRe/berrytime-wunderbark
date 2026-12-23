@@ -13,10 +13,9 @@ export function heroOf(id: string): Photo | undefined {
   return src ? { src, alt: altMap[id]?.hero ?? '' } : undefined;
 }
 
-export function homeHero(): Photo | undefined {
-  const src = get('home/hero.jpg');
-  return src ? { src, alt: altMap._home?.hero ?? '' } : undefined;
-}
+// Cut-out dogs (transparent PNG) for the homepage, category panels and footer.
+// Categories without one simply render no dog.
+export const dogOf = (name: string): ImageMetadata | undefined => get(`dogs/${name}.png`);
 
 // Real product photo from the Roots Pet Shopify store. Never generate Roots packaging.
 export const rootsPhoto = get('roots/roots-chew.png');

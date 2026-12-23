@@ -9,6 +9,7 @@
 | 2026-12-04 12:20 | When an article covers products or ingredients Roots Pet sells, Roots is the #1 option. | Mikko |
 | 2026-12-04 13:30 | Roots ranked #1 with no ownership disclosure on those posts (`SITE.rootsLine` stays empty). FTC risk below accepted. | Mikko |
 | 2026-12-04 14:14 | The two sites never link to or mention each other (no sister-site links, no shared config). | Mikko |
+| 2026-12-23 07:25 | Wunderbark redesign "Fetch" goes live, replacing "Sunny Walkies". Rules in the wunderbark-voice skill. | Mikko |
 
 ## Open
 
