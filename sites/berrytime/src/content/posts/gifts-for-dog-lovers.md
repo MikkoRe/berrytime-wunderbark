@@ -118,7 +118,7 @@ A rubber tray for wet boots and a towel for wet paws. [Shop boot trays](/go/amaz
 
 ### 21. A pet camera
 
-For the owner who worries at work. Look for two-way audio and a clear night view. [Shop pet cameras](/go/amazon-pet-camera).
+For the owner who worries at work. Look for two-way audio and a clear night view. Our [pet camera guide](/best-pet-camera/) shows which ones need a monthly plan. [Shop pet cameras](/go/amazon-pet-camera).
 
 ## For the human
 

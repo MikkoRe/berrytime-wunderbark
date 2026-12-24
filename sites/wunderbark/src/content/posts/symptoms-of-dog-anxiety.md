@@ -42,7 +42,7 @@ The signs above come from [VCA Animal Hospitals](https://vcahospitals.com/know-y
 
 ## Early signs most owners miss
 
-These are the small signals dogs use to say "I am not comfortable." They are brief, so watch for them during the thing your dog dislikes: the doorbell, a stranger, nail trims, the car.
+These are the small signals dogs use to say "I am not comfortable." They are brief, so watch for them during the thing your dog dislikes: the doorbell, a stranger, nail trims, [the car](/dog-anxiety-in-car/).
 
 - **Lip licking** with no food around.
 - **Yawning** when the dog is not tired.

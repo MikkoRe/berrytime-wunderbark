@@ -264,6 +264,25 @@
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=clay+paw+print+kit"
     },
+    "amazon-eufy-e220": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=eufy+Indoor+Cam+E220"
+    },
+    "amazon-furbo-360": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Furbo+360+Dog+Camera"
+    },
+    "amazon-petcube-bites-2-lite": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Petcube+Bites+2+Lite"
+    },
+    "amazon-tapo-c120": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=Tapo+C120"
+    },
+    "siipet-pawtrack": {
+      "url": "https://siipet.com/products/pawtrack-camera"
+    },
     "amazon-pet-camera": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=pet+camera+treat"
