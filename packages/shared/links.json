@@ -870,6 +870,25 @@
     "amazon-tree-removal-bag": {
       "program": "amazon",
       "url": "https://www.amazon.com/s?k=christmas+tree+removal+bag"
+    },
+    "amazon-microfiber-cloths": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=microfiber+cleaning+cloths"
+    },
+    "amazon-extendable-duster": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=extendable+microfiber+duster"
+    },
+    "chewy-pro-plan-shredded-blend": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Purina+Pro+Plan+Shredded+Blend+Chicken+Rice"
+    },
+    "chewy-hills-savory-stew": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=Hill%27s+Science+Diet+Adult+Savory+Stew+Chicken"
+    },
+    "freshpet": {
+      "url": "https://www.freshpet.com/"
     }
   }
 }

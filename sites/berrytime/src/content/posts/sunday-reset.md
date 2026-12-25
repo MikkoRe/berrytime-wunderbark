@@ -109,6 +109,6 @@ Copy this into your notes and reuse it every week.
 
 ## Sunday reset vs deep cleaning
 
-A reset is maintenance. Deep cleaning means the oven, the windows and the back of the closet. Put one of those on the calendar each month and keep it out of your weekly reset.
+A reset is maintenance. Deep cleaning means the oven, the windows and the back of the closet. Put one of those on the calendar each month and keep it out of your weekly reset. Our [spring cleaning checklist](/spring-cleaning-checklist/) splits them into six sessions.
 
 If January has you in the mood for a fuller fresh start, pair the reset with a few [Dry January mocktails](/dry-january-mocktails/) for the evening part.

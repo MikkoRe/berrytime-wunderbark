@@ -99,7 +99,7 @@ Trade-off: you need a vet's approval to order them, and they cost more.
 
 Boiled chicken and white rice is the classic home remedy, but VCA's nutrition team now advises against it as anything more than a short stopgap. Cooked chicken breast and white rice is missing more than 10 essential nutrients, its calories vary with the cut and the ratio, and dogs that get used to it can be hard to switch back. If your vet suggests a bland diet, ask exactly what they mean and how long to feed it.
 
-Fresh, gently cooked food is another option some owners try for picky or sensitive dogs. Our [fresh dog food delivery comparison](/fresh-dog-food-delivery/) covers how the main services differ.
+Fresh, gently cooked food is another option some owners try for [picky](/best-dog-food-for-picky-eaters/) or sensitive dogs. Our [fresh dog food delivery comparison](/fresh-dog-food-delivery/) covers how the main services differ.
 
 ## How to switch a sensitive dog to a new food
 
