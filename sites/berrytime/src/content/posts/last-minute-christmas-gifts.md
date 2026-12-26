@@ -1,7 +1,8 @@
 ---
 title: "Last-Minute Christmas Gifts, No Shipping Needed"
-description: "Last minute Christmas gifts you can still pull off today: printable, homemade and grocery-store ideas, plus which stores are open late on Christmas Eve."
+description: "Last minute Christmas gifts you can pull off in an afternoon or less: printable, homemade and grocery-store ideas, sorted by how much time you have left."
 date: 2026-12-23
+updated: 2026-12-26
 calendarDate: 2026-12-23
 category: gifts
 keyword: last minute christmas gifts
@@ -10,8 +11,6 @@ dek: "Seventeen presents that need a printer, a pantry or one stop at a store th
 faqs:
   - q: "What can I give someone if I have no time to shop?"
     a: "Something you can print or write: a dinner you will cook on a named date, a class booking, a magazine subscription or a museum membership. Put the details in a card so there is something to open."
-  - q: "What stores are open on Christmas Eve 2026?"
-    a: "Most big chains, with shorter hours. NJ.com's December 20 list has Walmart closing at 6 p.m., Target around 8 p.m. and Barnes & Noble around 6 p.m. on Thursday, December 24. Hours vary by store, so check yours before you drive."
   - q: "Is a gift card a bad last-minute gift?"
     a: "Not if it is for a place they already go. The coffee shop on their corner beats a general card. Add a note saying what you hope they spend it on."
   - q: "What is a good homemade gift I can make in an hour?"
@@ -73,22 +72,6 @@ Build one basket around one evening. Three or four things that belong together l
 **16. A simmer pot kit.** Orange slices, cranberries, cinnamon and rosemary in a jar. The quantities are in our [simmer pot recipes](/simmer-pot-recipes/). Fresh ingredients keep in the fridge for a day or two, so make it the day you give it.
 
 **17. Printed photos.** A drugstore photo counter can often print the same day. Ten pictures from this year, tied with ribbon, will outlast most of what is under the tree.
-
-## Stores open on Christmas Eve 2026
-
-Christmas Eve is Thursday, December 24. These closing times come from [NJ.com's list, updated December 20](https://www.nj.com/news/2026/12/christmas-eve-2026-store-hours-what-time-do-stores-close-walmart-target-macys-lowes-cvs-more.html). Many vary by location, so check yours before you leave.
-
-| Store | Closes on December 24 |
-|---|---|
-| Target | 8 p.m. (varies) |
-| Macy's | 7 p.m. |
-| Whole Foods | 7 p.m. (varies) |
-| Walmart | 6 p.m. |
-| Barnes & Noble | 6 p.m. (varies) |
-| Best Buy | 6 p.m. (varies) |
-| Trader Joe's | 5 p.m. |
-
-Store pickup beats browsing. Order on your phone, wait for the ready message, then go.
 
 ## Make it look planned
 
