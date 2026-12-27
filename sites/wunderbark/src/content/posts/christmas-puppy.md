@@ -1,6 +1,6 @@
 ---
 title: "Christmas Puppy: How to Handle the First Week Home"
-description: "Bringing home a Christmas puppy? A day-by-day plan for the first week: a quiet corner, the first night, potty trips in the cold, visitors and the first vet visit."
+description: "Bringing home a Christmas puppy? A day-by-day plan for the first week: a quiet corner, the first night, potty trips in the cold, visitors and the vet visit."
 date: 2026-12-23
 calendarDate: 2026-12-23
 category: training

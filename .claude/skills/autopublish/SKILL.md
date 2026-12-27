@@ -28,7 +28,7 @@ Data source `collection://42cb33df-002d-815e-a527-000b36f1024b`.
 
 ## 2. Research
 
-- OpenSEO: `get_keyword_metrics` for the target keyword, `get_serp_results` (US, English) for intent, top-10 angles and People Also Ask. Stay well under 2,000 credits per run; if a step would exceed that, skip it and use Ubersuggest instead.
+- OpenSEO: `get_keyword_metrics` for the target keyword, `get_serp_results` (US, English) for intent, top-10 angles and People Also Ask. Stay well under 2,000 credits per run; if a step would exceed that, skip it and use Ubersuggest instead. If the balance (`whoami`) is under 50, do the whole research step with Ubersuggest and Firecrawl search; never hold a post back for OpenSEO credits.
 - Ubersuggest `keyword_suggestions` / `serp_analysis` as a second source.
 - Read the top 3 ranking pages (WebFetch or Firecrawl) to find what they miss. Facts that could change (prices, product availability, recalls, guidelines) must be checked on a primary source this run.
 

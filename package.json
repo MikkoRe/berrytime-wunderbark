@@ -5,6 +5,10 @@
     "packages/*",
     "sites/*"
   ],
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
+  },
   "scripts": {
     "dev:berrytime": "npm run dev -w sites/berrytime",
     "dev:wunderbark": "npm run dev -w sites/wunderbark",

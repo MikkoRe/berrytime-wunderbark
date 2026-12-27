@@ -11,7 +11,7 @@ export const SITE = {
   // Shown on posts with frontmatter roots: true. Empty string = no line.
   // Left empty: the disclosure is the footer line below, see docs/decisions.md.
   rootsLine: '',
-  // Site-wide footer line (Mikko, 2026-12-23). Do not remove while any post recommends Roots Pet.
+  // Site-wide footer line (owner decision, 2026-12-23). Do not remove while any post recommends Roots Pet.
   sisterBrandLine: 'Roots Pet is a sister brand of Wunderbark.',
 };
 

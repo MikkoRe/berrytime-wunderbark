@@ -1,5 +1,5 @@
-<!-- Roots-authored; sources: marketingskills (MIT, (c) 2025 Corey Haines; skills/marketing/LICENSE), copy-that-sells (MIT, (c) 2026 Tato Polanco; LICENSE-copy-that-sells), Wikipedia "Signs of AI writing", EQ-Bench Slop Score, tropes.fyi, Profound skills-marketing-library (MIT), antislop (MIT, (c) 2026 Miqdad Badjuber), ZeroSlop (MIT, (c) 2026 Garage Capital Ventures). -->
-<!-- Copied from Roots Skills catalog roots:skills/content/writing, references/ai-tells.md, revision 9ad97336. Adapted for Berrytime and Wunderbark: see SOURCE.md for every change. Do not edit by hand; edit SOURCE.md and re-sync. -->
+<!-- Roots-authored; sources: marketingskills (MIT, (c) 2025 Corey Haines; skills/marketing/LICENSE), copy-that-sells (MIT, (c) 2026 Tato Polanco; LICENSE-copy-that-sells), Wikipedia "Signs of AI writing", EQ-Bench Slop Score, tropes.fyi, Profound skills-marketing-library (MIT), antislop (MIT, (c) 2026 Miqdad Badjuber), ZeroSlop (MIT, (c) 2026 Garage Capital Ventures), no-ai-slop (MIT, (c) 2026 Peter Yang). -->
+<!-- Copied from Roots Skills catalog roots:skills/content/writing, references/ai-tells.md, revision 1f86a54f. Adapted for Berrytime and Wunderbark: see SOURCE.md for every change. Do not edit by hand; edit SOURCE.md and re-sync. -->
 
 # AI tells
 
@@ -11,12 +11,13 @@ Every article, dek, quick answer, FAQ, caption and page on Berrytime and Wunderb
 
 | Pattern | Rule | Fix |
 |---|---|---|
-| Contrast reveal: "It's not X, it's Y." "Not because X. Because Y." "Not just X, but Y." | Ban | State Y with its reason |
+| Contrast reveal: "It's not X, it's Y." "Not because X. Because Y." "Not just X, but Y." | Ban | State Y with its reason. Fine: a contrast that holds back the answer, or a belief people really hold, named in its own sentence and then argued |
 | Negation list: "No X, no Y, no Z." "No X. Just Y." | Ban | Say what does happen. One plain absence next to the CTA is fine |
 | Trailing pile-on: a full claim, a comma, then restating clauses or an "-ing" add-on | Ban | End at the claim. A new fact gets its own sentence |
-| Self-answered question: "The result?" "The secret?" | Ban | Delete the question, keep the answer |
+| Self-answered question: "The result?" "The secret?" | Ban | Keep the answer only. Fine: FAQ and question headings, a question in the reader's own voice |
 | Colon reveal: "The best part: it works." | Ban | Write a normal sentence |
 | Em dash | Ban everywhere | Period, comma or parentheses |
+| Hedge stack: "may potentially help support" | Ban | One plain verb at the strength the source supports |
 | Fragment drumbeat: "Simple. Fast. Done." | Cap 1 per section | Merge into a sentence that carries a fact |
 | Reflexive threes | Cap 1 per section | Use as many items as the facts give you |
 | Uniform rhythm, same-length sections | Cap | Spend words where it matters |
@@ -32,12 +33,13 @@ Every article, dek, quick answer, FAQ, caption and page on Berrytime and Wunderb
 ## Openers, closers, phrases (Ban)
 
 - Era openers ("In today's world"), "Imagine...", "When it comes to...", "Whether you're X or Y..."
-- Throat-clearing: "Here's the thing," "Here's what nobody tells you," "The truth is," "Let me be clear."
+- Throat-clearing: "Here's the thing," "The truth is," "Let me be clear."
+- Only-I-know setups: "Here's what nobody tells you," "Nobody talks about this," "What most people get wrong," "The part everyone misses." Article titles and headings included. A section of named mistakes ("Common mistakes with turmeric") is fine.
 - Announcing: "In this guide we'll explore," "Let's dive in." Recap endings: "In conclusion," "At the end of the day."
-- Fake-profound or tidy closers: "And that changes everything." "Because your dog deserves better."
+- Fake-profound or tidy closers: "And that changes everything." "Because your dog deserves better." End on the last concrete sentence, not on a better aphorism.
 - Filler transitions: "It's worth noting," "Moreover," "Additionally," "Importantly."
 - Self-narration: "Here's why this matters." "This is where it gets interesting." "But that's not all."
-- Telling the reader what to notice or how to weigh it: "The key point is," "That last part matters more than it sounds," "This distinction matters," "As you can see," a redundant "In other words." If the point is clear, delete the aside; if not, add the fact that shows it.
+- Telling the reader what to notice or how to weigh it: "The key point is," "That last part matters more than it sounds," "This distinction matters," "As you can see," a redundant "In other words." If the point is clear, delete the aside; if not, add the fact that shows it. Fine: telling an owner what to watch for in their dog, and a title that says what matters to whom ("Why turmeric matters for senior dogs").
 - Chatbot openers and closers: "Great question!" "Certainly!" "I hope this helps." "Let me know if you have any questions." Open on what you have to say; stop when it is said.
 - Fake intimacy: "Sound familiar?" "We've all been there." "You might be wondering." Name the real moment or fact instead.
 - Empty concessions: "While every dog is different..." Name the real exception or cut the clause. A true limit of a product or a study stays.
@@ -81,7 +83,7 @@ Replace the word with the fact it stood in for. A synonym is a new tell.
 1. Rewrite from the fact, the scene or the dog. Never swap a synonym.
 2. Keep the strength: the emotion, the claim and the recommendation survive. A flat, correct line is not a fix.
 3. One clear sentence beats two.
-4. Vary the fixes. If every reveal becomes ", because..." that is the new tic.
+4. Vary the fixes. If every reveal becomes ", because..." that is the new tic. The same shape across a batch is a tell even when each piece passes alone.
 5. Do not trade AI slop for edgy slop. A fix never adds a made-up experience ("I've seen this a hundred times"), and never adds a typo, broken grammar, slang or a hot take to sound human.
 6. A fix that needs a fact you do not have means: find it on a primary source today and link it, or cut the claim. Never invent one, never ask, never leave a note in the copy.
 
@@ -91,7 +93,7 @@ Replace the word with the fact it stood in for. A synonym is a new tell.
 2. Read every sentence over 20 words for a trailing pile-on.
 3. Count caps per section.
 4. Read it aloud. Mark every line a person would not say to a friend.
-5. Swap test on the dek and every section heading: put another site's name in. Still works unchanged? Make it specific to this topic.
+5. Swap test on the dek and every section heading: put another site's name in. Still works unchanged? Make it specific to this topic. Then cut any sentence that does no job (no fact, scene, reason, feeling, joke, instruction, answer or recommendation) and could sit on any site. A sentence that does a job passes, however many sites could say it.
 6. Check each section's last line for a tidy closer.
 7. Compare openings and closers with the last 5 posts on the same site (repeated shapes).
 8. Last, the fact check: does any name, number or date stated as fact not come from a source checked today? Find the source and link it, or cut the fact. Never invent one, and never leave a gap marker ("[name]", "XX%") in copy.

@@ -1,6 +1,6 @@
 ---
 title: "Can Dogs Eat Ham? Why It's Better to Skip It"
-description: "Can dogs eat ham? A dropped scrap is usually fine, but the salt and fat make it a poor treat. What to do if your dog ate ham, ham bones, and what to share instead."
+description: "Can dogs eat ham? A small scrap is usually fine, but the salt and fat make it a bad treat. What to do if your dog ate ham or a bone, and what to share instead."
 date: 2026-12-23
 calendarDate: 2026-12-23
 category: food
