@@ -74,5 +74,5 @@ Scandinavia has a few close relatives of the idea:
 - **Lagom (Sweden):** "not too much, not too little." More about balance and enough than about coziness.
 - **Mys (Sweden):** a cozy night in, close to how Americans use "cozy."
 
-Hygge is warmer than lagom and usually more social than mys, though a quiet evening alone with a book counts too.
+Hygge is warmer than lagom and usually more social than mys, though a quiet evening alone with a [big picture book](/best-coffee-table-books/) counts too.
 

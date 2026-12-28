@@ -889,6 +889,48 @@
     },
     "freshpet": {
       "url": "https://www.freshpet.com/"
+    },
+    "amazon-handwork-book": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/1580937276"
+    },
+    "amazon-ad-at-home-book": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/AD-at-Home-Architectural-Digest/dp/0847875733"
+    },
+    "amazon-avedon-harpers-bazaar-book": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/141978336X"
+    },
+    "amazon-raphael-sublime-poetry-book": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/1588398110"
+    },
+    "amazon-life-lets-dance-book": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/3754406566"
+    },
+    "amazon-blk-mkt-vintage-book": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/BLK-MKT-Vintage-Reclaiming-Curiosities/dp/0762484039"
+    },
+    "bookshop-tennis-court-book": {
+      "url": "https://bookshop.org/p/books/the-tennis-court-a-journey-to-discover-the-world-s-greatest-tennis-courts-nick-pachelli/90555ebedea064f5"
+    },
+    "taschen-living-in-asia": {
+      "url": "https://www.taschen.com/en/books/style-food-travel/42341/living-in-asia-40th-ed/"
+    },
+    "chewy-royal-canin-golden-retriever-adult": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/royal-canin-breed-health-nutrition/dp/33902"
+    },
+    "chewy-royal-canin-golden-retriever-puppy": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/royal-canin-breed-health-nutrition/dp/48335"
+    },
+    "chewy-pro-plan-sensitive-large-breed-salmon": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/s?query=purina+pro+plan+sensitive+skin+stomach+large+breed+salmon+rice"
     }
   }
 }

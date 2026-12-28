@@ -57,7 +57,7 @@ Get a target weight and rule out illness. Low thyroid and Cushing's disease can 
 
 These numbers are a starting point to take to your vet. Two dogs of the same weight can need quite different amounts, so the scale has the last word.
 
-If the result is far below what your dog eats now, a cut that size in regular food can leave out nutrients. That's when a food made for weight loss earns its place. It has more protein and fiber per calorie, so the bowl looks fuller too.
+If the result is far below what your dog eats now, a cut that size in regular food can leave out nutrients. That's when a food made for weight loss earns its place. It has more protein and fiber per calorie, so the bowl looks fuller too. Our [Golden Retriever food picks](/best-dog-food-for-golden-retrievers/) show how far calories per cup can differ between bags.
 
 ## Weigh the food
 
