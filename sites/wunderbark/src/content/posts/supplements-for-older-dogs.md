@@ -76,7 +76,7 @@ Useful during a stomach upset, a diet change or a course of antibiotics. [Purina
 
 ## What to skip
 
-- **Products with a "proprietary blend"** that hides the amount of each ingredient.
+- **Products with a "proprietary blend"** that hides the amount of each ingredient. It is common in powders, so check our guide to [mushroom supplements for dogs](/mushroom-supplements-for-dogs/) before you buy one.
 - **Human supplements** with xylitol, garlic, onion or vitamin D doses meant for people.
 - **Anything that promises to cure or treat a disease.** Supplements support health; they are not medicine. <!-- check-copy: ignore -->
 

@@ -66,7 +66,7 @@ Trade-off: hand wash only, and off the coaster the battery runs for about 80 min
 
 For the man who already owns a grinder and talks about beans, the [Fellow Stagg EKG](/go/fellow-stagg-ekg) is the kettle he has probably looked at and not bought. It heats to a temperature he chooses, and the gooseneck spout pours in a thin, steady stream.
 
-Trade-off: it is a splurge for a kettle. If he drinks instant, skip it.
+Trade-off: it is a splurge for a kettle. If he drinks instant, skip it, or pick a cheaper one from our guide to the [best electric kettle](/best-electric-kettle/).
 
 ## For his pockets
 

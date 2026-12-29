@@ -931,6 +931,32 @@
     "chewy-pro-plan-sensitive-large-breed-salmon": {
       "program": "chewy",
       "url": "https://www.chewy.com/s?query=purina+pro+plan+sensitive+skin+stomach+large+breed+salmon+rice"
+    },
+    "cuisinart-cpk-17": {
+      "url": "https://www.cuisinart.com/perfectemp-cordless-electric-kettle/CPK-17P1.html"
+    },
+    "cuisinart-gk-1": {
+      "url": "https://www.cuisinart.com/digital-gooseneck-kettle/GK-1.html"
+    },
+    "hamilton-beach-40880": {
+      "url": "https://hamiltonbeach.com/stainless-steel-1-7-liter-kettle-40880"
+    },
+    "amazon-oxo-kettle": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/B01KTRDKNW"
+    },
+    "amazon-breville-kettle-luxe": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/dp/B0CDLZYY92"
+    },
+    "flr-turkey-tail": {
+      "url": "https://fourleafrover.com/products/turkey-tail"
+    },
+    "real-mushrooms-pet-defenders": {
+      "url": "https://realmushrooms.com/products/organic-mushroom-blend-capsules-dogs-cats"
+    },
+    "zesty-paws-mushroom": {
+      "url": "https://zestypaws.com/products/mushroom-powder-for-dogs"
     }
   }
 }

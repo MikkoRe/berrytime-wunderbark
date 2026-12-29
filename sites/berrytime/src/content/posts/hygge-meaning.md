@@ -56,7 +56,7 @@ Pick two or three for this week.
 5. **Make phones boring.** A basket by the door, or just a shared rule that nobody checks anything until dessert is done.
 6. **Make a nook.** One chair by a window, a side table, a lamp, a cushion. A spot you go to on purpose. A plant helps, and our [low light houseplants](/low-light-houseplants/) cope even if the nook is far from the glass.
 7. **Put on warm socks.** Thick [wool socks](/go/amazon-wool-socks) make a cold floor bearable.
-8. **Have a drink worth holding.** Tea, mulled cider, cocoa, or one of our [Dry January mocktails](/dry-january-mocktails/) if you are taking a month off.
+8. **Have a drink worth holding.** Tea (brewed at the [right temperature](/best-electric-kettle/)), mulled cider, cocoa, or one of our [Dry January mocktails](/dry-january-mocktails/) if you are taking a month off.
 9. **Go outside first.** A cold walk makes coming home feel better.
 10. **Leave a little mess.** Books on the table, a half-done puzzle, a board game left out, or one of these [family games](/christmas-games-for-family/) in December. A slow [Sunday reset](/sunday-reset/) earlier in the day keeps it from tipping into chaos.
 
