@@ -62,7 +62,7 @@ The table below rates the main ingredients, based on VCA and on [Veterinary Part
 | Alpha-lactalbumin, tryptophan | Milk protein; amino acid | Mixed. Purina Institute says changing tryptophan levels is not consistently supported |
 | Melatonin | Sleep hormone | Used for storms and fireworks, but Veterinary Partner says evidence for anxiety is lacking |
 
-The [Purina Institute's summary](https://www.purinainstitute.com/centresquare/therapeutic-nutrition/stress-related-behavioral-disorders) agrees: alpha-casozepine, L-theanine and some plant extracts "may help reduce some stress-related behaviors," and the probiotic BL999 cut several stress behaviors in a controlled study. Purina sells the BL999 product, so treat its study as promising until someone else repeats it.
+The [Purina Institute's summary](https://www.purinainstitute.com/centresquare/therapeutic-nutrition/stress-related-behavioral-disorders) agrees: alpha-casozepine, L-theanine and some plant extracts "may help reduce some stress-related behaviors," and the probiotic BL999 cut several stress behaviors in a controlled study. Our closer look at [L-theanine for dog anxiety](/l-theanine-dog-anxiety/) goes through its studies one by one. Purina sells the BL999 product, so treat its study as promising until someone else repeats it.
 
 ## The best calming supplements for dogs, reviewed
 

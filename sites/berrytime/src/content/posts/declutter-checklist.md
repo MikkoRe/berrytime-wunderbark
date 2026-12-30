@@ -66,6 +66,8 @@ Turn every hanger backward today. Turn each one the right way when you wear the 
 - Keys that don't open anything
 - Shoes beyond two pairs per person; the rest live in the closet
 
+If the hall still feels cramped once it's empty, our [entryway ideas](/entryway-ideas/) are sorted by how wide yours is.
+
 ### 5. Living room (45 minutes)
 
 - Chargers and cables for devices you no longer own

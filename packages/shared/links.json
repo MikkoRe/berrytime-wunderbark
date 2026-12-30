@@ -957,6 +957,36 @@
     },
     "zesty-paws-mushroom": {
       "url": "https://zestypaws.com/products/mushroom-powder-for-dogs"
+    },
+    "amazon-hook-rail": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=wall+mounted+coat+hook+rail+wood"
+    },
+    "amazon-picture-ledge": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=wood+picture+ledge+shelf"
+    },
+    "amazon-narrow-console": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=narrow+console+table+12+inch+deep"
+    },
+    "amazon-storage-bench": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=entryway+storage+bench+16+inch+deep"
+    },
+    "amazon-plug-in-sconce": {
+      "program": "amazon",
+      "url": "https://www.amazon.com/s?k=plug+in+wall+sconce"
+    },
+    "ikea-trones": {
+      "url": "https://www.ikea.com/us/en/p/trones-shoe-storage-cabinet-white-00397307/"
+    },
+    "ikea-stall": {
+      "url": "https://www.ikea.com/us/en/p/staell-shoe-cabinet-with-4-compartments-white-60530266/"
+    },
+    "chewy-anxitane": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/virbac-anxitane-l-theanine-medium/dp/47031"
     }
   }
 }
