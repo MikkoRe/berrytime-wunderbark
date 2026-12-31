@@ -212,5 +212,10 @@
   "hero": "A small white entryway with a round mirror, a wooden ledge, a blue coat on a hook rail and a striped runner",
   "a": "A slim white shoe cabinet on a hallway wall with keys and a bowl on top and four pairs of canvas shoes below",
   "b": "A front door opening into a living room, with a bench, a basket and hooks on a cobalt blue painted panel"
+ },
+ "pet-safe-indoor-plants": {
+  "hero": "A tabby cat on a white sofa beside an areca palm in a basket and a Chinese money plant in a blue pot",
+  "a": "A spider plant hanging high by a window while a brown dog lies on the rug below",
+  "b": "A white moth orchid, a purple African violet and a striped haworthia on a windowsill"
  }
 }

@@ -88,4 +88,4 @@ A rooted cutting in a small pot is a good present for next Christmas, and it cos
 
 ## Safe around pets
 
-The [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus) lists Christmas cactus as non-toxic to dogs, cats and horses. If you want more plants that cope with a dim winter room, see our [low-light houseplants](/low-light-houseplants/), which notes which ones are pet safe.
+The [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus) lists Christmas cactus as non-toxic to dogs, cats and horses. If you want more plants that cope with a dim winter room, see our [low-light houseplants](/low-light-houseplants/), which notes which ones are pet safe. Our list of [pet safe indoor plants](/pet-safe-indoor-plants/) covers brighter rooms too.

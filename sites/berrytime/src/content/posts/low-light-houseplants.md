@@ -71,7 +71,7 @@ Trade-off: the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic
 
 The cast iron plant has broad, dark green leaves and earns its name as one of the toughest plants here. Illinois Extension includes it in its list of plants for low light areas, and the [ASPCA](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant) lists it as non-toxic to dogs, cats and horses.
 
-Stand it on the floor in a dim entry or beside a console table. For a really narrow hall, see our [entryway ideas for small spaces](/entryway-ideas/).
+Stand it on the floor in a dim entry or beside a console table. For more choices around cats and dogs, see our [pet safe indoor plants](/pet-safe-indoor-plants/). For a really narrow hall, see our [entryway ideas for small spaces](/entryway-ideas/).
 
 Trade-off: it grows slowly, so buy the size you want. A small one stays small for a long time.
 

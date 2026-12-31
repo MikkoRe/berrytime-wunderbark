@@ -118,6 +118,8 @@ Biting has its own step-by-step method in our guide to [puppy biting](/puppy-bit
 
 Once the basics hold, these [easy dog tricks](/easy-dog-tricks/) use the same method and are more fun to show off.
 
+Not sure what your puppy is ready for? Here is [when to start puppy training](/when-to-start-puppy-training/) each skill, by age.
+
 ## When to get help
 
 Most puppy training is well within reach of a patient owner. Talk to your vet or a reward-based trainer if your puppy growls, snaps or freezes when handled, guards food or toys, panics when left alone, or seems fearful of people or places. AVSAB suggests looking for trainers with credentials from programs such as the Karen Pryor Academy, the Academy for Dog Trainers or Fear Free, and steering clear of anyone who talks about "dominance" or being the "alpha".
