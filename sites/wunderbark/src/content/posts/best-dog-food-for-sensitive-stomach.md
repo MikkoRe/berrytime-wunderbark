@@ -63,7 +63,7 @@ A dog with a "sensitive stomach" usually has loose stools, gas, an occasional vo
 
 Our top pick for most adult dogs. [Pro Plan Sensitive Skin & Stomach](/go/chewy-pro-plan-sensitive-skin-salmon) lists salmon first, followed by rice, barley and canola meal, and includes oatmeal and dried chicory root, a prebiotic fiber, per [Purina's label](https://www.purina.com/sites/default/files/product-label-deck-file/2024-10/4449_m444922_pro_plan_sensitive_skin_stomach_salmon_rice_formula_dog_food_dry_kk7.pdf). It has 26% protein and 16% fat minimum, 449 kcal per cup, and the stronger AAFCO statement: animal feeding tests show it is complete and balanced for adult maintenance. Fish oil adds EPA and DHA, which is why it also shows up in our guide to the [best dog food for skin allergies](/best-dog-food-for-skin-allergies/).
 
-Trade-off: salmon first doesn't mean salmon only. The recipe also contains fish meal and beef fat, so it is not a strict limited-ingredient food for an elimination trial.
+Trade-off: salmon first doesn't mean salmon only. The recipe also contains fish meal and beef fat, so it is not a strict [limited ingredient food](/limited-ingredient-dog-food/).
 
 ### 2. Hill's Science Diet Adult Sensitive Stomach & Skin
 

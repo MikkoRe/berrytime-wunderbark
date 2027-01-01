@@ -990,6 +990,21 @@
     "chewy-anxitane": {
       "program": "chewy",
       "url": "https://www.chewy.com/virbac-anxitane-l-theanine-medium/dp/47031"
+    },
+    "chewy-natural-balance-salmon-brown-rice": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/natural-balance-limited-ingredient/dp/243226"
+    },
+    "chewy-merrick-lid-salmon": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/dp/229726"
+    },
+    "chewy-canidae-pure-salmon-barley": {
+      "program": "chewy",
+      "url": "https://www.chewy.com/canidae-pure-wholesome-grains-real/dp/323694"
+    },
+    "natural-balance-duck-brown-rice": {
+      "url": "https://www.naturalbalanceinc.com/dog-recipes/dry/limited-ingredient-reserve/reserve-duck-brown-rice-recipe"
     }
   }
 }

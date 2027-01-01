@@ -115,7 +115,7 @@ Trade-off: it is not an elimination diet. It contains several ingredients and is
 
 ### What about limited ingredient and fresh foods?
 
-Over-the-counter "limited ingredient" foods with duck, venison or rabbit can work for some dogs, but NC State points out two problems for trials: cross-contamination in regular plants, and cross-reactions between similar proteins. Wait until your vet has an answer, then use them as an everyday food.
+Over-the-counter "limited ingredient" foods with duck, venison or rabbit can work for some dogs, but NC State points out two problems for trials: cross-contamination in regular plants, and cross-reactions between similar proteins. Wait until your vet has an answer, then use them as an everyday food. Our guide to [limited ingredient dog food](/limited-ingredient-dog-food/) has four we'd buy.
 
 The same goes for [fresh dog food delivery](/fresh-dog-food-delivery/). Fresh recipes are fine for many allergic dogs once you know the trigger, but they usually mix several proteins and toppers, so they make a messy trial.
 

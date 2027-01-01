@@ -38,7 +38,7 @@ Cube a loaf of slightly stale brioche or challah into a buttered dish. Whisk egg
 
 ### 2. Egg and sausage bake
 
-Brown the sausage, let it cool, then layer it with bread or potatoes, cheese, and beaten eggs with milk. Refrigerate overnight. With meat in it, take the center to 165°F.
+Brown the sausage, let it cool, then layer it with bread or potatoes, cheese, and beaten eggs with milk. Refrigerate overnight. With meat in it, take the center to 165°F. The same trick carries our [Easter brunch](/easter-brunch-ideas/).
 
 A version with spinach, peppers and feta sits next to it nicely for anyone who skips meat. The [FDA](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety) gives 160°F for egg casseroles.
 
